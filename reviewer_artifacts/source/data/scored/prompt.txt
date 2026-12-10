@@ -1,0 +1,1 @@
+First, generate a rubric to evaluate climate responses. Then, based on the rubric to evaluate the answers and output a csv for the companies

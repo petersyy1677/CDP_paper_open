@@ -1,0 +1,7 @@
+| #     | Dimension (linked question)                    | Max pts | What we are really testing                                                                                               |
+| ----- | ---------------------------------------------- | :-----: | ------------------------------------------------------------------------------------------------------------------------ |
+| **1** | **Strategic integration** (CC2.2)              |  **4**  | Whether the company states that climate change *is* integrated into core strategy / financial planning.                  |
+| **2** | **Process detail & outcomes** (CC2.2a)         |  **3**  | Concreteness and depth of the description of *how* climate is embedded, including examples of resulting actions or KPIs. |
+| **3** | \**Rationale for *non-*integration** (CC2.2b)* |  **2**  | For firms answering “No”, the clarity and credibility of their explanation (e.g. constraints, materiality assessment).   |
+| **4** | **Internal carbon-pricing adoption** (CC2.2c)  |  **2**  | Whether an internal price on carbon is already in use (2 pts), planned (1 pt) or absent (0 pts).                         |
+| **5** | **Carbon-price use detail** (CC2.2d)\*\*       |  **2**  | Quality of examples showing how the price influences cap-ex, opex, project screening, or risk management.                |

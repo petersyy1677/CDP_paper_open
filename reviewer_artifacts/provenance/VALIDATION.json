@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "date_local": "2026-12-09",
+  "scope": "Paper-only repository cleanup; off-paper files moved to recoverable storage outside the repository.",
+  "manifest_files": 171,
+  "python_files": 11,
+  "notebooks": 10,
+  "paper_items": 19,
+  "included_archive_sources": 141,
+  "off_paper_files_removed": 349,
+  "errors": [],
+  "warnings": [],
+  "retained_files": 173,
+  "retained_archive_sources": 141,
+  "excluded_archive_files": 870,
+  "bundle_document_links": "passed",
+  "paper_index_entry_paths": "passed",
+  "credential_pattern_scan": "passed",
+  "source_integrity": {
+    "unaltered_files": 136,
+    "documented_adaptations": 5,
+    "undocumented_changes": 0,
+    "retained_csv_xlsx_data_files_unchanged": 64,
+    "original_archive_hash": "unchanged"
+  },
+  "cleanup": {
+    "off_paper_files_removed": 349,
+    "off_paper_bytes_removed": 187201219,
+    "archived_file_hashes": "all 349 verified",
+    "paper_plot_cells_preserved": 12,
+    "recovery_storage": "External local recovery archive; excluded from repository."
+  },
+  "offline_tables": {
+    "annual_rows": 11,
+    "dimension_distribution_rows": 275,
+    "yearly_master_tau": "matches all 11 paper values to four decimal places",
+    "official_grade_tau_gamma": "matches all eight paper pairs to four decimal places",
+    "official_grade_2020": {
+      "raw_merge": 3006,
+      "legacy_reported": 925,
+      "valid_letter": 913
+    },
+    "missing_selected_company_years": 2,
+    "dimension_total_mismatches": 0
+  },
+  "statistical_tests": {
+    "passed": 3,
+    "randomized_tied_rank_reference_cases": 100
+  },
+  "dimension_notebook": {
+    "code_cells_executed": 25,
+    "historical_plot_cells_preserved": 12,
+    "historical_plot_sources_and_outputs": "unchanged",
+    "backend": "Agg",
+    "remote_calls": 0
+  },
+  "not_run": [
+    "Remote model inference",
+    "All historical notebooks",
+    "Raw-data extraction with missing LFS objects"
+  ],
+  "material_gaps": [
+    "23 raw workbook LFS objects missing",
+    "Exact production model snapshot unresolved",
+    "Exact final composite figure writers not recovered",
+    "Human held-out validity experiments absent"
+  ]
+}

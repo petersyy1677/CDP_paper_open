@@ -1,0 +1,29 @@
+# Paper artifact index
+
+Entries follow the supplied LaTeX labels. The source contains duplicate labels for some main-text and appendix figures, and historical export filenames differ from final manuscript filenames. Status describes recovered evidence, rather than a claim that all final artwork is present. [CSV version](ARTIFACT_INDEX.csv).
+
+| Paper item | Evidence and entry point | Status / limitation |
+|---|---|---|
+| `fig:sustainability_architecture`: Conceptual governance diagram | [01_corpus_and_terms](experiments/01_corpus_and_terms/README.md); [entry](references/manuscript.txt) | TikZ is in supplied LaTeX; no standalone compiled artwork recovered |
+| `fig:company_num`: Country/sector participation and GDP normalization | [01_corpus_and_terms](experiments/01_corpus_and_terms/README.md); [entry](source/Figure_one.ipynb) | Historical EPS exports present; GDP provenance and paths need review |
+| `fig:word_frequency`: Country term frequencies, 2010/2020 | [01_corpus_and_terms](experiments/01_corpus_and_terms/README.md); [entry](source/scoring_history/cdp2010_business_strategy_syy_supply_chain.ipynb) | Historical word-map PDFs and code present; final panel binding unverified |
+| `fig:scoring_naive`: Bloomberg rubric-free models and prompt/temperature variations | [02_rubric_free_baseline](experiments/02_rubric_free_baseline/README.md); [entry](source/scoring_history/Figure3.py) | Saved-data writer for historical Figure3a-d.pdf; final composite not recovered |
+| `fig:our-workflow`: Rubric/scoring workflow diagram | [03_rubrics_and_scoring](experiments/03_rubrics_and_scoring/README.md); [entry](references/manuscript.txt) | Conceptual workflow; chatgpt_latex_v1.pdf not recovered |
+| `fig:scoring_rubric A`: 2010 yearly-rubric histogram | [04_score_distributions](experiments/04_score_distributions/README.md); [entry](source/kendall_tau_test_mod.ipynb) | Cell 30; raw_figures/histogram_2010.eps |
+| `fig:scoring_rubric B/C/F`: Yearly/master percentiles and selected-company scores | [04_score_distributions](experiments/04_score_distributions/README.md); [entry](source/kendall_tau_test.ipynb) | Cells 10/14/16 export trajectory EPS files; inspect hardcoded historical vectors |
+| `fig:scoring_rubric D/E`: Annual master-score counts and density | [04_score_distributions](experiments/04_score_distributions/README.md); [entry](source/kendall_tau_test_mod.ipynb) | Cells 38/41; score_distribution_over_time*.eps |
+| `fig:violin-2020; tab:tau_gamma_2010_2020`: Official CDP grade agreement | [05_grade_agreement](experiments/05_grade_agreement/README.md); [entry](source/data/alist/run_alignment.ipynb) | Embedded plots; 2020: 925 historically reported rows, 913 eligible letter grades; five-bin thresholds absent |
+| `fig:master_dimension_trends; fig:master_dimension_firm_trends`: Dimension distributions and observed company trajectories | [04_score_distributions](experiments/04_score_distributions/README.md); [entry](source/Dimension_distributions.ipynb) | Extracted dimension histograms and rebuilt tables present; exact final violin/heatmap writer absent; duplicate LaTeX label |
+| `fig:sector_scores`: Sector score and percentile trends | [06_sector_country](experiments/06_sector_country/README.md); [entry](source/Sector_level_analysis_mod.ipynb) | Cells 24/32; historical sector EPS exports |
+| `fig:country_comparison`: Country score and percentile trends | [06_sector_country](experiments/06_sector_country/README.md); [entry](source/Country_level_analysis_v2.ipynb) | Cells 7/27; historical country EPS exports |
+| `fig:correlaiton_full`: Across-year sector/country correlations | [06_sector_country](experiments/06_sector_country/README.md); [entry](source/Country_level_analysis_v2.ipynb) | Country cells 13/29; sector cells 26/34; component EPS exports |
+| `fig:sector_comparison_pvalue`: Exploratory adjacent-year sector comparisons | [06_sector_country](experiments/06_sector_country/README.md); [entry](source/Sector_level_analysis_mod.ipynb) | Cells 25/33; total-score tests with percentile-median direction in B; label repeats in appendix |
+| `fig:country_comparison_pvalue`: Exploratory adjacent-year country comparisons | [06_sector_country](experiments/06_sector_country/README.md); [entry](source/Country_level_analysis_v2.ipynb) | Cells 12/28; unadjusted exploratory p-values; label repeats in appendix |
+| `tab:DSS; tab:method-comparison; tab:policy_events`: Decision contexts, methods, and policy timeline | [01_corpus_and_terms](experiments/01_corpus_and_terms/README.md); [entry](references/manuscript.txt) | Editorial/context tables; no causal estimation |
+| `tab:2010_rubric`: 2010 yearly rubric | [03_rubrics_and_scoring](experiments/03_rubrics_and_scoring/README.md); [entry](source/data/scored/rubric_2010.txt) | Rubric text present |
+| `tab:master_rubric`: Master rubric | [03_rubrics_and_scoring](experiments/03_rubrics_and_scoring/README.md); [entry](source/data/scored/rubric_all.txt) | Master text present; column aliases in REPRODUCE.md |
+| `tab:kendaltauu`: Yearly-vs-master Kendall tau-b | [04_score_distributions](experiments/04_score_distributions/README.md); [entry](scripts/rebuild_tables.py) | Historical calculation also in kendall_tau_test.ipynb cell 31; rebuild compares positional and exact-company matching |
+
+The canonical offline checks are in [scripts/rebuild_tables.py](scripts/rebuild_tables.py). They produce annual and dimension score tables, company trajectories, yearly/master agreement, and official-grade agreement in [results/rebuilt](results/rebuilt).
+
+Historical figure components are in [source/raw_figures](source/raw_figures). No reliable final composite writer was recovered for the dimension violin/heatmap figures or the standalone workflow diagram. Related notebook plots remain inspectable. The governance diagram and decision/method/policy tables are conceptual or editorial material.

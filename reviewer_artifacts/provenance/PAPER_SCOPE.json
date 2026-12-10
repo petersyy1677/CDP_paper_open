@@ -1,0 +1,2189 @@
+{
+  "date_local": "2026-12-09",
+  "authority": "User requested paper-only cleanup; scope follows the LaTeX supplied in this chat.",
+  "paper_title": "Rubric-based framework for Responsible Sustainability Governance through LLM-Enabled Climate Disclosure Evaluation",
+  "retained_scope": [
+    "CDP business-strategy responses, 2010–2020",
+    "Participation and term frequency",
+    "Bloomberg rubric-free baseline and prompt/temperature controls",
+    "Yearly and master rubrics and scoring",
+    "Dimension distributions and selected-company trajectories",
+    "Official CDP grade agreement",
+    "Sector, country, correlations and exploratory adjacent-year comparisons",
+    "Reproduction scripts, evidence limitations and provenance"
+  ],
+  "before": {
+    "files": 520,
+    "bytes": 283988338
+  },
+  "removed_file_count": 349,
+  "removed_bytes": 187201219,
+  "removal_targets": [
+    "source/embedding",
+    "source/embedding_experiments",
+    "source/dynamic_analysis_outputs",
+    "source/GPT_oss_20b_dynamic_analysis_gpu.ipynb",
+    "source/GPT_oss_20b_longer_context.ipynb",
+    "source/json_token_prob.ipynb",
+    "source/Summary_statistics_extract_cleaned_5_31.ipynb",
+    "experiments/08_embedding_and_dynamic",
+    "source/cheap_talk_outputs",
+    "source/tests",
+    "experiments/09_climatebert_benchmark",
+    "source/aggregate_modernbert_panel.py",
+    "source/analyze_cdp_emissions.py",
+    "source/analyze_cdp_table_evidence.py",
+    "source/CHEAP_TALK_REPRODUCTION.md",
+    "source/cheap_talk_reproduction.py",
+    "source/extract_cdp_emissions.py",
+    "source/extract_temporal_initiatives.py",
+    "source/MODERNBERT_PAPER_REPRODUCTION.md",
+    "source/modernbert_paper_reproduction.py",
+    "source/train_modernbert_cheap_talk.py",
+    "experiments/07_length_and_language",
+    "source/data/language",
+    "source/analyze_cdp_2017_japanese_language.py",
+    "source/analyze_cdp_2018_japanese_language.py",
+    "source/CDP_2017_JAPANESE_LANGUAGE_SCORES.md",
+    "source/CDP_2018_JAPANESE_LANGUAGE_SCORES.md",
+    "source/figures",
+    "source/data/synthetic_data",
+    "source/LLM_test_companies.ipynb",
+    "source/scoring_history/rubric_question_answer_and_score.txt",
+    "source/scoring_history/rubric_question_answer_and_score_binary.txt",
+    "source/scoring_history/rubric_question_answer_binary.txt",
+    "source/scoring_history/rubric_question_answer_binary_combined.txt",
+    "source/scoring_history/rubric_question_answer_combined.txt",
+    "REVIEWER_INDEX.md",
+    "references/response_letter.tex",
+    "requirements-models.txt"
+  ],
+  "removed_files": [
+    {
+      "path": "REVIEWER_INDEX.md",
+      "bytes": 3409,
+      "sha256": "237d3a461d3837de8baf8716be490898cf7ded59eddf8dca00b54702953a899d",
+      "reason": "Reviewer-only navigation and correspondence"
+    },
+    {
+      "path": "experiments/07_length_and_language/README.md",
+      "bytes": 832,
+      "sha256": "45fbcf8ffd4a4582b2d3fb1122e2398caa6748b616679376550fac738adf0a32",
+      "reason": "Language/length reviewer supplements absent from the paper"
+    },
+    {
+      "path": "experiments/08_embedding_and_dynamic/README.md",
+      "bytes": 778,
+      "sha256": "3e05c71024702867a328990c342153b431b53f99fb7a7d8c16b8737d2cabd9f0",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "experiments/09_climatebert_benchmark/README.md",
+      "bytes": 798,
+      "sha256": "862a966f5151aa5ab5b5db136577486293706cd3879a2b8fc95664886b338956",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "references/response_letter.tex",
+      "bytes": 40502,
+      "sha256": "5852d15a4524079d7bc73b29864d7c113838cd30a8c29b312ad8f3f5717f8fd9",
+      "reason": "Reviewer-only navigation and correspondence"
+    },
+    {
+      "path": "requirements-models.txt",
+      "bytes": 133,
+      "sha256": "d8f408eac219ce4493447f27e774498551409b690f3eec1122c9a04de7f8d703",
+      "reason": "Model environment for removed follow-on experiments"
+    },
+    {
+      "path": "source/CDP_2017_JAPANESE_LANGUAGE_SCORES.md",
+      "bytes": 10904,
+      "sha256": "c4355b29e721cd33d4da976d9d5aa34e7e9a87609ad1df82d629b7204d8422c8",
+      "reason": "Language/length reviewer supplements absent from the paper"
+    },
+    {
+      "path": "source/CDP_2018_JAPANESE_LANGUAGE_SCORES.md",
+      "bytes": 16263,
+      "sha256": "5cc19c4b0e70ec742e4fd599d94e50889f00f1d74e77effae956cb4e34d877d9",
+      "reason": "Language/length reviewer supplements absent from the paper"
+    },
+    {
+      "path": "source/CHEAP_TALK_REPRODUCTION.md",
+      "bytes": 9954,
+      "sha256": "9ca93968bc6b81bc83c12668d227006876e402bccdd623357a0e100415ea86b4",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "source/GPT_oss_20b_dynamic_analysis_gpu.ipynb",
+      "bytes": 16120,
+      "sha256": "2768c6f92aa2eece2607e1790d5408ef96795c43b580db8a9cbe30457e100263",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/GPT_oss_20b_longer_context.ipynb",
+      "bytes": 15131502,
+      "sha256": "1183fc0035859abff5a013ef6510976a0e1e576938272d8c1e7f222eeecc6ef6",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/LLM_test_companies.ipynb",
+      "bytes": 230767,
+      "sha256": "ce8ba7ea9374d666b2cb4cda48fe076e3fd58b8d18bc0ba56811ac3d4fa7f3c7",
+      "reason": "Separate three-company weighted/binary prototype"
+    },
+    {
+      "path": "source/MODERNBERT_PAPER_REPRODUCTION.md",
+      "bytes": 14838,
+      "sha256": "4e36b3dcc2213a6a11efc9387be1402bd6467fd1e71745141e2f8e9d74cdae3c",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "source/Summary_statistics_extract_cleaned_5_31.ipynb",
+      "bytes": 2401285,
+      "sha256": "d8f08a4ac5fdd8a319b1ca1493446dc32df6f4f879785e6eda12dfd14bf00303",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/aggregate_modernbert_panel.py",
+      "bytes": 7005,
+      "sha256": "bd3adf9df31d2b5e64bd3586fac93615ac938e17534a54c51a616f527c7a807b",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "source/analyze_cdp_2017_japanese_language.py",
+      "bytes": 17284,
+      "sha256": "fff6f0f8e28d29883d98b47e7eba9e8ba56a495270bfbc13b02d70bae5c0db25",
+      "reason": "Language/length reviewer supplements absent from the paper"
+    },
+    {
+      "path": "source/analyze_cdp_2018_japanese_language.py",
+      "bytes": 12688,
+      "sha256": "ffeaff603432cbe2c996df3f447ec44feac9c5a5bf96a252c66a098cb39f5206",
+      "reason": "Language/length reviewer supplements absent from the paper"
+    },
+    {
+      "path": "source/analyze_cdp_emissions.py",
+      "bytes": 5341,
+      "sha256": "9b44f5d24b2519d9c3f64f925d6163b8773b38079d8b4504698b17e87f3eb404",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "source/analyze_cdp_table_evidence.py",
+      "bytes": 5892,
+      "sha256": "30ab8ce34ca47138efac3ca2e141f8fba4a316a11491ad4083841cbcfdc6861a",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "source/cheap_talk_outputs/PILOT_REPORT.md",
+      "bytes": 4880,
+      "sha256": "39e36ffb09c9453591ae340630f58781476a71ae396f7642682546a43fb935cf",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "source/cheap_talk_outputs/TEMPORAL_REPORT.md",
+      "bytes": 3362,
+      "sha256": "e615dd13729f77b9d02286a545445467887891f78ee5b92009459cf3d2316d5a",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "source/cheap_talk_outputs/cdp_emissions_association.json",
+      "bytes": 798,
+      "sha256": "4fb638786f418cce0fddac23a54d3f7d6ea226a66b6cd6d19620994bf9fe0a4c",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "source/cheap_talk_outputs/cdp_table_evidence_summary.json",
+      "bytes": 4928,
+      "sha256": "fc374b151919f2b625ae87c34f6632194c53bba0e1ab9ed060cf7e533da43d43",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "source/cheap_talk_outputs/modernbert_four_task_metrics.json",
+      "bytes": 3013,
+      "sha256": "cf02e00990fe8475233858ad1fc98a215b38fb240a6591ea8d72414893d987ab",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "source/cheap_talk_outputs/modernbert_full_panel_summary.json",
+      "bytes": 10463,
+      "sha256": "a3beb84034c6cf82b0dd46f6d9e4a2f321b64fdc3125241dca103530c255e65d",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "source/cheap_talk_outputs/modernbert_temporal_test_benchmark.json",
+      "bytes": 1033,
+      "sha256": "c30dfc4e15f68dfde2e834aaac36f85ae2c243f36bf133e6905a76e65084fa86",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "source/cheap_talk_outputs/modernbert_test_benchmark.json",
+      "bytes": 1031,
+      "sha256": "5d9f728bdab0db0acd0b8cc88fdd17605ba7acb824569fb56ca96506e337f05d",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "source/cheap_talk_outputs/original_test_benchmark.json",
+      "bytes": 727,
+      "sha256": "b478241f2f5ca1377a8d760e49764235fcc002ae48342cfb3eeb8ba590f4ef53",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "source/cheap_talk_reproduction.py",
+      "bytes": 21359,
+      "sha256": "c12bf02c0d86dbbbcb3ffb91bf84d282d9542b2e637a844967e46b57dfdfa226",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "source/data/language/README.md",
+      "bytes": 1851,
+      "sha256": "d21563c97952bb0340f4dd79f14af9d15ffa636b6d47d19a3b44972c070906d1",
+      "reason": "Language/length reviewer supplements absent from the paper"
+    },
+    {
+      "path": "source/data/language/cdp_2017_japanese_alist_matches.csv",
+      "bytes": 6247,
+      "sha256": "d17042638c24b84d1781f67a916a73d275ffd3303f5d34dfdafce91cec7c3ae8",
+      "reason": "Language/length reviewer supplements absent from the paper"
+    },
+    {
+      "path": "source/data/language/cdp_2017_japanese_alist_summary.csv",
+      "bytes": 272,
+      "sha256": "46f8947d40e3cfd6e22924f42883a2a00c32ef01c665143a9150f44e37b2eee1",
+      "reason": "Language/length reviewer supplements absent from the paper"
+    },
+    {
+      "path": "source/data/language/cdp_2017_japanese_score_descriptives.csv",
+      "bytes": 2601,
+      "sha256": "29bca88e2d4aebd25e69e025e6f0d880923c1f5b4f78a36b5084d2f3da7f05f3",
+      "reason": "Language/length reviewer supplements absent from the paper"
+    },
+    {
+      "path": "source/data/language/cdp_2017_japanese_score_omnibus.csv",
+      "bytes": 1384,
+      "sha256": "988de8ab82eb3cc108090d7af4a8488b505a7b9438a8e3963bbf82bcdb5be76d",
+      "reason": "Language/length reviewer supplements absent from the paper"
+    },
+    {
+      "path": "source/data/language/cdp_2017_japanese_score_pairwise.csv",
+      "bytes": 5651,
+      "sha256": "17e5ef23d9092bf48a4cb5f3e1cb5257ca9d8cbcf086b7d9f1cf4bd1901f4075",
+      "reason": "Language/length reviewer supplements absent from the paper"
+    },
+    {
+      "path": "source/data/language/company_response_language_2017_japanese_rebuilt.csv",
+      "bytes": 22236,
+      "sha256": "a329069a23f9979eed3824181ba04b69827964483beddb7323a3fd593cfa2d78",
+      "reason": "Language/length reviewer supplements absent from the paper"
+    },
+    {
+      "path": "source/data/language/company_response_language_2018_japanese.csv",
+      "bytes": 5909,
+      "sha256": "468fc5b9b2e2dd39091a580c758d291be9d93fbeaf29943c66b15b5941e89b50",
+      "reason": "Language/length reviewer supplements absent from the paper"
+    },
+    {
+      "path": "source/data/language/company_year_japanese_script_screen_2010_2020.csv",
+      "bytes": 863685,
+      "sha256": "3abd844e43e5dcb04430c2f92f67d7ab73fbee61349a7cf8b755407a07815efe",
+      "reason": "Language/length reviewer supplements absent from the paper"
+    },
+    {
+      "path": "source/data/language/japanese_script_screen_counts_2010_2020.csv",
+      "bytes": 249,
+      "sha256": "441962ad1c30cc21af094583a48fd49ef5c3bf4607a2e899611bfe3e43d67f10",
+      "reason": "Language/length reviewer supplements absent from the paper"
+    },
+    {
+      "path": "source/data/language/response_language_counts_2010_2020.csv",
+      "bytes": 559,
+      "sha256": "24326a3287659756123acdecfaf1dcd74ed11792059583eae3e55d1d22d68120",
+      "reason": "Language/length reviewer supplements absent from the paper"
+    },
+    {
+      "path": "source/data/synthetic_data/2010_syn.txt",
+      "bytes": 19454,
+      "sha256": "27e41487cffc704688cff394d9ee28417ba64601ac6da83393341b09d0b95a23",
+      "reason": "Synthetic-response experiments absent from the paper"
+    },
+    {
+      "path": "source/data/synthetic_data/2011_syn.txt",
+      "bytes": 14064,
+      "sha256": "c7bcf920eeb78574adf95b4f2efbe57bb0a8db0cbdfebb96e11975a89165c044",
+      "reason": "Synthetic-response experiments absent from the paper"
+    },
+    {
+      "path": "source/data/synthetic_data/2012_syn.txt",
+      "bytes": 20266,
+      "sha256": "8b387560527a44fae0e12c8800260d7ceb7c2ce1ad1370b814396e8238e3b0e6",
+      "reason": "Synthetic-response experiments absent from the paper"
+    },
+    {
+      "path": "source/data/synthetic_data/2013_syn.txt",
+      "bytes": 21345,
+      "sha256": "24e06ae9d1b6159173451687ea598058db7f4f9183a40548ad51b3bf0da3dc08",
+      "reason": "Synthetic-response experiments absent from the paper"
+    },
+    {
+      "path": "source/data/synthetic_data/2014_syn.txt",
+      "bytes": 15283,
+      "sha256": "b6ebad205262d7bf1b7ace464c1b53e9bf69822a0f6f433ee7f24758df412d3f",
+      "reason": "Synthetic-response experiments absent from the paper"
+    },
+    {
+      "path": "source/data/synthetic_data/2015_syn.txt",
+      "bytes": 24974,
+      "sha256": "9a8b1c71f0408792ec3a0c1bcb511ac4c5b22e6574b8c675ce2c3b009020bd89",
+      "reason": "Synthetic-response experiments absent from the paper"
+    },
+    {
+      "path": "source/data/synthetic_data/2016_syn.txt",
+      "bytes": 31727,
+      "sha256": "43e4df751639ccbd0ec2d67a1d5a20ef3ba7a80346b832527b5554067014e8f3",
+      "reason": "Synthetic-response experiments absent from the paper"
+    },
+    {
+      "path": "source/data/synthetic_data/2017_syn.txt",
+      "bytes": 22096,
+      "sha256": "9d09126c044bc5062b7ad528f103b6c3cf4c1ede043d82d36fe3fb11cebac973",
+      "reason": "Synthetic-response experiments absent from the paper"
+    },
+    {
+      "path": "source/data/synthetic_data/2018_syn.txt",
+      "bytes": 36804,
+      "sha256": "02d13e019645da6223b299c529a10edc3a681b2df3f1cfe719241a3187e63857",
+      "reason": "Synthetic-response experiments absent from the paper"
+    },
+    {
+      "path": "source/data/synthetic_data/2019_syn.txt",
+      "bytes": 29545,
+      "sha256": "a44706b5b248802143f48bd785f22b83443371c9b185253c2d4eea4f94688700",
+      "reason": "Synthetic-response experiments absent from the paper"
+    },
+    {
+      "path": "source/data/synthetic_data/2020_syn.txt",
+      "bytes": 114996,
+      "sha256": "2169fd02a312b5cd126c38899b596aafa6509eeac1eb3f9f90f2cbd23369329d",
+      "reason": "Synthetic-response experiments absent from the paper"
+    },
+    {
+      "path": "source/data/synthetic_data/automate_20_syn_answers.ipynb",
+      "bytes": 1148892,
+      "sha256": "72837fd3e95bd145c6861f355f59706e6ad9d4ce9e0dac13cef07899e9fbe975",
+      "reason": "Synthetic-response experiments absent from the paper"
+    },
+    {
+      "path": "source/data/synthetic_data/gpt_annotated_all year.txt",
+      "bytes": 334996,
+      "sha256": "48b070939c2e5eee5ce76832dafbf188c16c6fbdba5fb25edc6e74a9e9bbc4cd",
+      "reason": "Synthetic-response experiments absent from the paper"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/combined_coupling_delta_good_minus_bad.csv",
+      "bytes": 1664,
+      "sha256": "7692290f2cf06414291cfefebafd9e999eccde41f8507477d82b6e9dc46ceaa7",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/combined_information_flow.csv",
+      "bytes": 48126,
+      "sha256": "d8974c008c9facb5c50f31374fd6509f4471d38921761c45820b7d3bfd4a4a64",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/combined_layerwise_group_tests.csv",
+      "bytes": 7495,
+      "sha256": "a129fce342c5c5c129d4213fd1658601c1b51fc206ac6e68af7ea5ee365ce530",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/figures_pubgrade_summary/DELIVERABLES_AND_LAYER_CHANGES.md",
+      "bytes": 16080,
+      "sha256": "68a8ea1ef678b2946b659f95586ab432d289b52a1f1ef8a055b0f2ac926bce6b",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/figures_pubgrade_summary/fig1_answer_trajectories_good_bad_fdr.png",
+      "bytes": 237935,
+      "sha256": "cd396241f5735d18b9e81b511cfe2a72029423809979d93fb15ade7e28840588",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/figures_pubgrade_summary/fig2_answer_deltas_fdr.png",
+      "bytes": 191467,
+      "sha256": "19987b42bba229f40894fa4840c7c7657afc353e65c780b7be70780bd00e4240",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/figures_pubgrade_summary/fig3_combined_coupling_deltas_fdr.png",
+      "bytes": 202432,
+      "sha256": "4debd0454a118c3ea7cb95365679de8bceea72cb7fb7c2652c0f30086a702f5d",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/figures_pubgrade_summary/fig4_attention_bridge_deltas_fdr.png",
+      "bytes": 230537,
+      "sha256": "b3a67a9965940166008c65bc51ad9328840968185344b16baeb1f4ddb6fe7480",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/figures_pubgrade_summary/fig5_cliffs_delta_heatmap_fdr.png",
+      "bytes": 129038,
+      "sha256": "2842440c385a983ac517e8c6736e2a4a80e141cf83a7fc2eade33d0eab51eea0",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/isolated_cross_component_cosines.csv",
+      "bytes": 58549,
+      "sha256": "2f7d8963f2d38b9fa51a2848206678c32f1c31fa10362fe1af8116dc3c45a062",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/plots/combined_coupling_deltas.png",
+      "bytes": 110465,
+      "sha256": "be8a5ff22bd852a18b645fa0a30a11f17a24613a16d87bb2113b61fd1993efda",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/plots/combined_qa_cos.png",
+      "bytes": 115564,
+      "sha256": "67e977c129be4751a6751762cc7be4018a53a49d4b0628b2fdea948d8516fd7e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/plots/combined_ra_cos.png",
+      "bytes": 131770,
+      "sha256": "6d722d4fcf59fd866ecc63d20cba7d2dfd47819fc4057c16534eb752066e005f",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/plots/combined_rq_cos.png",
+      "bytes": 69410,
+      "sha256": "f3aa91b36ceb75d1b916834bc300f74356d7fd8026e51df99b2167837fff2214",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/plots/isolated_cross_answer_question.png",
+      "bytes": 153423,
+      "sha256": "e1c8e0a4e5156a6a41c47fcb3a5441b1a5db6e25f5d44ccec05beb262837236a",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/plots/isolated_cross_answer_rubric.png",
+      "bytes": 189386,
+      "sha256": "a4ae947d681b11613d30028f9753d42a304465a43a8f1a9011afa59f446d7fcc",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/plots/isolated_cross_question_rubric.png",
+      "bytes": 93522,
+      "sha256": "3bc4b1a0f615417aa66406c7e484a83c303aadbe2e7473c79cbce676d23fa5e8",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/plots/single_answer_cosine_entropy.png",
+      "bytes": 166861,
+      "sha256": "d11576e5219d471b995dad818b98b3efb19b92625a842c73ce764ff8cb9f7036",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/plots/single_answer_effective_rank.png",
+      "bytes": 139290,
+      "sha256": "a998b6be54cd096561067e9c072b426a864d170f6bfbc0a406788680e5be869d",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/plots/single_answer_mean_pairwise_cos.png",
+      "bytes": 138053,
+      "sha256": "5bab1ff0454dfbcc98d3d66cae2d2859513469c37cc1c780bd90ff05d840b0e6",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/plots/single_question_cosine_entropy.png",
+      "bytes": 78175,
+      "sha256": "9c7a728a5809e9b82c240ddeaf1f30c8f8e1fcb499be07fda9708a59b3eb2452",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/plots/single_question_effective_rank.png",
+      "bytes": 71873,
+      "sha256": "b3e0c2e53bca0bd91017b76fc2195cc674665b689c6b40cf51daa3d188544fc3",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/plots/single_question_mean_pairwise_cos.png",
+      "bytes": 70949,
+      "sha256": "da0d6547fbcdfe040699720a252c08a741d3f004d4df1dfe7f7d2d53d8abf09e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/plots/single_rubric_cosine_entropy.png",
+      "bytes": 83691,
+      "sha256": "7288fe704d6259265b8860a553be6fa442537bb821725fbf1f174b57bdc437a9",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/plots/single_rubric_effective_rank.png",
+      "bytes": 74213,
+      "sha256": "9b024c2ff8d54712dbb15afd65abfc7b8f1a70a80c1ca7c1021a908fff31addd",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/plots/single_rubric_mean_pairwise_cos.png",
+      "bytes": 73892,
+      "sha256": "b71b3ac6fbdd915a00953d599d6b2e3d33bcaba8326278b997759f3b8e466e9c",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/publication_combined_effects_fdr_by_layer.csv",
+      "bytes": 22730,
+      "sha256": "335266b97bb0d83d2944c2492a7e3349a4665094982c0b71bd5226bd6953d2bd",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/publication_compact_effects_fdr_by_layer.csv",
+      "bytes": 34316,
+      "sha256": "ecbf55e0e9ee1f74160e63e6c33bbd77292ae3d14d5cc5e54897ba7b834e653f",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/publication_single_answer_effects_fdr_by_layer.csv",
+      "bytes": 11717,
+      "sha256": "97428b2eb1be732972f1fd6ca4862723c8631adc3e8f7ad6626ea8e35d2e8551",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/run_metadata.json",
+      "bytes": 1004,
+      "sha256": "d95c9ea0c5fe603c19b3855bc86dc88ef20dfd8f070568298a3ab20152bb5a2c",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/single_layerwise_group_tests.csv",
+      "bytes": 18946,
+      "sha256": "6acba6a5e9ab29033a6a4b04c315a1b6f64a2c54fa1aa240fa3737b779f88009",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/gptoss_n6/single_scenario_observables.csv",
+      "bytes": 89271,
+      "sha256": "00758d2984f037879e2a2cc2e5c3fa5f1085a4694a395ffe97991db495cd6226",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/00_base_all_scores/README.md",
+      "bytes": 513,
+      "sha256": "92b4636f1c6ce03a3eb0959de426e6e608ff22f32c22fb0fe8f0a6812bcb66fe",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/00_base_all_scores/layerwise_component_coupling.csv",
+      "bytes": 3080834,
+      "sha256": "73e582bf5b92b1dbfbb994c8809384dd991132295ba5916ab7274150d23b7096",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/00_base_all_scores/layerwise_component_observables.csv",
+      "bytes": 5029908,
+      "sha256": "0352cde033e01dbf7904d7d0423f66b37d32df2f20312767773950b036c40947",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/00_base_all_scores/trace_inventory.csv",
+      "bytes": 21522,
+      "sha256": "0d8c92bfeef73a58a3313f05fca719979547104dbcc9104cd621c6a37d39be56",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/README.md",
+      "bytes": 1663,
+      "sha256": "75abc33840871f6b7c7cdc48a05542c62c84d475957a4bb3346bdd97712e7fe1",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/combined_score_metadata/README.md",
+      "bytes": 1217,
+      "sha256": "08ec40fb1a0637675f1e80a1e445f90fa13b01bfb74a2288690d76d814f03a88",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/combined_score_metadata/combined_score_distribution.csv",
+      "bytes": 133,
+      "sha256": "232481e808ed2d7b3f3b5fe52157d67c6e892608623796341409b79007b3dca6",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/combined_score_metadata/combined_score_distribution_by_group.csv",
+      "bytes": 237,
+      "sha256": "914197948ce6d863f72f1b9c5462f43c6c4bb40ffb07dc789ab7aefbc6a1834c",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/combined_score_metadata/combined_score_distribution_by_source.csv",
+      "bytes": 140,
+      "sha256": "104899d7ce67dac2e443a391c1332a00512e6b616fc91e3aca662bd4b1b1f8c7",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/combined_score_metadata/combined_score_inventory.csv",
+      "bytes": 14604,
+      "sha256": "d89fd6d20e9297353990a0e28fdebda15d907899be7c573fbfa1069fd6cf14d3",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/combined_score_metadata/figures/fig_score_distribution_cases_kept.png",
+      "bytes": 68160,
+      "sha256": "95a78f5fe504e28fa34f314a5bc798d680ef8e88ee2f6763fb71e2eab83239c3",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/figures/effective_rank.pdf",
+      "bytes": 17675,
+      "sha256": "a903e989bc9d5fd3a4d12c8e446615ba0c8fcafacd26a5238cb6b33b59700f08",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/figures/fig0_score_distribution_cases_kept.png",
+      "bytes": 63693,
+      "sha256": "ec87abfc164f3db8c95bdf5356fa0f7a42808a222b948a4b819793aa5d94b4ad",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/figures/fig1_generated_all_panel3_effective_rank_data.csv",
+      "bytes": 19602,
+      "sha256": "86ba2a8df72c832f0f8cc699cffae8f5c000562aa9aa87d0fc0b832ef424af95",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/figures/fig1_generated_all_panel3_effective_rank_raw_values.csv",
+      "bytes": 465828,
+      "sha256": "e35a4b056c42f0d5f465aa8ecd9d0a12aac3684d5b1bf6b5832ec8b11a00cc62",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/figures/fig1_generated_all_trajectories.pdf",
+      "bytes": 29471,
+      "sha256": "5e8214a8da9a48e1331fb1ec82f74110f0701e373b2e57756dd90d318d189b99",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/figures/fig1_generated_all_trajectories.png",
+      "bytes": 272954,
+      "sha256": "a59ffcf516897fad8acf649277816996ee888d1be645ace25ebdd0930c850f2e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/figures/fig1_question_response_trajectories.png",
+      "bytes": 273329,
+      "sha256": "79d8218f38a7576ec452ed310a246d45e5e735d108d388fa99f6aef8e18ad3aa",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/figures/fig1_rubric_trajectories.png",
+      "bytes": 239826,
+      "sha256": "a8b20e7fa1610048462f936569a5176ac481d7d122b4f0ca69a477a5c28b97ac",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/figures/fig1_score_trajectories.png",
+      "bytes": 272279,
+      "sha256": "23cc1ccc77807defbfcac9bcfe87240103a15617a549970352ac1f9ab4469f39",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/figures/fig2_score_token_deltas_high_minus_low.png",
+      "bytes": 198916,
+      "sha256": "7155b28051186c00d69bac191b55e558de6ec517be8f98c8f18171b4e7cab990",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/figures/fig3_component_coupling_deltas_high_minus_low.png",
+      "bytes": 154099,
+      "sha256": "9273070dc2ef6ea8c99fb659f0b0af3e36a3b0949918cc245b0ab8d4c0d1e6df",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/figures/fig4_cliffs_delta_heatmap_high_vs_low.png",
+      "bytes": 109904,
+      "sha256": "1698e4a94b5a1ce16aaef96540fce316a60f354240292500e932e626b1c6b081",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/layerwise_component_coupling.csv",
+      "bytes": 3087854,
+      "sha256": "89acbdca9bbe5a1913c4aa8824f447bc0f7f671c9cb5b4791b6cfd7bcd68d3c7",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/layerwise_component_group_tests.csv",
+      "bytes": 130816,
+      "sha256": "f46259434519e0b20b5f5c36d88c94f62a1eda9067aa455455664599b4465fcb",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/layerwise_component_observables.csv",
+      "bytes": 5039268,
+      "sha256": "b7751ea1a43fc406398d627235c1020d3464ac16f542d5a87a5ab3acd7822a77",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/layerwise_coupling_group_tests.csv",
+      "bytes": 35691,
+      "sha256": "a89794ada21269033ec1bf395ba6d5c45418b2f50e6eb5e621d9b2cf478be722",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/01_three_groups/trace_inventory.csv",
+      "bytes": 19817,
+      "sha256": "e841d54796b595d5030b8cacfc2445b269cedc21a17e067f7ba4b9d9e0d22925",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/README.md",
+      "bytes": 1208,
+      "sha256": "5bd408f084c50a2da4cfcb027b767786643249c1a1e46c7dc39f556fac70b15a",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/combined_score_metadata/README.md",
+      "bytes": 806,
+      "sha256": "26121e88db48410389b49cc0875d6345da8e3b577a4d005642a2dd137285efed",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/combined_score_metadata/combined_score_distribution.csv",
+      "bytes": 61,
+      "sha256": "d8c53a96a6bbddc5a50e5442ef7e7b5a2cc95e2619f9bc537143fdc27968eb2f",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/combined_score_metadata/combined_score_distribution_by_group.csv",
+      "bytes": 94,
+      "sha256": "e42022847b9c8f166ed16603793df0e6ec0cb8e3450f6aad16681de5563f70fb",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/combined_score_metadata/combined_score_distribution_by_source.csv",
+      "bytes": 121,
+      "sha256": "d13ed503da40d43e8ecfea2a3c5adde5811e730aa0e9e82bc62250273f2e7ad9",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/combined_score_metadata/combined_score_inventory.csv",
+      "bytes": 7933,
+      "sha256": "2dc5a035029a26c1a79230f196ecaecb5c582c18e3a757023b2bcad3052e2689",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/combined_score_metadata/figures/fig_score_distribution_cases_kept.png",
+      "bytes": 59164,
+      "sha256": "18c36927b95fbc476b7e01db3fc596693e70a04b21c7f1e1c728ec69889058f0",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/figures/fig0_score_distribution_cases_kept.png",
+      "bytes": 54981,
+      "sha256": "d00fada3f0fd3bfd4485373b3103659236f1c12e9c26a3e0da41ac2b1d9646c9",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/figures/fig1_generated_all_panel3_effective_rank.pdf",
+      "bytes": 16081,
+      "sha256": "f483ff9f909c93bddfa0c2bf889faf9ed1e504e69658adcbd4233255887cdaef",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/figures/fig1_generated_all_panel3_effective_rank_data.csv",
+      "bytes": 13006,
+      "sha256": "c1b569967730c5a2909cfe5c6fe85264451a9966a9f21f060afb78443cee5eb6",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/figures/fig1_generated_all_panel3_effective_rank_raw_values.csv",
+      "bytes": 267418,
+      "sha256": "0518fc33ee0dec42258b782f7291b3203e1a9622c57a8696ee55521239a0fcde",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/figures/fig1_generated_all_trajectories.pdf",
+      "bytes": 25285,
+      "sha256": "fa531de526dec0fd4ab7dbea1fb9e87c270d7d70b1aa404e591591c3efa80a9e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/figures/fig1_generated_all_trajectories.png",
+      "bytes": 241072,
+      "sha256": "58172bbb97f953c7496ce91bd9813665130745d9cc171a041e4f73eb4aeb87d0",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/figures/fig1_question_response_trajectories.png",
+      "bytes": 243561,
+      "sha256": "b299ba093ff59665e99ce6012eb0b315a60e7ab36f763b9eac5df6a01ef984b9",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/figures/fig1_rubric_trajectories.png",
+      "bytes": 226720,
+      "sha256": "4e02388f5e01bc08dc65a57ea258e2a07df28e2a5d791519a70717f104978c1c",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/figures/fig1_score_trajectories.png",
+      "bytes": 235024,
+      "sha256": "cbfb90edb74ec21cca56481f931845facd76b653841ac8e332c875256027f347",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/figures/fig2_score_token_deltas_high_minus_low.png",
+      "bytes": 172451,
+      "sha256": "b60d21e00e3ec95e745b0445f9e49ce7b5bd666d77eefa435b49c4979d574a3e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/figures/fig3_component_coupling_deltas_high_minus_low.png",
+      "bytes": 142382,
+      "sha256": "12c820750e6a8c2e9760c67860a0808f4106cea38ddb67a844b282d5085beec1",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/figures/fig4_cliffs_delta_heatmap_high_vs_low.png",
+      "bytes": 111208,
+      "sha256": "ba0062efdafd144c65d2647d4ebb1213e3015746614b18aa2a1c707c497d9e1e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/layerwise_component_coupling.csv",
+      "bytes": 1784361,
+      "sha256": "0b9b62674d1643f8265d8607fc282ae2c4404a8828c091a8c1a8bf367661c447",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/layerwise_component_group_tests.csv",
+      "bytes": 125326,
+      "sha256": "3e0b0c6b573b58ab7d8fe41891ed4d9c39ffd05046b013a28b877193406ea5c9",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/layerwise_component_observables.csv",
+      "bytes": 2910697,
+      "sha256": "b9528ffe5d3aba2e7c09b64f2f929067505b0948bd90e390eb1b69b09336436d",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/layerwise_coupling_group_tests.csv",
+      "bytes": 34189,
+      "sha256": "947b16d5610e0d77ea7ca7e0fe9443d6f11be373b39db405e08031def2b02e74",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/02_extremes/trace_inventory.csv",
+      "bytes": 11524,
+      "sha256": "60b0fd82a0041b9dd1ecdaab0774371e0a4c6e1b81c9980e5b917f124e0c5294",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/dynamic_analysis_outputs/layer_versions/README.md",
+      "bytes": 771,
+      "sha256": "947d2955a0cc27f865e019b030b3d33e061c0f3883e4542ce8823531c09f32d5",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding/Data/embedding_data_frame.pkl",
+      "bytes": 8467263,
+      "sha256": "4effeab1e9ded43cee8e18fe6c93cbf565e6f7b67bf270c760c5b69f7f06794e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding/Data/negativeanswer_embedding_list.pkl",
+      "bytes": 158210,
+      "sha256": "efaf3404577638231ac1133c33a65aaf8ab818b12b4d3a177ea909b66f590609",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding/Data/noanswer_embedding_list.pkl",
+      "bytes": 158210,
+      "sha256": "4e2700e0736f27306e0fc143af166e57e224c3d699bef8eafca8ba1dc0d9f9a1",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding/Data/positiveanswer_embedding_list.pkl",
+      "bytes": 158210,
+      "sha256": "0aa57e69eb4bb7fcec71f952d3474bc6bcf0d0c2eb3fe07fd3415f17e5fc7504",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding/Data/question_answer_pair_data_frame.csv",
+      "bytes": 1268839,
+      "sha256": "5051d5c12f669f7e8b69bd1c88f511d979809e32b24739dda1bafea1ec58d75f",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding/Data/question_answer_pair_data_frame_synthetic.csv",
+      "bytes": 348697,
+      "sha256": "b82f9b84b23e9a8752119c6657350af6631fad1be343de292cb3d5367c206331",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding/Data/question_answer_pair_data_frame_with_synthetic.csv",
+      "bytes": 1617536,
+      "sha256": "6701a96821272b7df46bfcd5ec903f0a4addc6132d3f3ac8cc468869a5260ac6",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding/LogisticRegression.ipynb",
+      "bytes": 3069608,
+      "sha256": "561c3f1d8ebebdaf885669616fae465f2d67aecaae1371ae7f392966408ff00f",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding/Sentiment_Analysis.ipynb",
+      "bytes": 1393512,
+      "sha256": "afb58227eb4570b07c4c58deed9a4a80ae44592fbdb8c4376269dbe9fb5f722d",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding/ae_reg_outputs/joint_ae_reg_best.pt",
+      "bytes": 16061080,
+      "sha256": "4020fd1605ea307214ee6dcd02ab06ae3c5c091b3c2f99a4be988f1ec1176704",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding/ae_reg_outputs/latents_and_preds.csv",
+      "bytes": 88922,
+      "sha256": "5f3b6fcf8a601e8b7c4c78462d82137ef7d39bfbde7f438d5b19ef08f0d3621e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding/ae_reg_outputs/training_log.csv",
+      "bytes": 19163,
+      "sha256": "ea6e32e98eff65ad83cb81c6aee028f53d4ee4147cc47cf8f293a26dd3aecdd1",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding/analyze_embedding_20251109_HH_autoencoder.ipynb",
+      "bytes": 223872,
+      "sha256": "3ad578ceb22c55db146cc83aa5cf511381712ebffa488160c2b457c9664eebe1",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding/dynamic_token_analysis.py",
+      "bytes": 29155,
+      "sha256": "dc1be18a0085bb3150701f86d70934bab4cef53bb5b5a1454a578546f48cacdd",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding/embedding_calculation.py",
+      "bytes": 9126,
+      "sha256": "95e20771fa3b686bcfd8e965cbdc6e813324e51355d6bcc9a5c822545d9d6a7c",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding/embedding_calculation_baseline.py",
+      "bytes": 7965,
+      "sha256": "af292fa2cb99083f7dc4f2a7c94cede75b6f81cbd8e1296d95fb86bdfc33403e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding/embedding_calculation_synthetic.py",
+      "bytes": 27935,
+      "sha256": "5c0ab3384e173171bceb87d68081284c90ab79a1ec3450fa99533478c903cc63",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding/layer_trace_dynamic_analysis.py",
+      "bytes": 29150,
+      "sha256": "46195b063367e66d28e1a5ab8c3ac6f513df91f46ef56b3f8303523009de5b92",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding/plot_beta_vae_joint_sample_trajectories.py",
+      "bytes": 28439,
+      "sha256": "4163c1be0768a4a8c26cc9c90c0f81c79b6b052b530aa7c0f0dd006bbaf5775c",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding/regenerate_model_layer_interv2_versions.py",
+      "bytes": 28070,
+      "sha256": "6a748246880f9c8967a9a2c785e845b06849d4a6cc7823c6a666c4804d877535",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/compare_baseline_vs_synthfit.py",
+      "bytes": 7416,
+      "sha256": "2cda25a42796e588f7c4710b6b83d6aac7548a273391b65dab7e1591b4579782",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/convert_pdfs_to_clean_png.py",
+      "bytes": 10098,
+      "sha256": "e0cb9d505bfd9e5b6a18b1a462853dad5a08d67b42787cd375d34a036d588495",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/dimensional_reduction.py",
+      "bytes": 58026,
+      "sha256": "1d20198c3d8bbcd730acda3384f6b516fb3048a009293d47b6aa68f6d1721d1c",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/dimensional_reduction_synthfit_project_all.py",
+      "bytes": 33954,
+      "sha256": "0b9113ea616f360dcb04ae4502440c98dbc2ec3040af3264a05ee03502e03e20",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/export_synthfit_trajectory_and_r2.py",
+      "bytes": 8159,
+      "sha256": "0c55af5ad435c5d86e89bd6914d43ba561f3ac86334563fa4a53f3b20e09750e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/generate_embedding_qwen.py",
+      "bytes": 8028,
+      "sha256": "e6c70cbe83b1bf8f3619f11eb7575b7d3b3242c885fb8cf0a8391df72082a498",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/generate_embedding_unified.py",
+      "bytes": 16413,
+      "sha256": "d92af05048247bdd7672b8e8c7415f355033647ff9f70f77fb078322b4d433f5",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/load_data_plot.py",
+      "bytes": 6479,
+      "sha256": "cdc6cf04a2d688beb57e370c5b5ee92eb233fe62fac2a1b5890437ed479ad3cd",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/actual/openai/beta_vae_joint/trajectory_figures_beta_vae_joint_top5/trajectory_beta_vae_joint_top5_actual_openai.pdf",
+      "bytes": 275622,
+      "sha256": "09aa4d82c069182b08bd4ec37e681cd7aa920f8513fc2c723dce52c09657ed9e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/actual/openai/beta_vae_joint/trajectory_figures_beta_vae_joint_top5/trajectory_beta_vae_joint_top5_actual_openai.png",
+      "bytes": 685930,
+      "sha256": "bd5323d9c1be5d24b0721bfc2020044b313342e925291d3758754db24352ad30",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/actual/openai/beta_vae_joint/trajectory_figures_beta_vae_joint_top5/trajectory_beta_vae_joint_top5_actual_openai_companies.csv",
+      "bytes": 76,
+      "sha256": "5a8a5c4365f4ada73b221c97539a5c45b8f26e7475838e1e2e0b16044bbbc919",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_joint/beta_vae_joint_latents_d2.npy",
+      "bytes": 162792,
+      "sha256": "c136f2225a4bad55a0b02936c140a1201f5578063ef82be28b42674f93a858ca",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_joint/beta_vae_joint_pred_d2.npy",
+      "bytes": 488120,
+      "sha256": "f35a86540d77721f6c3d0b93c6ead30505239ab4fd526b42ca8fcd8c88210216",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_joint/gemini_vae_joint_latent_color_PRED_Total_Score_d2.pdf",
+      "bytes": 395452,
+      "sha256": "ee7a406123433369bf67999fb782e880e9ce19854ed5083e75d9888a908c1d40",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_joint/gemini_vae_joint_latent_color_PRED_Total_Score_d2.png",
+      "bytes": 623515,
+      "sha256": "e9a2819daf90831eb477f1fd15b62b299d255f7b693dd2249dab7b925af47f9c",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_joint/gemini_vae_joint_latent_color_Total_Score_d2.pdf",
+      "bytes": 348838,
+      "sha256": "adba7efc208114e4293784a32f4e484c7c9958551a7eeb09e865f62fad83c322",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_joint/gemini_vae_joint_latent_color_Total_Score_d2.png",
+      "bytes": 623689,
+      "sha256": "aea7caba5dbaa1a790594ab42f2a07b1ec5d3b05645fd45c2f2505a474c0c091",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_joint/gemini_vae_joint_latent_color_Year_d2.pdf",
+      "bytes": 311180,
+      "sha256": "ee2e863708fd93f2e8704f3e8137b6c318879e119209409d922995bf531493be",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_joint/gemini_vae_joint_latent_color_Year_d2.png",
+      "bytes": 622292,
+      "sha256": "9d75c55412a65db8436f661935acebf6779a2e43fa7082d4687fe5471fbcadbc",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_joint/gemini_vae_joint_latents_d2.csv",
+      "bytes": 2712539,
+      "sha256": "26c08178923acf70c7bb5f762674ea622bbcbc28a85b8139c6ee54bc8d084507",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_joint/joint_vae_reg_learning_curve_d2.pdf",
+      "bytes": 18963,
+      "sha256": "79849ca21e2b63a0b26240b42bc2e5664e055e5e5e8f5969caaba7c6b16e054a",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_joint/joint_vae_reg_learning_curve_d2.png",
+      "bytes": 168412,
+      "sha256": "f5d4080b478a28b7f9e8695b2180420b4d9fa80d3f364d9c753169898e387fd1",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_joint/joint_vae_reg_r2_scores_d2.json",
+      "bytes": 615,
+      "sha256": "08c548bcbd5144b8b7e756cf2ce9e653ce04373fcc7c8a01527b7179c7c98787",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_unsup/beta_vae_latents_d2.npy",
+      "bytes": 162792,
+      "sha256": "dff4771fde13ce9203078441ee645b3ec76f14e84f18fc7ec2bc0b400deb23e5",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_unsup/beta_vae_learning_curve_d2.pdf",
+      "bytes": 13017,
+      "sha256": "2ffa176e5bcb708a3d540952aea1b8c7e114d240d1997437dfb5b9bac967c0a5",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_unsup/beta_vae_learning_curve_d2.png",
+      "bytes": 92715,
+      "sha256": "0c83a2d591c827f809d34e5200b32fea9e28c22420aaa91ee6cbb4549c3cc24e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_unsup/beta_vae_model_d2.pt",
+      "bytes": 4215008,
+      "sha256": "159f07247625469bb2277607736b39ebc995aa9c6e4b9d2c3bf9bbcc9ade3f78",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_unsup/gemini_vae_unsup_latent_color_Total_Score_d2.pdf",
+      "bytes": 358231,
+      "sha256": "464872a729f670f82b0aa8696c9be3e5841d2c5b9ebad8ff9e245c66ca4a133c",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_unsup/gemini_vae_unsup_latent_color_Total_Score_d2.png",
+      "bytes": 1190293,
+      "sha256": "041840f3b3e641cc2f6b40631934c435ee9c9d992eca78a1b52811279c7521e9",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_unsup/gemini_vae_unsup_latent_color_Year_d2.pdf",
+      "bytes": 312499,
+      "sha256": "5e5ef9d452835e26f73d24be52e367e164662fd0ed53128687473bea75ceb7e0",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_unsup/gemini_vae_unsup_latent_color_Year_d2.png",
+      "bytes": 1198699,
+      "sha256": "688df9bf87eabefcb51fa5e735a36d5809bc37908f2b9fc8c2df66656a01956e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_unsup/gemini_vae_unsup_latents_d2.csv",
+      "bytes": 1422766,
+      "sha256": "0dddc9f96d78df228c1f377b02955a6240d74108fbc60d433f53c9052ff8a101",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_unsup/regressor/r2_scores_d2.json",
+      "bytes": 641,
+      "sha256": "a30fc45b5c90ad9f60572a6151b91b2a309e2fa208dc7a673120d6b611dc23bb",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_unsup/regressor/regressor_learning_curve_d2.pdf",
+      "bytes": 15488,
+      "sha256": "04261c6d16c4cec782fbce0d28aece337424bac8fae5ecd0011a1300cb6beddc",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/beta_vae_unsup/regressor/regressor_learning_curve_d2.png",
+      "bytes": 127591,
+      "sha256": "567ec5b91d6f50ebd019b56564a2f27dbfeba02323b916a78ab67a3d3c62c19e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/tsne/gemini_tsne_latent_color_Total_Score_d2.pdf",
+      "bytes": 366517,
+      "sha256": "5704d25efffdb5f8da48f5fb601db5248280bee69d01670060ec20eaec1f1c16",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/tsne/gemini_tsne_latent_color_Total_Score_d2.png",
+      "bytes": 1468391,
+      "sha256": "3b3e6b865def19f2fd21fd1bd7aefe7fadb027067817918d3fe19c72e5dab233",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/tsne/gemini_tsne_latent_color_Year_d2.pdf",
+      "bytes": 326281,
+      "sha256": "abbb90b31458aa86f124253d7459c2ab69c6af9862d7c31f71b84b555e3ef820",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/tsne/gemini_tsne_latent_color_Year_d2.png",
+      "bytes": 1533399,
+      "sha256": "1a7bd13efe1cb9f4a244e9bcd2f4f9cd6fb9aabecffd7820d263fadf79962392",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/tsne/gemini_tsne_latents_d2.csv",
+      "bytes": 1253274,
+      "sha256": "6d200b347a4385e950a120814dd1f2b5a5df7789fd83547f69d4a32f427afe10",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/tsne/regressor/r2_scores_d2.json",
+      "bytes": 617,
+      "sha256": "4939480e30aa44f210e327f6993c3a79dadae6eafe2fb5bc139ef528f5607a2c",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/tsne/regressor/regressor_learning_curve_d2.pdf",
+      "bytes": 15496,
+      "sha256": "09dbc5ac2c3809a9bee39bfc737fffca4e90216a5dfa42ebbbc89e7022fe286e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/tsne/regressor/regressor_learning_curve_d2.png",
+      "bytes": 112714,
+      "sha256": "b2cf61a5b7b6f1849a9031d5b2258e78424544b432a16484143e7d49c9be3296",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/tsne/tsne_latents_d2.npy",
+      "bytes": 162792,
+      "sha256": "eb7e0a045a175aa8aabb729c5fbb5915dce9b46e5edc9408fa6addede1060b3a",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/umap/gemini_umap_latent_color_Total_Score_d2.pdf",
+      "bytes": 367711,
+      "sha256": "2a82b07168bbadeb227b2aa2759740af3ccc5d1632e9de2804d11b2d662d95df",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/umap/gemini_umap_latent_color_Total_Score_d2.png",
+      "bytes": 435523,
+      "sha256": "032eb7d71c962dbd17e555a78dc828cfe8dec6ce76649bec114dc1138b257e1b",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/umap/gemini_umap_latent_color_Year_d2.pdf",
+      "bytes": 326975,
+      "sha256": "12a2ab16874e20a3179cfca8a6f77207d552ff65ac9298f693063d1dd371bfb3",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/umap/gemini_umap_latent_color_Year_d2.png",
+      "bytes": 450294,
+      "sha256": "2a3630e054dfa779a1189778352dd4a6080fcf71610c4cd83b563d0163c5683e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/umap/gemini_umap_latents_d2.csv",
+      "bytes": 1249246,
+      "sha256": "c89ba1c75182522cd059a6765c92836b01d03ff41eac8c5d8e3127ab4d9fd473",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/umap/regressor/r2_scores_d2.json",
+      "bytes": 613,
+      "sha256": "a8d98b25128207afcd9d1090809d7565468374fbd40134e60874bd8fa892cbc5",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/umap/regressor/regressor_learning_curve_d2.pdf",
+      "bytes": 16036,
+      "sha256": "b92e43bdcd6e4133eaeb7c8be7968a6d360eda2813141f2b644a3b3b60f42c6e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/umap/regressor/regressor_learning_curve_d2.png",
+      "bytes": 130202,
+      "sha256": "8b6d9616462383dff65f080e6a6cd0394ab2aa32936d58b07c96b5c82ec2460e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/gemini/umap/umap_latents_d2.npy",
+      "bytes": 162792,
+      "sha256": "0cf5b35aa492bf30aff23bf36ba19511e8651735a0cc34dea1e147d816934ac6",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_joint/beta_vae_joint_latents_d2.npy",
+      "bytes": 162792,
+      "sha256": "73a37c6241379ab67d7473aea463db75399191571afb4e95a8c0f823b4be1dba",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_joint/beta_vae_joint_pred_d2.npy",
+      "bytes": 488120,
+      "sha256": "6b041762bc7f843bfaf79d0a8463387b9a252220ba2c4e3343792bde3f0aac7e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_joint/joint_vae_reg_learning_curve_d2.pdf",
+      "bytes": 18569,
+      "sha256": "1798313dc1428765d3b1d1518aeeb39eb8f4bc1b57e5abcc06df5fb90db6b714",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_joint/joint_vae_reg_learning_curve_d2.png",
+      "bytes": 161834,
+      "sha256": "3519598e28d4ded50ca4e8c5b9676fdd5546ac0480eb12c08dce101ba7bd7886",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_joint/joint_vae_reg_r2_scores_d2.json",
+      "bytes": 612,
+      "sha256": "7e7c582335da5c1255422da7d08a8783969c656c4c4e710b945664b8636f6254",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_joint/openai_vae_joint_latent_color_PRED_Total_Score_d2.pdf",
+      "bytes": 397628,
+      "sha256": "a7bb2c9dce0cecdd6954d75a2fc90d705cfb76672f33451a274970a77084c688",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_joint/openai_vae_joint_latent_color_PRED_Total_Score_d2.png",
+      "bytes": 655597,
+      "sha256": "dd95d6c0c0662a30dd7491e241d74cf0f6037bba1edfa95d6e76b8bb23e80945",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_joint/openai_vae_joint_latent_color_Source_d2_clean_hires.png",
+      "bytes": 1367651,
+      "sha256": "1512baa1b11ec5454d27c072b7d00be1f6642ed1e033b8418b1a76907d7574ce",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_joint/openai_vae_joint_latent_color_Total_Score_d2.pdf",
+      "bytes": 353386,
+      "sha256": "c57df996ad212601d6f9169d8a9a5b7fa24b49d0519e43483e83f0556cd3d92b",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_joint/openai_vae_joint_latent_color_Total_Score_d2.png",
+      "bytes": 655787,
+      "sha256": "7766aeadfa45f29fa896d7118ad7fd4e9c6b54fe2e9213f55b622f2e4c26ad23",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_joint/openai_vae_joint_latent_color_Total_Score_d2_clean_hires.png",
+      "bytes": 1578764,
+      "sha256": "9930b0bd75769112845a0b1047ea0926497a99214b24c29d0798fe4504f5398f",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_joint/openai_vae_joint_latent_color_Year_d2.pdf",
+      "bytes": 316381,
+      "sha256": "74038f7f5f2ac1923b575b7583913f59efa3ebbd82f8389dc5ccfca1d776eca7",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_joint/openai_vae_joint_latent_color_Year_d2.png",
+      "bytes": 659030,
+      "sha256": "71c1fe9920a98a09c54f6f6b934bc55570664a9330d7700be6f2ef4ea2f1777d",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_joint/openai_vae_joint_latent_color_Year_d2_clean_hires.png",
+      "bytes": 1639669,
+      "sha256": "d51a9e303dbd22a7d038323c98a1315ea03f246a73f61020b0776cd313e2d17b",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_joint/openai_vae_joint_latents_d2.csv",
+      "bytes": 2697114,
+      "sha256": "941a93f6751d26a3970dc7d6b23c2b33a5d3a73ebd4bb018dfefedf32aaa03cf",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_unsup/beta_vae_latents_d2.npy",
+      "bytes": 162792,
+      "sha256": "8d8fc4d7d33413dd37b7cf5a4241afa72f4e87d53a8537f3d14b3d7f3095b4f1",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_unsup/beta_vae_learning_curve_d2.pdf",
+      "bytes": 12399,
+      "sha256": "decec621372218bf1fe58c173384988edbd621dcf578ef0e9537cace2baf37df",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_unsup/beta_vae_learning_curve_d2.png",
+      "bytes": 89227,
+      "sha256": "963be8b4dbd7ffd54acafac8875afba7cee6e45b2e9a165ff2e099fb44787a84",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_unsup/beta_vae_model_d2.pt",
+      "bytes": 13661408,
+      "sha256": "512b4666adcb123b786f80c1b5f64672c23d875de99f11251060aaccdbe6ad31",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_unsup/openai_vae_unsup_latent_color_Source_d2_clean_hires.png",
+      "bytes": 2176576,
+      "sha256": "064ef714c57cb1db423bdb47288a8015a7885f7d18b1304b9189d4a635890438",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_unsup/openai_vae_unsup_latent_color_Total_Score_d2.pdf",
+      "bytes": 363823,
+      "sha256": "5fc14f29402c83027d094a760757936ee2e31a907eec36269c8654e06b888a54",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_unsup/openai_vae_unsup_latent_color_Total_Score_d2.png",
+      "bytes": 862094,
+      "sha256": "e657d31e9fb2dd4e1c930a77736452ea32e774b382c9b98acb35de50e13bdb03",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_unsup/openai_vae_unsup_latent_color_Total_Score_d2_clean_hires.png",
+      "bytes": 2903862,
+      "sha256": "b0a6cfe5b85803dd91717f600c0ab89ca41cf59e9a4ac10c912a6f2df184461e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_unsup/openai_vae_unsup_latent_color_Year_d2.pdf",
+      "bytes": 322415,
+      "sha256": "ea13792a39b975fd9b1a26ce63ebfaf9e3039ace6ffee922432a13a91c5620f1",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_unsup/openai_vae_unsup_latent_color_Year_d2.png",
+      "bytes": 865772,
+      "sha256": "5cf4f0000feed8d4df4a547eda1ff4cb8a41b02ad500a5a02e79afbe83dddc5c",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_unsup/openai_vae_unsup_latent_color_Year_d2_clean_hires.png",
+      "bytes": 3035043,
+      "sha256": "1128a94a5063348f04138365aee8fb56f09d3f8e4b24da088928443962d9ff84",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_unsup/openai_vae_unsup_latents_d2.csv",
+      "bytes": 1406646,
+      "sha256": "0b472c63b7970a9cba8bf023f29a4d03647b78d29080b936daba6459315d0856",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_unsup/regressor/r2_scores_d2.json",
+      "bytes": 644,
+      "sha256": "42f4928d088739437fc2299af91fbb7d02e1c44a2940d95da1cd2ef0d36f8550",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_unsup/regressor/regressor_learning_curve_d2.pdf",
+      "bytes": 15459,
+      "sha256": "d70da829954874779610885ad2053337c3d5d78481d75d6afede9cba55bd6937",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/beta_vae_unsup/regressor/regressor_learning_curve_d2.png",
+      "bytes": 127960,
+      "sha256": "dcfb01afc1a1a97be994f00e749c0e0ff7e0061c7e7e8e7f4af01d8b2748f1f1",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/tsne/openai_tsne_latent_color_Total_Score_d2.pdf",
+      "bytes": 372227,
+      "sha256": "eb654ef9e07a747a42612a89b8a97c2aa54b174d748c0bc35f8d96345a8f3ff7",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/tsne/openai_tsne_latent_color_Total_Score_d2.png",
+      "bytes": 1529786,
+      "sha256": "49065be1800d1bc23aa75b60600b46fa1d3d924316a6b33d21455e391eed3469",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/tsne/openai_tsne_latent_color_Year_d2.pdf",
+      "bytes": 331207,
+      "sha256": "55b98b22fccb0a056d2133ed10c0e550c8c3c832809bf720439e1f4413dc85e4",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/tsne/openai_tsne_latent_color_Year_d2.png",
+      "bytes": 1612807,
+      "sha256": "beedf11d7e5a3917088c16c9e5c9a6e339607210e999722a5cc103d3b047f20e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/tsne/openai_tsne_latents_d2.csv",
+      "bytes": 1254649,
+      "sha256": "18d0f766daa30d9792c7a4dcc3d9c7e0434a872e48ff0eab15bfae631d92c364",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/tsne/regressor/r2_scores_d2.json",
+      "bytes": 615,
+      "sha256": "f20c148b534a1a2c3741403fdc6ccc360c5e54c99161bb501434ff4c13b1f601",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/tsne/regressor/regressor_learning_curve_d2.pdf",
+      "bytes": 15421,
+      "sha256": "5de90a621a7ef09951c0379c7d0cb93e0af47e289afab4f6788a65b2fb210751",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/tsne/regressor/regressor_learning_curve_d2.png",
+      "bytes": 113293,
+      "sha256": "9b8c9793aae502ff98178a3c309938a1b0dfdc6415452f518a2dd1ba25c10e12",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/tsne/tsne_latents_d2.npy",
+      "bytes": 162792,
+      "sha256": "a4aa202347d5bf69371ccf8a8e17b0607116495b4d389874e7f45e20b5d481fa",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/umap/openai_umap_latent_color_Source_d2_clean_hires.png",
+      "bytes": 1324757,
+      "sha256": "b2405918af24f9bd4d269ff9f2008042698b2503ab5c942e407d70b82b8051c5",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/umap/openai_umap_latent_color_Total_Score_d2.pdf",
+      "bytes": 367584,
+      "sha256": "c1a45a178ec4755ef1e737974757af90da40f1cb8cd7c37df8b4f3e865a5a85a",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/umap/openai_umap_latent_color_Total_Score_d2.png",
+      "bytes": 494442,
+      "sha256": "546c69529e1d87a7c560b8f4f696f65ba483cdaaa5d67239b648720703ab1593",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/umap/openai_umap_latent_color_Total_Score_d2_clean_hires.png",
+      "bytes": 1383608,
+      "sha256": "9f6ec6d5e5f08c5d8da30e6ad19a19848da7b7a93820beb843c1e550913506b7",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/umap/openai_umap_latent_color_Year_d2.pdf",
+      "bytes": 327493,
+      "sha256": "a6bd61bf12c171ae7468c4b6bf6d53e0663cf9150afd3240e7b7606c234cddee",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/umap/openai_umap_latent_color_Year_d2.png",
+      "bytes": 514745,
+      "sha256": "531f965a289ec86af12123a67cb2b1db01399a6c6cc92157c89aabddbfffe8a8",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/umap/openai_umap_latent_color_Year_d2_clean_hires.png",
+      "bytes": 1504604,
+      "sha256": "ff83eed5a13068c8bbdda922d2807022b7cdccf3818afeabf4a17f3733af0613",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/umap/openai_umap_latents_d2.csv",
+      "bytes": 1245940,
+      "sha256": "862599ad749ec13f229141c34eb9c8337a015875de7c24218aeed1c3a9168bc0",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/umap/regressor/r2_scores_d2.json",
+      "bytes": 615,
+      "sha256": "d2532cc52a76c695bfb903fc880b69e3e1dc9dee59e3fa2c0d27158cb641503f",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/umap/regressor/regressor_learning_curve_d2.pdf",
+      "bytes": 16147,
+      "sha256": "2bd0b6a43871ed045123869f5cc52f3d4858847295094b0005271d2600d267f8",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/umap/regressor/regressor_learning_curve_d2.png",
+      "bytes": 130612,
+      "sha256": "619b843eac99b3ff394545840ce50bf2260576251b10f92a9ede1826fb963b78",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/openai/umap/umap_latents_d2.npy",
+      "bytes": 162792,
+      "sha256": "3046368ca003e9234d0f0b40edc9410aa453c6d055fd5e83163d40682e31be77",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_joint/beta_vae_joint_latents_d2.npy",
+      "bytes": 162792,
+      "sha256": "bd97b91f04f47bbc11b3b34781f25ea5a4ea345770de3f31c16710eb96f94942",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_joint/beta_vae_joint_pred_d2.npy",
+      "bytes": 488120,
+      "sha256": "49b339d2a51046124a30ee542da0a0a9cbe773e33012da56c372085299c8af9e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_joint/joint_vae_reg_learning_curve_d2.pdf",
+      "bytes": 18500,
+      "sha256": "8afb4ec31a1463f4a4767fba48cb5fe1cc26c380d86972edd8dea7d90ab2f95a",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_joint/joint_vae_reg_learning_curve_d2.png",
+      "bytes": 158035,
+      "sha256": "2c5f2d6e64309584d206c6e197316d452514d6576106e4ae5d8f2bc5b0441157",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_joint/joint_vae_reg_r2_scores_d2.json",
+      "bytes": 615,
+      "sha256": "9952744995b58e4717466ee9943f14aa8ee25cc7313e1e539e3e9e03325929a6",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_joint/qwen_open_vae_joint_latent_color_PRED_Total_Score_d2.pdf",
+      "bytes": 397427,
+      "sha256": "f75e1fce37d6a6c2e47ee042230e6edf445571a0c0786706a8ab21aa64da42c9",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_joint/qwen_open_vae_joint_latent_color_PRED_Total_Score_d2.png",
+      "bytes": 763926,
+      "sha256": "2b32bd688245e3cfd81cf36340de21f07d4169c77000aeb912ea2ffc9fd03b6e",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_joint/qwen_open_vae_joint_latent_color_Total_Score_d2.pdf",
+      "bytes": 353284,
+      "sha256": "51182e16ff458d05c42a82e2b5a30b19dd0d1b0d43055daa75d497e96b2b38c3",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_joint/qwen_open_vae_joint_latent_color_Total_Score_d2.png",
+      "bytes": 766423,
+      "sha256": "0d83a687dc3ce21a22e8addabbbd661cf21a18b32c9b3fe01d990d62f3ad27b8",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_joint/qwen_open_vae_joint_latent_color_Year_d2.pdf",
+      "bytes": 314835,
+      "sha256": "e1e49c4a1408cae4aeaf22694fd38e9171b15360cab288fd723c93e92e2ee754",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_joint/qwen_open_vae_joint_latent_color_Year_d2.png",
+      "bytes": 774632,
+      "sha256": "170c8d30674015113203b52f91b623c1b2f4de14b5601fbc1a1e8a82aa61dca8",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_joint/qwen_open_vae_joint_latents_d2.csv",
+      "bytes": 2684043,
+      "sha256": "6fb181dd1f874bc81327f9301c0fc8a0e320947cad03c95e33fe6b789c90b662",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_unsup/beta_vae_latents_d2.npy",
+      "bytes": 162792,
+      "sha256": "1e5935a23b110bd1b1cf0eeaca19b7bcef62fcbda503580c17226f49e5f9c73b",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_unsup/beta_vae_learning_curve_d2.pdf",
+      "bytes": 12539,
+      "sha256": "1773749ab3a34f7a2ef8db46010bc3d72df00b14dab3a7e0e4f13c5747452539",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_unsup/beta_vae_learning_curve_d2.png",
+      "bytes": 97918,
+      "sha256": "5b9066df46327cb07fa3d5572c92eee9cb32200306c2711a9dd279931bd48935",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_unsup/beta_vae_model_d2.pt",
+      "bytes": 7363808,
+      "sha256": "1edbd9c834a4b4ce370956cd2a4b30ea741d9334786570a3edbe8e60080bffba",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_unsup/qwen_open_vae_unsup_latent_color_Total_Score_d2.pdf",
+      "bytes": 360680,
+      "sha256": "d1389a65a0f0f6a5310ae3c95c93c160d05c8ded8389245886896a365bf6f054",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_unsup/qwen_open_vae_unsup_latent_color_Total_Score_d2.png",
+      "bytes": 923981,
+      "sha256": "2f8a3fc2dd97048734b449dafaa1de82cd070c9ea7ef8fd31d6cf7f791383ca2",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_unsup/qwen_open_vae_unsup_latent_color_Year_d2.pdf",
+      "bytes": 319899,
+      "sha256": "88c3a0487160401fe306c133c94d015887586542b6e9705ac38c05232968673f",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_unsup/qwen_open_vae_unsup_latent_color_Year_d2.png",
+      "bytes": 927521,
+      "sha256": "46e6588a819fa8f049d1e4ec3b5c60f75e0e0d4bcf1c4cea87bff5eaf8759909",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_unsup/qwen_open_vae_unsup_latents_d2.csv",
+      "bytes": 1414347,
+      "sha256": "464770c7db5b5a9c38a0bafab8a70975c1677c64a0376ad40d71ba5c8ed995fc",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_unsup/regressor/r2_scores_d2.json",
+      "bytes": 639,
+      "sha256": "083edca0432c827cefc25c1cdb645e455cd8474f222589facef1dc7b5044e231",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_unsup/regressor/regressor_learning_curve_d2.pdf",
+      "bytes": 15515,
+      "sha256": "35c3fd761b283c915b666ec643ebaa497cb39eeaf52fa154ae93ae859df38884",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/beta_vae_unsup/regressor/regressor_learning_curve_d2.png",
+      "bytes": 127509,
+      "sha256": "4a868ea865851633bf33c91a867a3f883624793a5748682329eb604a8a597d36",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/tsne/qwen_open_tsne_latent_color_Total_Score_d2.pdf",
+      "bytes": 371497,
+      "sha256": "524c1a7c2e4b5fb59cf03a9be2a81ca7e2f99b72c22ec68e1aad9ef9a5afd904",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/tsne/qwen_open_tsne_latent_color_Total_Score_d2.png",
+      "bytes": 1591072,
+      "sha256": "9a5a37427a88103d618a78b9efed8b8908c85f437d2126bfbe6b713f270ccde1",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/tsne/qwen_open_tsne_latent_color_Year_d2.pdf",
+      "bytes": 331655,
+      "sha256": "a7e698f49fbbe83ed0febb6f9fa63be62ac2680e58361ab874c0bbc2df3635c3",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/tsne/qwen_open_tsne_latent_color_Year_d2.png",
+      "bytes": 1684187,
+      "sha256": "d7c9722250173059b0920c1b1d80b0b607ee5968885da71d66b22f0dc0b881ae",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/tsne/qwen_open_tsne_latents_d2.csv",
+      "bytes": 1253870,
+      "sha256": "5d77b9c6de1835d187cdf957415be0e901389c5d01bd8193553b963eaf659f8d",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/tsne/regressor/r2_scores_d2.json",
+      "bytes": 617,
+      "sha256": "53e4dd997fbe23ed2087b01855196f70be6a36b6992a180f64fe2b937c7042cd",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/tsne/regressor/regressor_learning_curve_d2.pdf",
+      "bytes": 15236,
+      "sha256": "8d48373bb99f8a9a4e61905a27a1302037493d1268b3e5a96a275ae667430b8d",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/tsne/regressor/regressor_learning_curve_d2.png",
+      "bytes": 111200,
+      "sha256": "28ad856ec1ef94da02aff4a50e14f5c2de34f156633802da05e185edb479243f",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/tsne/tsne_latents_d2.npy",
+      "bytes": 162792,
+      "sha256": "4888bda3d3b90da7982bdbacb1e654c1f3e983b918ad016a1fd0080f65c99f31",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/umap/qwen_open_umap_latent_color_Total_Score_d2.pdf",
+      "bytes": 366325,
+      "sha256": "6f1354ce9ff7a673277061000793ad98ac4554fd958f4acf76d948dea4c01484",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/umap/qwen_open_umap_latent_color_Total_Score_d2.png",
+      "bytes": 439044,
+      "sha256": "4aa96d2c62ca1414bded4e1b9e851431a0303c2fa8cef2c96260dd5942bf0c8d",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/umap/qwen_open_umap_latent_color_Year_d2.pdf",
+      "bytes": 326264,
+      "sha256": "09ab3c3db4b3f9e3bf521efee6d68daee5d0007d85abe27fd7c0d604234cb3f8",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/umap/qwen_open_umap_latent_color_Year_d2.png",
+      "bytes": 455924,
+      "sha256": "384c06df6e76a1eeb154f5e3521db188c17149ed8e3e15cdc214a2827358ec24",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/umap/qwen_open_umap_latents_d2.csv",
+      "bytes": 1255090,
+      "sha256": "ac6817f9cfd94c42df16ff2df84035ad6d13ce10894e41d069f65897a614334a",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/umap/regressor/r2_scores_d2.json",
+      "bytes": 616,
+      "sha256": "357833bf6540557634cc9f2e464607f6369edc23fc895bbd733530b52c622440",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/umap/regressor/regressor_learning_curve_d2.pdf",
+      "bytes": 16282,
+      "sha256": "d7c7f2828062703121e7f2f55f6f845acebfe6657bcc863cf8666a8499e21512",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/umap/regressor/regressor_learning_curve_d2.png",
+      "bytes": 132640,
+      "sha256": "e4f6e9b76bf74896f3196977dbfb649b440330d83b0ad9d4b6c4f6f2e3681fc2",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/outputs/together/qwen_open/umap/umap_latents_d2.npy",
+      "bytes": 162792,
+      "sha256": "a32fec9e5264a68bb89021406a908720af91071393b6e0b1448148bda05678bd",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/restyle_existing_2d_figures.py",
+      "bytes": 4895,
+      "sha256": "ce947ae47ed2c0d771a8ac3d9df2c4a0ab31b4cf6da7c437053e405efe8f8aaa",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/run_actual_synthetic_2d.py",
+      "bytes": 7152,
+      "sha256": "8c6a752ff2e2d2fbbfeb0f6601a3e3be3dd8a8fab41144d00b18c4eb147c4a8a",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/embedding_experiments/run_actual_synthetic_2d_synthfit_project_all.py",
+      "bytes": 7583,
+      "sha256": "fd3ebf4cb63fecb1925cb17722b24c4bf030c6ca202c1e515eb0e2805b40c490",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/extract_cdp_emissions.py",
+      "bytes": 4243,
+      "sha256": "8537a95d8fe4a4062c91e88a0097454982818dda31f526f99c90c7b7d1803f68",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "source/extract_temporal_initiatives.py",
+      "bytes": 1789,
+      "sha256": "1c5d4c38da5e21662ecd5241c6c98e2176427d734019196f4124ecd2a6a66f79",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "source/figures/FIGURE_G1_REPRODUCTION.md",
+      "bytes": 5881,
+      "sha256": "625f6eae432e9caa8b282a29537aabcc6b789f57e8018a1448497e885d2e4d59",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/audit_paragraph_lengths.py",
+      "bytes": 2125,
+      "sha256": "f6ed14b68b27d67e8270312b2e2b93e38dd6b00e6695eb0794c8f751de1b7de7",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/cdp_2017_japanese_language_score_comparison.png",
+      "bytes": 140029,
+      "sha256": "250ba29ab9651a6b39adeebe355b32f87948722917a715679d1d26c383ce6f6d",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/cdp_2017_japanese_language_score_comparison.svg",
+      "bytes": 62804,
+      "sha256": "5d5e11536ec779ee27e30900fd9c5ad2aefad5c2a44a9c7fcf0d5b434a68a362",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/cdp_2018_japanese_language_score_comparison.png",
+      "bytes": 132967,
+      "sha256": "9a33c63ed807e325a3cc5f04073a383970f4da595267448f3a97d5d5604d4669",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/cdp_2018_japanese_language_score_comparison.svg",
+      "bytes": 60823,
+      "sha256": "c5dce5bdbbdbfe27606892f73d9feec559a53e84669635b613bd64f075a41274",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/cdp_emissions_vs_cti.pdf",
+      "bytes": 36153,
+      "sha256": "91c403e28d5447ddb1b6a603946a8ec5a00f9d79abe6a070c485967319d20f1d",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/cdp_emissions_vs_cti.png",
+      "bytes": 201887,
+      "sha256": "2610679530a057149a72f027eb4cfa8c0f1bd271f19cee02f914d2cd94882067",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/cdp_modernbert_trends.csv",
+      "bytes": 4069,
+      "sha256": "29bb5ab5ef63f7ebb7c7835cb629b55c14865a21e33dcae895fea04b6b1086d4",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/cdp_modernbert_trends_cohort_sensitivity.pdf",
+      "bytes": 16542,
+      "sha256": "71cb9361b564dae68960141a71c90092e2e5dcefe5c135eeb314fa434840e38a",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/cdp_modernbert_trends_cohort_sensitivity.png",
+      "bytes": 209543,
+      "sha256": "37bfa39ae58cad09879205171257c444dbcabdab231f7a05350083cdc7e831c5",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/cdp_modernbert_trends_figure1_commitments.pdf",
+      "bytes": 16965,
+      "sha256": "d074e35b1a7fa73b10fd1ce1e60bb29079e7f1f6ba1813bed96dac1c1e50fd76",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/cdp_modernbert_trends_figure1_commitments.png",
+      "bytes": 171293,
+      "sha256": "2efc2a2317a8d80e018f4c4c063796b1ceb541e9754562689a9a7f2ba9709169",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/cdp_modernbert_trends_figure2_cti_change.pdf",
+      "bytes": 17440,
+      "sha256": "52a121de0a293d8fefc76dfcb4c8e2895aa25dc1455b97b40db24fb0b3ba414b",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/cdp_modernbert_trends_figure2_cti_change.png",
+      "bytes": 181679,
+      "sha256": "723f0480c2892b475eec845ed50c0284106da886dbf0a0b1b24170c532a7bc8c",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/cdp_modernbert_trends_figure3_cti_level.pdf",
+      "bytes": 17720,
+      "sha256": "6d19e00b517a5e2b716e2886611a5f2bc3f75760785c84b9568ae92f44c5f22e",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/cdp_modernbert_trends_figure3_cti_level.png",
+      "bytes": 170405,
+      "sha256": "5521c45c57817a9b0155ad1c28897f7d06b253b68e64bfd8d230753fd5d0410c",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/cdp_table_evidence_sensitivity.pdf",
+      "bytes": 17248,
+      "sha256": "3005053a9885dbd618e177b0a10c527a04f33b0a85b93ec8d4938f61a67d1125",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/cdp_table_evidence_sensitivity.png",
+      "bytes": 152223,
+      "sha256": "f86b0843e914b63bb1377082844f431f11f684764215de8a4f88ac99320f5edf",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/fig_bingler_g1_audit.json",
+      "bytes": 3542,
+      "sha256": "ef072b70b6a8b3b5f4c760318176d836b40693d684db526a0838777fc023d7c6",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/fig_bingler_g1_data.csv",
+      "bytes": 4303,
+      "sha256": "f310b9d362d55f44177af886bdada87c96fd4aa593d8085046e6c46db13047f0",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/fig_bingler_g1_recreated.pdf",
+      "bytes": 24440,
+      "sha256": "24d4716ddd431f784c482458ebdc9680c127cd9f134f8aa10590408b828aa4bc",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/fig_bingler_g1_recreated.png",
+      "bytes": 426351,
+      "sha256": "07c69af5c2cd80ea7d838ba2bac791612115ab1a7878f2c793d7c715c0c7d180",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/gen_cdp_modernbert_trends.py",
+      "bytes": 9667,
+      "sha256": "f04fb52f57c6fcf06a59a55e3feeaa61cbfd57b8995f00e8c73ae7f621be2caf",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/gen_fig_bingler_g1.py",
+      "bytes": 13475,
+      "sha256": "61e4e479c47375c87ceda97815a12d6fce18e5b79bfe619e91cdc3a6035ebf31",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/gen_modernbert_benchmark.py",
+      "bytes": 3506,
+      "sha256": "9d75965caa6ebb5e3fa71447ef54c6afaaf9c048c566ec0e7bb44cb4e42505f7",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/modernbert_vs_climatebert.csv",
+      "bytes": 545,
+      "sha256": "b965cee591eea398aa395d37daefba4ce57912a56b63d3950c0facc4764d7ca9",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/modernbert_vs_climatebert.pdf",
+      "bytes": 14908,
+      "sha256": "f6acb92fb1f5ae1c66a67d61d4b071ecbfd5c20f6a33e031dd212754e7a7cbeb",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/modernbert_vs_climatebert.png",
+      "bytes": 106922,
+      "sha256": "15f449fe738a8d57f9b503b0a6f9feb1a7b0d38db5ebf022b1e484fcdcca097e",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/figures/paragraph_length_audit.json",
+      "bytes": 1102,
+      "sha256": "ef3e0c17f4fefc83953183b0ff33c657acf7c30d4d8b6121bded0d5a0c07d50c",
+      "reason": "Figures belonging exclusively to the removed language/cheap-talk studies"
+    },
+    {
+      "path": "source/json_token_prob.ipynb",
+      "bytes": 205152,
+      "sha256": "1a76513f99531f6b3e972ef0141bb4713bcb33af1dacab6823601605dac17a4d",
+      "reason": "Embedding, latent-space and hidden-layer follow-on experiments"
+    },
+    {
+      "path": "source/modernbert_paper_reproduction.py",
+      "bytes": 12687,
+      "sha256": "5b8fa90dad837c406a8f14a2bfca35b2f6c36f5bf2e573c99b74af8a46ff13a5",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "source/scoring_history/rubric_question_answer_and_score.txt",
+      "bytes": 3114,
+      "sha256": "b47e5a4e10d084c26320e763fac3d3f36b7ae6e57db764fa9bc0a99b7af7ee64",
+      "reason": "Separate three-company weighted/binary prototype"
+    },
+    {
+      "path": "source/scoring_history/rubric_question_answer_and_score_binary.txt",
+      "bytes": 3375,
+      "sha256": "5d0b62ab36f2db05f03ddc30e2216801fc1d7c720a3ad745554379c10a09d48b",
+      "reason": "Separate three-company weighted/binary prototype"
+    },
+    {
+      "path": "source/scoring_history/rubric_question_answer_binary.txt",
+      "bytes": 4434,
+      "sha256": "b1a28f47b0798ff43ad3dafdb724bc5f4be3161aa472a865b153fd6752604114",
+      "reason": "Separate three-company weighted/binary prototype"
+    },
+    {
+      "path": "source/scoring_history/rubric_question_answer_binary_combined.txt",
+      "bytes": 3149,
+      "sha256": "27832417b4979a3f3cb30a4c03f498db66863234fbbdc48372c9b2cab0b88d88",
+      "reason": "Separate three-company weighted/binary prototype"
+    },
+    {
+      "path": "source/scoring_history/rubric_question_answer_combined.txt",
+      "bytes": 3012,
+      "sha256": "85d1d4990a4b8f17e9407aa768e6c779813d742f7ea08ce99076b162012f4270",
+      "reason": "Separate three-company weighted/binary prototype"
+    },
+    {
+      "path": "source/tests/test_bingler_figure.py",
+      "bytes": 765,
+      "sha256": "212fdd0f39eca779cf9d9e42f0fc1cb2b01a0eac11a67ed1a7670b27747d2dcf",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "source/tests/test_cheap_talk_reproduction.py",
+      "bytes": 4208,
+      "sha256": "65504886c92b6fece141cf9aa71fa827cae820f0da176cf158fab7b538295b61",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    },
+    {
+      "path": "source/train_modernbert_cheap_talk.py",
+      "bytes": 8632,
+      "sha256": "5d5af5d61ff3df43b0c07142b78e6f0d98bb705759c1b2ccb4ac5e7d6c91728f",
+      "reason": "ModernBERT/ClimateBERT cheap-talk and emissions follow-on work"
+    }
+  ],
+  "preserved_extraction": {
+    "source": "source/embedding/LogisticRegression.ipynb",
+    "destination": "source/Dimension_distributions.ipynb",
+    "source_sha256": "561c3f1d8ebebdaf885669616fae465f2d67aecaae1371ae7f392966408ff00f",
+    "source_plot_cells_zero_based": [
+      32,
+      37,
+      42,
+      47,
+      52,
+      57,
+      62,
+      67,
+      72,
+      77,
+      83,
+      93
+    ],
+    "note": "Relevant original plot code and saved outputs extracted; local master-score CSV loaders replace mixed regression/embedding setup."
+  },
+  "open_agent_framework": "Separate product was already excluded from this bundle; it remains excluded.",
+  "recovery_verified": "All 349 archived file hashes match the pre-cleanup selection; files are absent from the repository.",
+  "removed_empty_directories": 56,
+  "verification": {
+    "retained_data_files": 64,
+    "retained_data_unchanged": true,
+    "original_archive_hash_unchanged": true,
+    "dimension_notebook_code_cells_executed": 25,
+    "statistical_tests_passed": 3,
+    "retained_files": 173
+  },
+  "recovery_storage": "Verified recovery copies are held outside this repository on the cleanup machine; machine-specific paths are retained only in the local recovery index."
+}

@@ -1,0 +1,1498 @@
+Copy of Supply Chain CDP CC 2010
+Technology Hardware and Equipment: 61
+Trading Companies and Distributors, and Commercial Services and Supplies: 37
+Construction and Engineering: 28
+Electrical Equipment and Machinery: 24
+Professional Services: 21
+Forest and Paper Products - Forestry, Timber, Pulp and Paper, Rubber: 21
+Software and Services: 19
+Containers and Packaging: 17
+Food and Beverage Processing: 16
+Consumer Durables, Household and Personal Products: 15
+Air Freight transportation and Logistics*: 10
+Chemicals: 10
+Telecommunication Services: 8
+Automobiles and Components: 8
+Building Products: 7
+Air Freight Transportation and Logistics: 6
+Retailing: 6
+Food and Staples Retailing: 5
+Healthcare Equipment and Supplies: 5
+Mining - Metals (Iron, Aluminum, Other Metals): 5
+Semiconductors and Semiconductors Equipment: 5
+Electric Utilities & Independent Power Producers & Energy Traders (including fossil, alternative and nuclear energy): 4
+Textiles, Apparel, Footwear and Luxury Goods: 4
+Specialized Consumer Services: 4
+Media: 3
+Oil and Gas: 3
+Aerospace and Defense: 3
+Real Estate: 3
+Air Transportation - Airlines: 2
+Banks, Diverse Financials, and Insurance: 2
+Gas Utilities: 2
+Pharmaceuticals, Biotechnology and Life Sciences: 2
+Tobacco: 1
+Health Care Providers and Services, and Healthcare Technology: 1
+NoIndustrySectorDefinedByCRM: 1
+Air Freight Transportation and Logistics*: 1
+Water Transportation - Ports and Services: 1
+Contruction Materials: 1
+Copy of Supply Chain CDP CC 2011
+Technology Hardware and Equipment: 77
+Trading Companies and Distributors, and Commercial Services and Supplies: 62
+Textiles, Apparel, Footwear and Luxury Goods: 49
+Food and Beverage Processing: 41
+Construction and Engineering: 38
+Software and Services: 32
+Forest and Paper Products - Forestry, Timber, Pulp and Paper, Rubber: 31
+Retailing: 30
+Consumer Durables, Household and Personal Products: 30
+Automobiles and Components: 27
+Electrical Equipment and Machinery: 27
+Media: 20
+Professional Services: 20
+Chemicals: 19
+Food and Staples Retailing: 15
+Telecommunication Services: 15
+Air Freight Transportation and Logistics: 12
+Containers and Packaging: 11
+Mining - Metals (Iron, Aluminum, Other Metals): 11
+Air Freight transportation and Logistics*: 10
+Real Estate: 9
+Building Products: 8
+Oil and Gas: 7
+Aerospace and Defense: 6
+Electric Utilities & Independent Power Producers & Energy Traders (including fossil, alternative and nuclear energy): 6
+Banks, Diverse Financials, and Insurance: 6
+Pharmaceuticals, Biotechnology and Life Sciences: 6
+Healthcare Equipment and Supplies: 5
+Specialized Consumer Services: 5
+Contruction Materials: 4
+Semiconductors and Semiconductors Equipment: 3
+Health Care Providers and Services, and Healthcare Technology: 2
+Tobacco: 2
+Air transportation - Airport Services: 2
+Hotels, Restaurants and Leisure, and Tourism Services: 1
+Air Transportation - Airlines: 1
+Education Services: 1
+Air Freight Transportation and Logistics*: 1
+Copy of Supply Chain CDP CC 2012
+Food and Beverage Processing: 88
+Technology Hardware and Equipment: 80
+Consumer Durables, Household and Personal Products: 76
+Trading Companies and Distributors, and Commercial Services and Supplies: 73
+Forest and Paper Products - Forestry, Timber, Pulp and Paper, Rubber: 56
+Retailing: 51
+Construction and Engineering: 50
+Food and Staples Retailing: 48
+Electrical Equipment and Machinery: 48
+Textiles, Apparel, Footwear and Luxury Goods: 47
+Software and Services: 40
+Automobiles and Components: 37
+Air Freight transportation and Logistics*: 25
+Chemicals: 25
+Media: 23
+Professional Services: 21
+Telecommunication Services: 21
+Mining - Metals (Iron, Aluminum, Other Metals): 21
+Containers and Packaging: 17
+Air Freight Transportation and Logistics: 12
+Healthcare Equipment and Supplies: 11
+Electric Utilities & Independent Power Producers & Energy Traders (including fossil, alternative and nuclear energy): 11
+Aerospace and Defense: 8
+Oil and Gas: 8
+Banks, Diverse Financials, and Insurance: 7
+Pharmaceuticals, Biotechnology and Life Sciences: 6
+Building Products: 6
+Real Estate: 6
+Specialized Consumer Services: 5
+Health Care Providers and Services, and Healthcare Technology: 4
+Semiconductors and Semiconductors Equipment: 3
+Contruction Materials: 3
+Mining - Coal: 2
+Water Utilities: 2
+Education Services: 2
+Gas Utilities: 2
+Air Transportation - Airlines: 2
+Air Freight Transportation and Logistics*: 1
+Hotels, Restaurants and Leisure, and Tourism Services: 1
+Ground Transportation - Highways and Railtracks: 1
+Tobacco: 1
+Copy of Supply Chain CDP CC 2013
+Technology Hardware and Equipment: 178
+Food and Beverage Processing: 126
+Consumer Durables, Household and Personal Products: 125
+Trading Companies and Distributors, and Commercial Services and Supplies: 97
+Electrical Equipment and Machinery: 95
+Automobiles and Components: 82
+Software and Services: 80
+Forest and Paper Products - Forestry, Timber, Pulp and Paper, Rubber: 77
+Construction and Engineering: 69
+Chemicals: 65
+Food and Staples Retailing: 51
+Retailing: 49
+Textiles, Apparel, Footwear and Luxury Goods: 46
+Telecommunication Services: 40
+Mining - Metals (Iron, Aluminum, Other Metals): 39
+Air Freight transportation and Logistics*: 39
+Containers and Packaging: 38
+Pharmaceuticals, Biotechnology and Life Sciences: 34
+Professional Services: 29
+Media: 24
+Banks, Diverse Financials, and Insurance: 24
+Healthcare Equipment and Supplies: 20
+Electric Utilities & Independent Power Producers & Energy Traders (including fossil, alternative and nuclear energy): 19
+Air Freight Transportation and Logistics: 19
+Semiconductors and Semiconductors Equipment: 18
+Oil and Gas: 17
+Building Products: 12
+Hotels, Restaurants and Leisure, and Tourism Services: 11
+Real Estate: 11
+Health Care Providers and Services, and Healthcare Technology: 10
+Aerospace and Defense: 10
+Air Freight Transportation and Logistics*: 9
+Air Transportation - Airlines: 8
+Specialized Consumer Services: 8
+Gas Utilities: 7
+Contruction Materials: 4
+Education Services: 3
+Ground Transportation - Highways and Railtracks: 3
+Tobacco: 2
+Mining - Coal: 2
+Mining - Other (Rare Minerals, Precious Metals and Gems): 1
+Water Utilities: 1
+Water Transportation - Ports and Services: 1
+Copy of Supply Chain CDP CC 2014
+Containers & Packaging: 139
+Technology Hardware & Equipment: 138
+Consumer Durables, Household and Personal Products: 135
+Trading Companies & Distributors and Commercial Services & Supplies: 130
+Automobiles & Components: 129
+Electrical Equipment and Machinery: 126
+Food & Beverage Processing: 106
+Chemicals: 88
+Software & Services: 79
+Construction & Engineering: 78
+Telecommunication Services: 67
+Professional Services: 67
+Textiles, Apparel, Footwear and Luxury Goods: 60
+Forest and Paper Products - Forestry, Timber, Pulp and Paper, Rubber: 48
+Pharmaceuticals, Biotechnology & Life Sciences: 40
+Ground Transportation - Trucking Transportation: 37
+Media: 31
+Mining - Iron, Aluminum, Other Metals: 30
+Electric Utilities & Independent Power Producers & Energy Traders (including fossil, alternative and nuclear energy): 27
+Building Products: 26
+Semiconductors & Semiconductors Equipment: 26
+Banks, Diverse Financials, Insurance: 24
+Food Production - Agricultural Production: 21
+Healthcare Providers & Services, and Healthcare Technology: 20
+Oil & Gas: 20
+Food & Staples Retailing: 19
+Retailing: 16
+Air Freight transportation and Logistics: 15
+Healthcare Equipment & Supplies: 14
+Aerospace & Defense: 14
+Hotels, Restaurants & Leisure, and Tourism Services: 13
+Real Estate: 12
+Water Transportation - Water Transportation: 11
+Tobacco: 11
+Ground Transportation - Railroads Transportation: 10
+Air Transportation - Airlines: 8
+Specialized Consumer Services: 8
+Gas Utilities: 7
+Ground Transportation - Highways & Railtracks: 6
+Tires: 6
+Construction Materials: 4
+Education Services: 3
+Water Transportation -  Ports & Services: 2
+Solid Waste Management Utilities: 2
+Public Agencies: 1
+Mining - Other  (Precious Metals and Gems): 1
+Home building: 1
+Water Utilities: 1
+NGO: 1
+Food Production - Meat, Poultry, Fishery: 1
+Copy of Supply Chain CDP CC 2015
+Technology Hardware & Equipment: 207
+Consumer Durables, Household and Personal Products: 170
+Trading Companies & Distributors and Commercial Services & Supplies: 169
+Automobiles & Components: 145
+Containers & Packaging: 142
+Electrical Equipment and Machinery: 128
+Software & Services: 119
+Forest and Paper Products - Forestry, Timber, Pulp and Paper, Rubber: 98
+Food & Beverage Processing: 93
+Chemicals: 92
+Construction & Engineering: 70
+Textiles, Apparel, Footwear and Luxury Goods: 66
+Food & Staples Retailing: 63
+Telecommunication Services: 60
+Ground Transportation - Trucking  Transportation: 52
+Professional Services: 49
+Healthcare Providers & Services, and Healthcare Technology: 45
+Pharmaceuticals, Biotechnology & Life Sciences: 42
+Mining - Iron, Aluminum, Other Metals: 42
+Media: 41
+Banks, Diverse Financials, Insurance: 34
+Oil & Gas: 24
+Semiconductors & Semiconductors Equipment: 23
+Electric Utilities & Independent Power Producers & Energy Traders (including fossil, alternative and nuclear energy): 23
+Retailing: 23
+Air Freight transportation and Logistics: 22
+Building Products: 19
+Hotels, Restaurants & Leisure, and Tourism Services: 15
+Specialized Consumer Services: 15
+Tobacco: 14
+Aerospace & Defense: 14
+Real Estate: 13
+Water Transportation - Water Transportation: 11
+Tires: 10
+Air Transportation - Airlines: 10
+Ground Transportation - Railroads Transportation: 8
+Gas Utilities: 8
+Construction Materials: 7
+NGO: 5
+Education Services: 3
+Water Transportation -  Ports & Services: 2
+Home building: 2
+Water Utilities: 2
+Mining - Coal: 1
+Ground Transportation - Highways & Railtracks: 1
+Air Transportation - Airport Services: 1
+Public Agencies: 1
+Mining - Other  (Precious Metals and Gems): 1
+Copy of Supply Chain CDP CC 2016
+Containers & Packaging: 199
+Electrical Equipment and Machinery: 191
+Automobiles & Components: 185
+Food & Beverage Processing: 172
+Technology Hardware & Equipment: 150
+Chemicals: 133
+Consumer Durables, Household and Personal Products: 131
+Professional Services: 125
+Trading Companies & Distributors and Commercial Services & Supplies: 124
+Construction & Engineering: 106
+Software & Services: 95
+Telecommunication Services: 92
+Forest and Paper Products - Forestry, Timber, Pulp and Paper, Rubber: 67
+Textiles, Apparel, Footwear and Luxury Goods: 62
+Ground Transportation - Trucking  Transportation: 61
+Pharmaceuticals, Biotechnology & Life Sciences: 56
+Semiconductors & Semiconductors Equipment: 50
+Electric Utilities & Independent Power Producers & Energy Traders (including fossil, alternative and nuclear energy): 41
+Food Production - Agricultural Production: 40
+Banks, Diverse Financials, Insurance: 36
+Air Freight transportation and Logistics: 33
+Building Products: 27
+Healthcare Providers & Services, and Healthcare Technology: 26
+Healthcare Equipment & Supplies: 24
+Media: 24
+Mining - Iron, Aluminum, Other Metals: 23
+Oil & Gas: 21
+Aerospace & Defense: 21
+Hotels, Restaurants & Leisure, and Tourism Services: 19
+Retailing: 19
+Gas Utilities: 17
+Specialized Consumer Services: 16
+Food Production - Meat, Poultry, Fishery: 15
+Food & Staples Retailing: 15
+Real Estate: 14
+Ground Transportation - Highways & Railtracks: 14
+Ground Transportation - Railroads Transportation: 13
+Construction Materials: 13
+Tobacco: 12
+Water Transportation - Water Transportation: 8
+Air Transportation - Airlines: 8
+Water Utilities: 6
+NGO: 4
+Public Agencies: 4
+Home building: 3
+Education Services: 2
+Water Transportation -  Ports & Services: 2
+Tires: 2
+Solid Waste Management Utilities: 1
+Air Transportation - Airport Services: 1
+Copy of Supply Chain CDP CC 2017
+Electrical Equipment and Machinery: 224
+Food & Beverage Processing: 220
+Automobiles & Components: 211
+Containers & Packaging: 190
+Chemicals: 188
+Technology Hardware & Equipment: 175
+Consumer Durables, Household and Personal Products: 157
+Trading Companies & Distributors and Commercial Services & Supplies: 139
+Professional Services: 126
+Construction & Engineering: 118
+Software & Services: 103
+Telecommunication Services: 94
+Ground Transportation - Trucking Transportation: 79
+Textiles, Apparel, Footwear and Luxury Goods: 69
+Forest and Paper Products - Forestry, Timber, Pulp and Paper, Rubber: 68
+Food Production - Agricultural Production: 64
+Semiconductors & Semiconductors Equipment: 61
+Pharmaceuticals, Biotechnology & Life Sciences: 61
+Banks, Diverse Financials, Insurance: 60
+Electric Utilities & Independent Power Producers & Energy Traders (including fossil, alternative and nuclear energy): 46
+Air Freight transportation and Logistics: 34
+Food & Staples Retailing: 29
+Media: 28
+Oil & Gas: 28
+Mining - Iron, Aluminum, Other Metals: 28
+Aerospace & Defense: 27
+Building Products: 25
+Food Production - Meat, Poultry, Fishery: 23
+Retailing: 22
+Healthcare Providers & Services, and Healthcare Technology: 22
+Gas Utilities: 17
+Healthcare Equipment & Supplies: 16
+Specialized Consumer Services: 16
+Hotels, Restaurants & Leisure, and Tourism Services: 15
+Ground Transportation - Railroads Transportation: 14
+Tobacco: 13
+Water Transportation - Water Transportation: 12
+Ground Transportation - Highways & Railtracks: 11
+Construction Materials: 10
+Air Transportation - Airlines: 9
+Tires: 6
+Real Estate: 5
+Water Utilities: 5
+Solid Waste Management Utilities: 4
+Public Agencies: 3
+Mining - Coal: 3
+NGO: 1
+Home building: 1
+Water Transportation - Ports & Services: 1
+Education Services: 1
+Copy of Supply Chain CDP CC 2018
+ Electrical/Electronic Equipment: 217
+ Light Manufacturing: 143
+ Food Processing: 111
+ Chemicals: 101
+ Other services: 91
+ Media, professional & information services: 91
+ Paper Products: 49
+ Financial services: 47
+ Powered Machinery: 45
+ Biotech & Pharma: 37
+ Transportation Equipment: 32
+ Construction: 29
+ Trading, wholesale, distribution, rental & leasing: 26
+ Transportation services: 25
+ Metal smelting, refining & forming: 19
+ Other materials: 16
+ Clothing & Textile Manufacturing: 14
+ Electrical/Electronic Equipment, Light Manufacturing: 14
+ Electrical/Electronic Equipment, Powered Machinery: 13
+ Electrical/Electronic Equipment, Media, professional & information services: 12
+ Road transport: 11
+ Medical Equipment & Supplies: 11
+ Bars, Hotels & Restaurants: 9
+ Electrical/Electronic Equipment, Media, professional & information services, Other services: 8
+ Biotech & Pharma, Chemicals: 8
+ Air transport: 8
+ Energy Utility Networks: 8
+ Oil & Gas Midstream & Other: 7
+ Wood & rubber products: 7
+ Other Transportation Services: 7
+ Health Care Provision: 6
+ Construction, Media, professional & information services: 6
+ Non-Energy Utility Networks: 6
+ Energy Utility Networks, Thermal power generation: 6
+ Financial services, Transportation Equipment: 6
+ Rail transport, Transportation services: 5
+ Electrical/Electronic Equipment, Other services: 5
+ Chemicals, Light Manufacturing: 5
+ Light Manufacturing, Powered Machinery: 5
+ Electrical/Electronic Equipment, Medical Equipment & Supplies: 5
+ Financial services, Media, professional & information services: 4
+ Marine transport: 4
+ Crop farming, Food Processing: 4
+ Construction, Other services: 4
+ Paper Products, Wood & rubber products: 4
+ Non-Energy Utility Networks, Other services: 4
+ Chemicals, Food Processing: 4
+ Financial services, Health Care Provision: 4
+ Clothing Design: 4
+ Chemicals, Wood & rubber products: 4
+ Electrical/Electronic Equipment, Light Manufacturing, Metal smelting, refining & forming, Metallic mineral mining: 3
+ Light Manufacturing, Paper Products: 3
+ Electrical/Electronic Equipment, Light Manufacturing, Powered Machinery: 3
+ Light Manufacturing, Transportation Equipment: 3
+ Discretionary retail: 3
+ Chemicals, Powered Machinery: 3
+ Energy Utility Networks, Renewable power generation, Thermal power generation: 3
+ Food Processing, Trading, wholesale, distribution, rental & leasing: 3
+ Biotech & Pharma, Medical Equipment & Supplies: 3
+ Media, professional & information services, Other services: 3
+ Crop farming: 3
+ Discretionary retail, Electrical/Electronic Equipment: 3
+ Construction, Media, professional & information services, Other services: 2
+ Construction, Trading, wholesale, distribution, rental & leasing: 2
+ Electrical/Electronic Equipment, Media, professional & information services, Powered Machinery: 2
+ Media, professional & information services, Non-Energy Utility Networks: 2
+ Chemicals, Electrical/Electronic Equipment: 2
+ Electrical/Electronic Equipment, Trading, wholesale, distribution, rental & leasing: 2
+ Air transport, Road transport, Transportation services: 2
+ Thermal power generation: 2
+ Electrical/Electronic Equipment, Light Manufacturing, Other services: 2
+ Oil & Gas Extraction, Oil & Gas Processing: 2
+ Construction, Electrical/Electronic Equipment, Light Manufacturing: 2
+ Light Manufacturing, Powered Machinery, Trading, wholesale, distribution, rental & leasing: 2
+ Chemicals, Electrical/Electronic Equipment, Other materials: 2
+ Electrical/Electronic Equipment, Financial services, Media, professional & information services: 2
+ Powered Machinery, Transportation Equipment: 2
+ Fish & Animal Farming: 2
+ Financial services, Other services: 2
+ Rail transport: 2
+ Light Manufacturing, Trading, wholesale, distribution, rental & leasing: 2
+ Cement & concrete: 2
+ Electrical/Electronic Equipment, Light Manufacturing, Powered Machinery, Transportation Equipment: 2
+ Electrical/Electronic Equipment, Transportation Equipment: 2
+ Fish & Animal Farming, Food Processing: 2
+ Light Manufacturing, Wood & rubber products: 2
+ Construction, Transportation services: 2
+ Intermodal transport: 2
+ Renewable power generation: 2
+ Metal smelting, refining & forming, Non-Energy Utility Networks: 2
+ Accessories: 2
+ Chemicals, Light Manufacturing, Oil & Gas Extraction: 1
+ Light Manufacturing, Media, professional & information services: 1
+ Oil & Gas Processing: 1
+ Construction, Oil & Gas Processing: 1
+ Convenience retail: 1
+ Chemicals, Crop farming, Thermal power generation: 1
+ Financial services, Paper Products: 1
+ Bars, Hotels & Restaurants, Entertainment Services, Other services: 1
+ Discretionary retail, Other services: 1
+ Construction, Financial services, Food Processing, Light Manufacturing, Marine transport, Other services, Renewable power generation: 1
+ Chemicals, Paper Products: 1
+ Logging & Rubber Tapping, Paper Products, Renewable power generation, Wood & rubber products: 1
+ Light Manufacturing, Medical Equipment & Supplies, Wood & rubber products: 1
+ Construction, Metal smelting, refining & forming: 1
+ Light Manufacturing, Oil & Gas Midstream & Other, Powered Machinery, Wood & rubber products: 1
+ Electrical/Electronic Equipment, Wood & rubber products: 1
+ Construction, Light Manufacturing, Powered Machinery: 1
+ Chemicals, Convenience retail, Marine transport, Oil & Gas Marketing & Retailing, Oil & Gas Processing: 1
+ Chemicals, Crop farming, Food Processing: 1
+ Chemicals, Oil & Gas Extraction, Oil & Gas Processing: 1
+ Light Manufacturing, Other materials, Paper Products: 1
+ Media, professional & information services, Non-Energy Utility Networks, Other services: 1
+ Crop farming, Fish & Animal Farming: 1
+ Metal smelting, refining & forming, Oil & Gas Midstream & Other: 1
+ Electrical/Electronic Equipment, Media, professional & information services, Non-Energy Utility Networks, Other services: 1
+ Construction, Financial services, Other services: 1
+ Financial services, Transportation services: 1
+ Energy Utility Networks, Oil & Gas Extraction, Oil & Gas Processing: 1
+ Biotech & Pharma, Food Processing, Transportation services: 1
+ Clothing & Textile Manufacturing, Construction: 1
+ Construction, Metal smelting, refining & forming, Trading, wholesale, distribution, rental & leasing: 1
+ Bars, Hotels & Restaurants, Biotech & Pharma, Construction, Discretionary retail, Entertainment Facilities, Other services: 1
+ Construction, Transportation Equipment: 1
+ Chemicals, Construction, Energy Utility Networks, Marine transport, Media, professional & information services, Oil & Gas Processing, Other services: 1
+ Energy Utility Networks, Financial services, Oil & Gas Extraction, Oil & Gas Midstream & Other, Oil & Gas Processing, Thermal power generation: 1
+ Oil & Gas Marketing & Retailing: 1
+ Discretionary retail, Media, professional & information services, Other services: 1
+ Chemicals, Oil & Gas Extraction, Oil & Gas Midstream & Other, Oil & Gas Processing: 1
+ Media, professional & information services, Metallic mineral mining, Oil & Gas Midstream & Other, Other services: 1
+ Electrical/Electronic Equipment, Light Manufacturing, Transportation services: 1
+ Chemicals, Other materials, Paper Products: 1
+ Biotech & Pharma, Chemicals, Health Care Provision, Medical Equipment & Supplies: 1
+ Energy Utility Networks, Oil & Gas Midstream & Other, Thermal power generation: 1
+ Electrical/Electronic Equipment, Financial services, Medical Equipment & Supplies, Oil & Gas Midstream & Other, Powered Machinery, Renewable Energy Equipment, Transportation Equipment: 1
+ Chemicals, Other materials: 1
+ Clothing & Textile Manufacturing, Clothing Design, Discretionary retail: 1
+ Electrical/Electronic Equipment, Financial services, Media, professional & information services, Non-Energy Utility Networks: 1
+ Chemicals, Electrical/Electronic Equipment, Powered Machinery, Trading, wholesale, distribution, rental & leasing: 1
+ Entertainment Facilities: 1
+ Chemicals, Electrical/Electronic Equipment, Light Manufacturing, Powered Machinery: 1
+ Electrical/Electronic Equipment, Non-Energy Utility Networks: 1
+ Crop farming, Discretionary retail, Food Processing: 1
+ Financial services, Light Manufacturing, Powered Machinery, Transportation Equipment: 1
+ Chemicals, Oil & Gas Extraction, Oil & Gas Midstream & Other: 1
+ Electrical/Electronic Equipment, Financial services, Media, professional & information services, Trading, wholesale, distribution, rental & leasing: 1
+ Electrical/Electronic Equipment, Media, professional & information services, Transportation Equipment: 1
+ Trading, wholesale, distribution, rental & leasing, Transportation services: 1
+ Energy Utility Networks, Oil & Gas Midstream & Other, Renewable power generation: 1
+ Media, professional & information services, Trading, wholesale, distribution, rental & leasing: 1
+ Financial services, Powered Machinery, Transportation Equipment: 1
+ Energy Utility Networks, Other services: 1
+ Energy Utility Networks, Renewable Energy Equipment: 1
+ Convenience retail, Health Care Provision: 1
+ Oil & Gas Extraction: 1
+ Chemicals, Light Manufacturing, Powered Machinery, Wood & rubber products: 1
+ Other services, Thermal power generation: 1
+ Light Manufacturing, Paper Products, Wood & rubber products: 1
+ Chemicals, Medical Equipment & Supplies: 1
+ Chemicals, Paper Products, Wood & rubber products: 1
+ Powered Machinery, Renewable Energy Equipment: 1
+ Energy Utility Networks, Oil & Gas Extraction, Oil & Gas Midstream & Other, Other services, Renewable power generation: 1
+ Convenience retail, Financial services, Oil & Gas Marketing & Retailing: 1
+ Chemicals, Electrical/Electronic Equipment, Light Manufacturing, Medical Equipment & Supplies, Paper Products: 1
+ Biotech & Pharma, Food Processing, Health Care Provision, Medical Equipment & Supplies: 1
+ Metal smelting, refining & forming, Metallic mineral mining, Thermal power generation: 1
+ Media, professional & information services, Paper Products: 1
+ Chemicals, Financial services, Food Processing, Road transport: 1
+ Light Manufacturing, Metal smelting, refining & forming, Powered Machinery: 1
+ Financial services, Transportation Equipment, Transportation services: 1
+ Energy Utility Networks, Financial services, Thermal power generation: 1
+ Entertainment Facilities, Media, professional & information services: 1
+ Chemicals, Media, professional & information services: 1
+ Electrical/Electronic Equipment, Powered Machinery, Road transport, Transportation Equipment: 1
+ Biotech & Pharma, Cement & concrete, Chemicals, Coal Mining, Construction, Powered Machinery: 1
+ Light Manufacturing, Other services: 1
+ Biotech & Pharma, Chemicals, Crop farming, Food Processing, Transportation services: 1
+ Air transport, Media, professional & information services, Trading, wholesale, distribution, rental & leasing, Transportation services: 1
+ Biotech & Pharma, Chemicals, Construction, Light Manufacturing, Media, professional & information services, Medical Equipment & Supplies, Other materials: 1
+ Discretionary retail, Food Processing, Transportation services: 1
+ Financial services, Powered Machinery: 1
+ Entertainment Facilities, Light Manufacturing, Media, professional & information services, Transportation services: 1
+ Convenience retail, Discretionary retail, Media, professional & information services: 1
+ Construction, Electrical/Electronic Equipment, Light Manufacturing, Powered Machinery: 1
+ Electrical/Electronic Equipment, Food Processing, Light Manufacturing, Other services: 1
+ Chemicals, Electrical/Electronic Equipment, Powered Machinery: 1
+ Chemicals, Light Manufacturing, Media, professional & information services: 1
+ Energy Utility Networks, Nuclear power generation: 1
+ Construction, Media, professional & information services, Powered Machinery: 1
+ Electrical/Electronic Equipment, Light Manufacturing, Other services, Transportation services: 1
+ Electrical/Electronic Equipment, Media, professional & information services, Non-Energy Utility Networks: 1
+ Metal smelting, refining & forming, Transportation Equipment, Transportation services: 1
+ Electrical/Electronic Equipment, Medical Equipment & Supplies, Powered Machinery, Trading, wholesale, distribution, rental & leasing: 1
+ Electrical/Electronic Equipment, Financial services, Powered Machinery, Transportation services: 1
+ Media, professional & information services, Transportation services: 1
+ Energy Utility Networks, Media, professional & information services, Thermal power generation: 1
+ Media, professional & information services, Wood & rubber products: 1
+ Biotech & Pharma, Chemicals, Medical Equipment & Supplies: 1
+ Financial services, Light Manufacturing, Transportation Equipment: 1
+ Light Manufacturing, Media, professional & information services, Powered Machinery, Wood & rubber products: 1
+ Rail transport, Road transport, Transportation services: 1
+ Air transport, Bars, Hotels & Restaurants, Transportation services: 1
+ Metallic mineral mining: 1
+ Air transport, Electrical/Electronic Equipment: 1
+ Renewable power generation, Thermal power generation: 1
+ Light Manufacturing, Other materials: 1
+ Chemicals, Financial services, Food Processing, Marine transport, Non-Energy Utility Networks, Other Mined Materials: 1
+ Nuclear power generation, Thermal power generation: 1
+ Construction, Electrical/Electronic Equipment, Financial services, Light Manufacturing, Medical Equipment & Supplies, Powered Machinery, Renewable Energy Equipment, Transportation Equipment: 1
+ Electrical/Electronic Equipment, Light Manufacturing, Metal smelting, refining & forming, Other services, Powered Machinery: 1
+ Construction, Other materials: 1
+ Light Manufacturing, Metal smelting, refining & forming: 1
+ Chemicals, Construction, Crop farming, Financial services, Food Processing, Trading, wholesale, distribution, rental & leasing: 1
+ Chemicals, Light Manufacturing, Transportation Equipment: 1
+ Biotech & Pharma, Financial services, Media, professional & information services: 1
+ Cement & concrete, Trading, wholesale, distribution, rental & leasing: 1
+ Health Care Provision, Medical Equipment & Supplies: 1
+ Chemicals, Energy Utility Networks, Oil & Gas Extraction, Oil & Gas Processing: 1
+ Media, professional & information services, Metal smelting, refining & forming, Powered Machinery: 1
+ Light Manufacturing, Media, professional & information services, Oil & Gas Midstream & Other, Other Transportation Services: 1
+ Construction, Metallic mineral mining, Oil & Gas Extraction, Oil & Gas Processing: 1
+ Construction, Media, professional & information services, Trading, wholesale, distribution, rental & leasing: 1
+ Other services, Renewable Energy Equipment: 1
+ Electrical/Electronic Equipment, Light Manufacturing, Medical Equipment & Supplies, Powered Machinery: 1
+ Construction, Energy Utility Networks, Media, professional & information services: 1
+ Light Manufacturing, Paper Products, Powered Machinery: 1
+ Chemicals, Construction, Electrical/Electronic Equipment: 1
+ Marine transport, Oil & Gas Extraction, Oil & Gas Midstream & Other, Transportation Equipment, Transportation services: 1
+ Biotech & Pharma, Chemicals, Light Manufacturing, Metal smelting, refining & forming, Thermal power generation: 1
+ Construction, Light Manufacturing, Other services, Powered Machinery, Transportation Equipment: 1
+ Chemicals, Light Manufacturing, Wood & rubber products: 1
+ Clothing & Textile Manufacturing, Light Manufacturing, Paper Products: 1
+ Construction, Financial services, Trading, wholesale, distribution, rental & leasing: 1
+ Electrical/Electronic Equipment, Trading, wholesale, distribution, rental & leasing, Transportation services: 1
+ Construction, Energy Utility Networks, Oil & Gas Processing, Other services: 1
+ Construction, Paper Products, Transportation services: 1
+ Chemicals, Electrical/Electronic Equipment, Light Manufacturing, Media, professional & information services, Medical Equipment & Supplies: 1
+ Construction, Electrical/Electronic Equipment, Media, professional & information services, Powered Machinery: 1
+ Light Manufacturing, Other services, Powered Machinery: 1
+ Chemicals, Light Manufacturing, Metal smelting, refining & forming, Other services: 1
+ Financial services, Wood & rubber products: 1
+ Electrical/Electronic Equipment, Light Manufacturing, Oil & Gas Processing, Powered Machinery: 1
+ Chemicals, Clothing & Textile Manufacturing, Construction, Convenience retail, Electrical/Electronic Equipment, Powered Machinery: 1
+ Air transport, Construction, Marine transport, Transportation services: 1
+ Metal smelting, refining & forming, Transportation Equipment: 1
+ Construction, Powered Machinery, Trading, wholesale, distribution, rental & leasing, Transportation Equipment: 1
+ Marine transport, Transportation services: 1
+ Biotech & Pharma, Food Processing: 1
+ Electrical/Electronic Equipment, Powered Machinery, Transportation Equipment, Transportation services: 1
+ Air transport, Transportation services: 1
+ Chemicals, Electrical/Electronic Equipment, Medical Equipment & Supplies: 1
+ Light Manufacturing, Metal smelting, refining & forming, Other materials, Powered Machinery: 1
+ Discretionary retail, Health Care Provision, Other materials: 1
+ Biotech & Pharma, Chemicals, Media, professional & information services, Medical Equipment & Supplies, Oil & Gas Extraction: 1
+ Oil & Gas Marketing & Retailing, Other services, Transportation services: 1
+ Food Processing, Oil & Gas Marketing & Retailing, Trading, wholesale, distribution, rental & leasing: 1
+ Electrical/Electronic Equipment, Transportation services: 1
+ Chemicals, Other services: 1
+ Logging & Rubber Tapping, Paper Products, Wood & rubber products: 1
+ Chemicals, Road transport: 1
+ Chemicals, Electrical/Electronic Equipment, Trading, wholesale, distribution, rental & leasing, Transportation services: 1
+ Energy Utility Networks, Media, professional & information services: 1
+ Electrical/Electronic Equipment, Light Manufacturing, Other materials, Road transport: 1
+ Other services, Other Transportation Services: 1
+Copy of Supply Chain CDP CC 2019
+ Electrical & electronic equipment: 388
+ Food & beverage processing: 181
+ Metal products manufacturing: 169
+ Chemicals: 135
+ Plastic product manufacturing: 131
+ Paper products & packaging: 88
+ Specialized professional services: 83
+ Powered machinery: 78
+ Transportation equipment: 62
+ Media, telecommunications & data center services: 58
+ Trading, wholesale, distribution, rental & leasing: 57
+ Commercial & consumer services: 57
+ Financial services: 51
+ Textiles & fabric goods: 44
+ Construction: 44
+ Light manufacturing: 42
+ Intermodal transport & logistics: 42
+ Biotech & pharma: 41
+ IT & software development: 39
+ Leisure & home manufacturing: 35
+ Metal smelting, refining & forming: 32
+ Road transport: 28
+ Other materials: 27
+ IT & software development, Specialized professional services: 22
+ Industrial support services: 22
+ Print & publishing services: 20
+ Web & marketing services: 19
+ Wood & rubber products: 19
+ Medical equipment & supplies: 18
+ Electrical & electronic equipment, Powered machinery: 13
+ Energy utility networks: 13
+ Bars, hotels & restaurants: 12
+ Apparel design: 12
+ Financial services, Specialized professional services: 11
+ Food & beverage processing, Trading, wholesale, distribution, rental & leasing: 11
+ Electrical & electronic equipment, Metal products manufacturing: 11
+ Air transport: 8
+ Financial services, Other services: 7
+ Chemicals, Trading, wholesale, distribution, rental & leasing: 7
+ Energy utility networks, Thermal power generation: 7
+ Non-energy utilities: 7
+ Tobacco: 7
+ Crop farming: 7
+ Discretionary retail: 7
+ Other services: 7
+ Health care provision: 7
+ Chemicals, Plastic product manufacturing: 6
+ Commercial & consumer services, Specialized professional services: 6
+ Oil & gas storage & transportation: 6
+ Electrical & electronic equipment, IT & software development, Specialized professional services: 6
+ Paper products & packaging, Wood & paper materials: 6
+ Metal products manufacturing, Plastic product manufacturing: 6
+ Leisure & home manufacturing, Trading, wholesale, distribution, rental & leasing: 6
+ Biotech & pharma, Chemicals: 5
+ Industrial support services, Rail transport: 5
+ Financial services, Transportation equipment: 5
+ Fish & animal farming: 5
+ Metal products manufacturing, Powered machinery: 5
+ Media, telecommunications & data center services, Web & marketing services: 5
+ Powered machinery, Transportation equipment: 5
+ Leisure & home manufacturing, Light manufacturing: 5
+ Electrical & electronic equipment, Metal products manufacturing, Powered machinery: 5
+ Light manufacturing, Wood & rubber products: 4
+ Marine transport: 4
+ Plastic product manufacturing, Transportation equipment: 4
+ Light manufacturing, Paper products & packaging: 4
+ Renewable power generation, Thermal power generation: 4
+ Light manufacturing, Trading, wholesale, distribution, rental & leasing: 4
+ Energy utility networks, Renewable power generation, Thermal power generation: 4
+ Leisure & home manufacturing, Metal products manufacturing: 4
+ Metal products manufacturing, Metal smelting, refining & forming: 4
+ Electrical & electronic equipment, Medical equipment & supplies: 4
+ Electrical & electronic equipment, Trading, wholesale, distribution, rental & leasing: 4
+ Construction, Specialized professional services: 4
+ Electrical & electronic equipment, Media, telecommunications & data center services: 4
+ Electrical & electronic equipment, Renewable energy equipment: 3
+ Electrical & electronic equipment, Specialized professional services: 3
+ Electrical & electronic equipment, Leisure & home manufacturing: 3
+ Electrical & electronic equipment, Media, telecommunications & data center services, Web & marketing services: 3
+ Chemicals, Food & beverage processing: 3
+ Accessories, Leisure & home manufacturing: 3
+ Electrical & electronic equipment, IT & software development: 3
+ Chemicals, Other materials: 3
+ Biotech & pharma, Chemicals, Medical equipment & supplies: 3
+ Electrical & electronic equipment, Media, telecommunications & data center services, Specialized professional services, Web & marketing services: 3
+ Industrial support services, Intermodal transport & logistics: 3
+ Specialized professional services, Trading, wholesale, distribution, rental & leasing: 3
+ Wood & paper materials: 3
+ Metal smelting, refining & forming, Non-energy utilities: 3
+ Construction, Media, telecommunications & data center services: 2
+ Metal products manufacturing, Other materials: 2
+ Rail transport: 2
+ Construction, Energy utility networks: 2
+ Industrial support services, Metal smelting, refining & forming: 2
+ Specialized professional services, Web & marketing services: 2
+ IT & software development, Media, telecommunications & data center services, Specialized professional services: 2
+ Air transport, Industrial support services, Intermodal transport & logistics, Road transport: 2
+ Other mineral mining: 2
+ Industrial support services, Renewable energy equipment: 2
+ Oil & gas processing: 2
+ Crop farming, Trading, wholesale, distribution, rental & leasing: 2
+ Chemicals, Oil & gas extraction & production, Oil & gas processing: 2
+ Crop farming, Food & beverage processing: 2
+ Electrical & electronic equipment, Metal products manufacturing, Metal smelting, refining & forming, Metallic mineral mining: 2
+ Fish & animal farming, Food & beverage processing: 2
+ Convenience retail: 2
+ Financial services, Intermodal transport & logistics: 2
+ Intermodal transport & logistics, Marine transport: 2
+ Powered machinery, Trading, wholesale, distribution, rental & leasing: 2
+ Discretionary retail, Trading, wholesale, distribution, rental & leasing: 2
+ Textiles & fabric goods, Trading, wholesale, distribution, rental & leasing: 2
+ Electrical & electronic equipment, Industrial support services, Powered machinery, Transportation equipment: 2
+ Commercial & consumer services, IT & software development: 2
+ Chemicals, Paper products & packaging: 2
+ Chemicals, Electrical & electronic equipment, Other materials: 2
+ Chemicals, Powered machinery: 2
+ Metal products manufacturing, Trading, wholesale, distribution, rental & leasing: 2
+ Industrial support services, Specialized professional services: 2
+ Leisure & home manufacturing, Plastic product manufacturing: 2
+ Air transport, Industrial support services: 2
+ Financial services, IT & software development, Specialized professional services: 2
+ Chemicals, Other services: 2
+ Media, telecommunications & data center services, Trading, wholesale, distribution, rental & leasing: 2
+ Chemicals, Paper products & packaging, Wood & paper materials: 2
+ Chemicals, Wood & paper materials, Wood & rubber products: 2
+ Oil & gas retailing, Trading, wholesale, distribution, rental & leasing: 2
+ Electrical & electronic equipment, Intermodal transport & logistics, IT & software development: 1
+ Chemicals, Convenience retail, Marine transport, Oil & gas processing, Oil & gas retailing: 1
+ Coal mining, Metallic mineral mining: 1
+ Industrial support services, Non-energy utilities: 1
+ Light manufacturing, Paper products & packaging, Wood & paper materials: 1
+ Renewable power generation: 1
+ Transportation equipment, Wood & rubber products: 1
+ Light manufacturing, Powered machinery: 1
+ Chemicals, Metal products manufacturing, Transportation equipment: 1
+ Financial services, Land & property ownership & development, Metal products manufacturing, Metal smelting, refining & forming: 1
+ Construction, Land & property ownership & development: 1
+ Metal smelting, refining & forming, Transportation equipment: 1
+ Chemicals, Other materials, Paper products & packaging: 1
+ Biotech & pharma, Chemicals, Specialized professional services: 1
+ Discretionary retail, Food & beverage processing, Intermodal transport & logistics: 1
+ Cement & concrete, Other materials: 1
+ Electrical & electronic equipment, Financial services: 1
+ Chemicals, Renewable energy equipment: 1
+ Metal smelting, refining & forming, Specialized professional services: 1
+ Electrical & electronic equipment, Plastic product manufacturing: 1
+ Chemicals, Crop farming, Food & beverage processing: 1
+ Bars, hotels & restaurants, Convenience retail, Discretionary retail: 1
+ Construction, Energy utility networks, Thermal power generation: 1
+ Financial services, Powered machinery: 1
+ Chemicals, Leisure & home manufacturing, Light manufacturing, Powered machinery, Wood & rubber products: 1
+ Cement & concrete: 1
+ Industrial support services, Metal smelting, refining & forming, Transportation equipment: 1
+ Commercial & consumer services, Electrical & electronic equipment: 1
+ Convenience retail, Financial services, Oil & gas retailing: 1
+ Electrical & electronic equipment, Financial services, IT & software development, Web & marketing services: 1
+ International bodies, Plastic product manufacturing: 1
+ Construction, Metal smelting, refining & forming: 1
+ Bars, hotels & restaurants, Trading, wholesale, distribution, rental & leasing: 1
+ Construction, Media, telecommunications & data center services, Metal smelting, refining & forming, Trading, wholesale, distribution, rental & leasing, Web & marketing services: 1
+ Chemicals, Medical equipment & supplies: 1
+ Biotech & pharma, Chemicals, Metal smelting, refining & forming, Plastic product manufacturing, Thermal power generation: 1
+ Chemicals, Leisure & home manufacturing, Light manufacturing, Wood & rubber products: 1
+ Construction, Metal products manufacturing, Other services, Powered machinery, Transportation equipment: 1
+ Electrical & electronic equipment, Industrial support services, Metal products manufacturing: 1
+ Biotech & pharma, Chemicals, IT & software development, Plastic product manufacturing: 1
+ Plastic product manufacturing, Print & publishing services: 1
+ Discretionary retail, Media, telecommunications & data center services: 1
+ Renewable energy equipment: 1
+ Biotech & pharma, Cement & concrete, Chemicals, Coal mining, Land & property ownership & development, Powered machinery: 1
+ Air transport, Electrical & electronic equipment: 1
+ Financial services, Powered machinery, Transportation equipment: 1
+ Commercial & consumer services, Electrical & electronic equipment, Metal products manufacturing, Metal smelting, refining & forming, Powered machinery: 1
+ Plastic product manufacturing, Trading, wholesale, distribution, rental & leasing: 1
+ Construction, Energy utility networks, Oil & gas processing, Other services: 1
+ Construction, Electrical & electronic equipment, IT & software development, Powered machinery: 1
+ Electrical & electronic equipment, Plastic product manufacturing, Print & publishing services: 1
+ Chemicals, Electrical & electronic equipment, Light manufacturing, Medical equipment & supplies, Plastic product manufacturing, Specialized professional services: 1
+ Chemicals, Metal products manufacturing, Metal smelting, refining & forming, Other services: 1
+ Intermodal transport & logistics, Trading, wholesale, distribution, rental & leasing: 1
+ Electrical & electronic equipment, Powered machinery, Road transport, Transportation equipment: 1
+ Construction, Financial services, Metal products manufacturing, Specialized professional services, Transportation equipment: 1
+ Industrial support services, Metal products manufacturing, Powered machinery, Wood & rubber products: 1
+ Chemicals, Financial services, Food & beverage processing, Marine transport, Non-energy utilities, Other mineral mining: 1
+ Construction, Powered machinery, Specialized professional services: 1
+ Leisure & home manufacturing, Transportation equipment: 1
+ Commercial & consumer services, Other services: 1
+ Chemicals, Electrical & electronic equipment, Metal products manufacturing, Plastic product manufacturing: 1
+ Construction, Intermodal transport & logistics, Paper products & packaging: 1
+ Plastic product manufacturing, Powered machinery: 1
+ Plastic product manufacturing, Specialized professional services: 1
+ Thermal power generation: 1
+ Light manufacturing, Print & publishing services: 1
+ Metal products manufacturing, Transportation equipment: 1
+ Electrical & electronic equipment, Leisure & home manufacturing, Metal products manufacturing: 1
+ Construction, Non-energy utilities: 1
+ Light manufacturing, Logging & rubber tapping, Renewable power generation, Wood & paper materials, Wood & rubber products: 1
+ Powered machinery, Renewable power generation: 1
+ Leisure & home manufacturing, Metal products manufacturing, Plastic product manufacturing: 1
+ Oil & gas retailing: 1
+ Chemicals, Energy utility networks, Plastic product manufacturing: 1
+ Chemicals, Crop farming, Renewable power generation, Trading, wholesale, distribution, rental & leasing: 1
+ Financial services, Light manufacturing, Wood & rubber products: 1
+ Electrical & electronic equipment, Leisure & home manufacturing, Metal products manufacturing, Powered machinery: 1
+ IT & software development, Print & publishing services, Web & marketing services: 1
+ Chemicals, Wood & rubber products: 1
+ Bars, hotels & restaurants, Entertainment services, Other services: 1
+ Financial services, Web & marketing services: 1
+ Light manufacturing, Metal products manufacturing, Powered machinery: 1
+ Construction, Financial services: 1
+ Logging & rubber tapping, Metal products manufacturing, Paper products & packaging: 1
+ Commercial & consumer services, Trading, wholesale, distribution, rental & leasing: 1
+ Other materials, Wood & rubber products: 1
+ Electrical & electronic equipment, Metal products manufacturing, Transportation equipment: 1
+ Electrical & electronic equipment, Metal products manufacturing, Metal smelting, refining & forming: 1
+ Intermodal transport & logistics, Web & marketing services: 1
+ IT & software development, Media, telecommunications & data center services, Print & publishing services, Web & marketing services: 1
+ Industrial support services, Intermodal transport & logistics, Rail transport, Road transport: 1
+ Convenience retail, Discretionary retail, Web & marketing services: 1
+ Intermodal transport & logistics, Road transport: 1
+ Construction, Other materials: 1
+ Leisure & home manufacturing, Wood & rubber products: 1
+ Chemicals, Metal smelting, refining & forming: 1
+ Financial services, Land & property ownership & development, Trading, wholesale, distribution, rental & leasing: 1
+ Intermodal transport & logistics, Media, telecommunications & data center services, Oil & gas storage & transportation, Plastic product manufacturing, Web & marketing services: 1
+ Electrical & electronic equipment, Powered machinery, Specialized professional services: 1
+ Apparel design, Chemicals, Land & property ownership & development: 1
+ Metal products manufacturing, Metal smelting, refining & forming, Powered machinery: 1
+ Chemicals, Specialized professional services: 1
+ Logging & rubber tapping, Paper products & packaging, Wood & paper materials, Wood & rubber products: 1
+ Chemicals, Metallic mineral mining: 1
+ Electrical & electronic equipment, Light manufacturing, Medical equipment & supplies, Metal products manufacturing: 1
+ Other materials, Plastic product manufacturing, Textiles & fabric goods: 1
+ Entertainment facilities, Entertainment services: 1
+ Chemicals, Industrial support services, Oil & gas processing: 1
+ Light manufacturing, Paper products & packaging, Plastic product manufacturing: 1
+ Bars, hotels & restaurants, Commercial & consumer services, Entertainment facilities: 1
+ Other services, Paper products & packaging, Wood & paper materials: 1
+ Electrical & electronic equipment, Financial services, IT & software development, Media, telecommunications & data center services, Specialized professional services: 1
+ Construction, Trading, wholesale, distribution, rental & leasing: 1
+ Medical equipment & supplies, Plastic product manufacturing, Wood & rubber products: 1
+ Trading, wholesale, distribution, rental & leasing, Wood & paper materials: 1
+ Commercial & consumer services, Energy utility networks: 1
+ Commercial & consumer services, Discretionary retail, Intermodal transport & logistics, Trading, wholesale, distribution, rental & leasing: 1
+ Construction, Metallic mineral mining, Oil & gas extraction & production, Oil & gas processing: 1
+ Apparel design, Discretionary retail, Textiles & fabric goods: 1
+ Apparel design, Textiles & fabric goods: 1
+ Paper products & packaging, Wood & paper materials, Wood & rubber products: 1
+ Land & property ownership & development: 1
+ Chemicals, Construction, Energy utility networks, Marine transport, Media, telecommunications & data center services, Oil & gas processing, Specialized professional services: 1
+ Chemicals, Convenience retail: 1
+ Intermodal transport & logistics, Leisure & home manufacturing: 1
+ Electrical & electronic equipment, IT & software development, Media, telecommunications & data center services, Web & marketing services: 1
+ Chemicals, Oil & gas processing, Oil & gas retailing: 1
+ Electrical & electronic equipment, Medical equipment & supplies, Powered machinery: 1
+ Construction, Industrial support services, Land & property ownership & development: 1
+ Energy utility networks, Nuclear power generation, Thermal power generation: 1
+ Chemicals, Energy utility networks, Oil & gas extraction & production, Oil & gas processing, Thermal power generation: 1
+ Financial services, Metal products manufacturing, Powered machinery, Trading, wholesale, distribution, rental & leasing: 1
+ Energy utility networks, Nuclear power generation: 1
+ Energy utility networks, Oil & gas storage & transportation, Thermal power generation: 1
+ Biomass & waste generation, Industrial support services, Renewable power generation, Thermal power generation: 1
+ Apparel design, Medical equipment & supplies: 1
+ Chemicals, Wood & paper materials: 1
+ Media, telecommunications & data center services, Specialized professional services: 1
+ Air transport, Bars, hotels & restaurants, Industrial support services: 1
+ Land & property ownership & development, Specialized professional services, Web & marketing services: 1
+ Chemicals, Plastic product manufacturing, Specialized professional services: 1
+ Chemicals, Electrical & electronic equipment, Powered machinery: 1
+ Electrical & electronic equipment, Food & beverage processing, Plastic product manufacturing, Print & publishing services: 1
+ Convenience retail, Financial services, Other services: 1
+ Electrical & electronic equipment, Industrial support services, Metal products manufacturing, Powered machinery: 1
+ Financial services, Metal products manufacturing, Transportation equipment: 1
+ Cement & concrete, Trading, wholesale, distribution, rental & leasing: 1
+ Chemicals, Light manufacturing, Medical equipment & supplies, Plastic product manufacturing: 1
+ IT & software development, Web & marketing services: 1
+ Chemicals, Crop farming, Financial services, Food & beverage processing, Land & property ownership & development, Trading, wholesale, distribution, rental & leasing: 1
+ Other materials, Plastic product manufacturing: 1
+ Convenience retail, Food & beverage processing: 1
+ Construction, Metal products manufacturing, Powered machinery: 1
+ Electrical & electronic equipment, Financial services, Industrial support services, Medical equipment & supplies, Powered machinery, Renewable energy equipment, Transportation equipment: 1
+ Electrical & electronic equipment, Industrial support services, Light manufacturing, Specialized professional services, Transportation equipment: 1
+ Energy utility networks, Specialized professional services, Thermal power generation: 1
+ Energy utility networks, Financial services, Oil & gas extraction & production, Oil & gas processing, Oil & gas storage & transportation, Thermal power generation: 1
+ Energy utility networks, Oil & gas extraction & production, Oil & gas processing: 1
+ Commercial & consumer services, Financial services: 1
+ Electrical & electronic equipment, Land & property ownership & development, Metal products manufacturing: 1
+ Electrical & electronic equipment, IT & software development, Media, telecommunications & data center services, Specialized professional services: 1
+ Electrical & electronic equipment, Intermodal transport & logistics, Metal products manufacturing, Other services: 1
+ Chemicals, Leisure & home manufacturing, Metal products manufacturing: 1
+ Metal products manufacturing, Powered machinery, Trading, wholesale, distribution, rental & leasing: 1
+ Energy utility networks, Renewable energy equipment, Thermal power generation: 1
+ Construction, Financial services, Other services: 1
+ Chemicals, Oil & gas extraction & production, Plastic product manufacturing: 1
+ Construction, Electrical & electronic equipment: 1
+ Accessories, Light manufacturing: 1
+ Metal smelting, refining & forming, Metallic mineral mining: 1
+ Crop farming, Discretionary retail, Food & beverage processing: 1
+ Biotech & pharma, Chemicals, Construction, Medical equipment & supplies, Other materials, Plastic product manufacturing, Specialized professional services: 1
+ Chemicals, Financial services, Food & beverage processing, Road transport, Trading, wholesale, distribution, rental & leasing: 1
+ Discretionary retail, Electrical & electronic equipment: 1
+ Electrical & electronic equipment, Financial services, IT & software development, Print & publishing services, Specialized professional services, Trading, wholesale, distribution, rental & leasing: 1
+ Air transport, Commercial & consumer services, Industrial support services, Specialized professional services, Trading, wholesale, distribution, rental & leasing: 1
+ Electrical & electronic equipment, Metal products manufacturing, Oil & gas processing, Powered machinery, Renewable energy equipment: 1
+ Biotech & pharma, Chemicals, Crop farming, Food & beverage processing, Intermodal transport & logistics: 1
+ Chemicals, Electrical & electronic equipment, Medical equipment & supplies, Metal products manufacturing, Paper products & packaging: 1
+ Industrial support services, Intermodal transport & logistics, Marine transport, Oil & gas extraction & production, Transportation equipment: 1
+ Construction, Financial services, Food & beverage processing, Light manufacturing, Marine transport, Other services, Renewable power generation: 1
+ Biotech & pharma, Food & beverage processing, Health care provision, Medical equipment & supplies, Other services: 1
+ Print & publishing services, Web & marketing services: 1
+ Chemicals, Light manufacturing: 1
+ Leisure & home manufacturing, Light manufacturing, Metal products manufacturing, Powered machinery, Specialized professional services, Wood & rubber products: 1
+ Financial services, Industrial support services, Transportation equipment: 1
+ Commercial & consumer services, Intermodal transport & logistics, Other services, Powered machinery, Road transport, Trading, wholesale, distribution, rental & leasing: 1
+ Apparel design, Discretionary retail: 1
+ Energy utility networks, Financial services, Thermal power generation: 1
+ Electrical & electronic equipment, Industrial support services, Light manufacturing: 1
+ Biotech & pharma, Food & beverage processing, Intermodal transport & logistics: 1
+ IT & software development, Metal products manufacturing, Specialized professional services: 1
+ Intermodal transport & logistics, Other services: 1
+ Bars, hotels & restaurants, Biotech & pharma, Construction, Discretionary retail, Energy utility networks, Entertainment facilities, Industrial support services, Thermal power generation: 1
+ Leisure & home manufacturing, Light manufacturing, Metal products manufacturing: 1
+ Land & property ownership & development, Other services: 1
+ Electrical & electronic equipment, Print & publishing services, Specialized professional services: 1
+ Chemicals, Food & beverage processing, Trading, wholesale, distribution, rental & leasing: 1
+ Electrical & electronic equipment, Land & property ownership & development, Metal products manufacturing, Powered machinery: 1
+ Chemicals, Light manufacturing, Wood & rubber products: 1
+ Industrial support services, Plastic product manufacturing, Wood & paper materials, Wood & rubber products: 1
+ Land & property ownership & development, Web & marketing services: 1
+ Electrical & electronic equipment, Medical equipment & supplies, Powered machinery, Trading, wholesale, distribution, rental & leasing: 1
+ Logging & rubber tapping, Paper products & packaging, Renewable power generation, Wood & paper materials, Wood & rubber products: 1
+ Electrical & electronic equipment, Financial services, IT & software development, Specialized professional services, Trading, wholesale, distribution, rental & leasing: 1
+ Light manufacturing, Specialized professional services, Wood & rubber products: 1
+ Chemicals, Financial services, Food & beverage processing, Metal smelting, refining & forming: 1
+ Energy utility networks, Land & property ownership & development, Specialized professional services: 1
+ Discretionary retail, Media, telecommunications & data center services, Specialized professional services, Web & marketing services: 1
+ Electrical & electronic equipment, Medical equipment & supplies, Metal products manufacturing, Powered machinery: 1
+ Light manufacturing, Other services, Paper products & packaging, Wood & paper materials, Wood & rubber products: 1
+ Construction, Other services, Specialized professional services: 1
+ Media, telecommunications & data center services, Metal products manufacturing: 1
+ Biotech & pharma, Medical equipment & supplies: 1
+ Chemicals, Convenience retail, Electrical & electronic equipment, Land & property ownership & development, Powered machinery, Renewable energy equipment, Textiles & fabric goods: 1
+ Electrical & electronic equipment, Metal products manufacturing, Oil & gas processing, Powered machinery: 1
+ Air transport, Industrial support services, Intermodal transport & logistics, Land & property ownership & development, Marine transport: 1
+ Industrial support services, Intermodal transport & logistics, Oil & gas retailing, Other services: 1
+ Media, telecommunications & data center services, Other services, Specialized professional services: 1
+ Electrical & electronic equipment, Metal products manufacturing, Other materials, Road transport: 1
+ Biotech & pharma, Financial services, Specialized professional services: 1
+ Construction, Metal smelting, refining & forming, Trading, wholesale, distribution, rental & leasing: 1
+ Chemicals, Electrical & electronic equipment, Powered machinery, Trading, wholesale, distribution, rental & leasing: 1
+ Chemicals, Metal products manufacturing, Paper products & packaging: 1
+ Chemicals, Metal smelting, refining & forming, Metallic mineral mining: 1
+ Construction, Electrical & electronic equipment, Financial services, Medical equipment & supplies, Metal products manufacturing, Powered machinery, Renewable energy equipment, Transportation equipment: 1
+ Construction, Land & property ownership & development, Trading, wholesale, distribution, rental & leasing: 1
+ Commercial & consumer services, Industrial support services, Specialized professional services: 1
+ Energy utility networks, Oil & gas storage & transportation, Renewable power generation, Thermal power generation: 1
+ Chemicals, Construction, Electrical & electronic equipment: 1
+ Energy utility networks, Industrial support services, Oil & gas extraction & production, Oil & gas storage & transportation, Renewable power generation: 1
+ Industrial support services, Intermodal transport & logistics, Trading, wholesale, distribution, rental & leasing: 1
+ Nuclear power generation, Thermal power generation: 1
+ Electrical & electronic equipment, IT & software development, Media, telecommunications & data center services: 1
+ Oil & gas extraction & production, Oil & gas processing: 1
+ Paper products & packaging, Plastic product manufacturing, Powered machinery: 1
+ Electrical & electronic equipment, IT & software development, Specialized professional services, Transportation equipment: 1
+ Health care provision, Other services: 1
+ Construction, Electrical & electronic equipment, Metal products manufacturing: 1
+ Energy utility networks, IT & software development, Specialized professional services: 1
+ Financial services, Metal products manufacturing, Powered machinery, Transportation equipment: 1
+ Energy utility networks, Oil & gas storage & transportation: 1
+ Entertainment facilities, Intermodal transport & logistics, IT & software development, Leisure & home manufacturing: 1
+ Industrial support services, Metal products manufacturing, Powered machinery, Trading, wholesale, distribution, rental & leasing: 1
+ Construction, Land & property ownership & development, Metal products manufacturing, Metal smelting, refining & forming, Powered machinery, Specialized professional services: 1
+ Biotech & pharma, Food & beverage processing: 1
+ Construction, Specialized professional services, Trading, wholesale, distribution, rental & leasing: 1
+ Biotech & pharma, Chemicals, Medical equipment & supplies, Other services: 1
+ Commercial & consumer services, Construction: 1
+ Intermodal transport & logistics, Powered machinery, Transportation equipment: 1
+ Electrical & electronic equipment, Financial services, IT & software development, Specialized professional services: 1
+ Chemicals, Electrical & electronic equipment, Metal products manufacturing, Plastic product manufacturing, Powered machinery: 1
+ Construction, Metal smelting, refining & forming, Powered machinery, Specialized professional services: 1
+ Chemicals, Other materials, Other mineral mining: 1
+ Metal products manufacturing, Powered machinery, Specialized professional services: 1
+ Commercial & consumer services, Marine transport: 1
+ Chemicals, Construction, Metal smelting, refining & forming, Other services, Powered machinery, Textiles & fabric goods: 1
+ Chemicals, Paper products & packaging, Plastic product manufacturing: 1
+ Chemicals, Electrical & electronic equipment, Medical equipment & supplies: 1
+ Light manufacturing, Metal products manufacturing, Metal smelting, refining & forming, Other materials, Powered machinery: 1
+ Electrical & electronic equipment, Other materials, Renewable energy equipment, Specialized professional services: 1
+ Electrical & electronic equipment, Light manufacturing, Powered machinery, Transportation equipment: 1
+ Metal products manufacturing, Other materials, Paper products & packaging, Plastic product manufacturing: 1
+ Construction, Other services: 1
+ Chemicals, Road transport: 1
+ Electrical & electronic equipment, Intermodal transport & logistics: 1
+ Biotech & pharma, Chemicals, Medical equipment & supplies, Oil & gas extraction & production, Specialized professional services: 1
+ Commercial & consumer services, Industrial support services, Other services: 1
+ Bars, hotels & restaurants, Entertainment facilities: 1
+ Commercial & consumer services, Non-energy utilities, Renewable power generation: 1
+ Medical equipment & supplies, Other services: 1
+ Crop farming, Fish & animal farming: 1
+ Electrical & electronic equipment, Leisure & home manufacturing, Metal products manufacturing, Powered machinery, Transportation equipment: 1
+ Entertainment facilities: 1
+ Electrical & electronic equipment, Transportation equipment: 1
+ Chemicals, Electrical & electronic equipment: 1
+ Other services, Specialized professional services: 1
+Copy of Supply Chain CDP CC 2020
+ Electrical & electronic equipment: 452
+ Metal products manufacturing: 262
+ Food & beverage processing: 174
+ Chemicals: 171
+ Plastic product manufacturing: 146
+ Paper products & packaging: 111
+ Specialized professional services: 102
+ Powered machinery: 101
+ Transportation equipment: 74
+ Textiles & fabric goods: 72
+ Media, telecommunications & data center services: 69
+ Road transport: 68
+ Commercial & consumer services: 57
+ Trading, wholesale, distribution, rental & leasing: 56
+ Financial services: 56
+ Light manufacturing: 55
+ IT & software development: 54
+ Intermodal transport & logistics: 53
+ Construction: 46
+ Other materials: 44
+ Leisure & home manufacturing: 41
+ Biotech & pharma: 40
+ Metal smelting, refining & forming: 35
+ IT & software development, Specialized professional services: 28
+ Industrial support services: 26
+ Web & marketing services: 25
+ Wood & rubber products: 21
+ Print & publishing services: 21
+ Apparel design: 19
+ Medical equipment & supplies: 18
+ Discretionary retail: 15
+ Electrical & electronic equipment, Powered machinery: 13
+ Other services: 13
+ Financial services, Specialized professional services: 12
+ Electrical & electronic equipment, Metal products manufacturing: 12
+ Food & beverage processing, Trading, wholesale, distribution, rental & leasing: 11
+ Crop farming: 11
+ Bars, hotels & restaurants: 11
+ Tobacco: 10
+ Energy utility networks: 10
+ Air transport: 10
+ Metal products manufacturing, Transportation equipment: 9
+ Chemicals, Trading, wholesale, distribution, rental & leasing: 9
+ Powered machinery, Transportation equipment: 8
+ Financial services, Other services: 8
+ Paper products & packaging, Wood & paper materials: 7
+ Financial services, Transportation equipment: 7
+ Energy utility networks, Renewable power generation, Thermal power generation: 7
+ Marine transport: 6
+ Convenience retail: 6
+ Electrical & electronic equipment, IT & software development, Specialized professional services: 6
+ Electrical & electronic equipment, Trading, wholesale, distribution, rental & leasing: 6
+ Chemicals, Food & beverage processing: 6
+ Electrical & electronic equipment, Media, telecommunications & data center services: 6
+ Metal products manufacturing, Powered machinery: 6
+ Commercial & consumer services, Specialized professional services: 5
+ Metal products manufacturing, Plastic product manufacturing: 5
+ Media, telecommunications & data center services, Web & marketing services: 5
+ Industrial support services, Rail transport: 5
+ Leisure & home manufacturing, Light manufacturing: 5
+ Energy utility networks, Thermal power generation: 5
+ Light manufacturing, Wood & rubber products: 5
+ Biotech & pharma, Chemicals: 5
+ Non-energy utilities: 5
+ Light manufacturing, Paper products & packaging: 5
+ Health care provision: 5
+ Chemicals, Plastic product manufacturing: 5
+ Electrical & electronic equipment, Specialized professional services: 5
+ Oil & gas storage & transportation: 4
+ Construction, Energy utility networks: 4
+ Fish & animal farming: 4
+ Apparel design, Discretionary retail: 4
+ Chemicals, Other materials: 4
+ Renewable power generation, Thermal power generation: 4
+ Construction, Specialized professional services: 4
+ Electrical & electronic equipment, Metal products manufacturing, Powered machinery: 4
+ Metal products manufacturing, Metal smelting, refining & forming: 4
+ Oil & gas extraction & production, Oil & gas processing: 4
+ Electrical & electronic equipment, Medical equipment & supplies: 4
+ Accessories, Leisure & home manufacturing: 3
+ Industrial support services, Intermodal transport & logistics: 3
+ Crop farming, Trading, wholesale, distribution, rental & leasing: 3
+ Leisure & home manufacturing, Trading, wholesale, distribution, rental & leasing: 3
+ Chemicals, Powered machinery: 3
+ Plastic product manufacturing, Transportation equipment: 3
+ Cement & concrete, Other materials: 3
+ Electrical & electronic equipment, Media, telecommunications & data center services, Web & marketing services: 3
+ Electrical & electronic equipment, IT & software development: 3
+ Electrical & electronic equipment, Leisure & home manufacturing: 3
+ Electrical & electronic equipment, Renewable energy equipment: 3
+ Cement & concrete: 3
+ Fish & animal farming, Food & beverage processing: 3
+ Biotech & pharma, Chemicals, Medical equipment & supplies: 3
+ Electrical & electronic equipment, Media, telecommunications & data center services, Specialized professional services, Web & marketing services: 3
+ Chemicals, Paper products & packaging, Wood & paper materials: 3
+ Leisure & home manufacturing, Metal products manufacturing: 3
+ Renewable energy equipment: 3
+ Intermodal transport & logistics, Trading, wholesale, distribution, rental & leasing: 3
+ Bars, hotels & restaurants, Entertainment facilities: 3
+ Discretionary retail, Trading, wholesale, distribution, rental & leasing: 3
+ Specialized professional services, Trading, wholesale, distribution, rental & leasing: 3
+ Rail transport: 3
+ Metal smelting, refining & forming, Metallic mineral mining: 3
+ Industrial support services, Specialized professional services: 3
+ Oil & gas retailing: 3
+ Chemicals, Electrical & electronic equipment: 3
+ Construction, Electrical & electronic equipment: 3
+ Biotech & pharma, Medical equipment & supplies: 2
+ Industrial support services, Powered machinery: 2
+ Energy utility networks, Nuclear power generation, Thermal power generation: 2
+ Financial services, Powered machinery: 2
+ Wood & paper materials: 2
+ Financial services, Metal products manufacturing, Powered machinery, Transportation equipment: 2
+ Air transport, Industrial support services, Intermodal transport & logistics, Road transport: 2
+ Financial services, Intermodal transport & logistics: 2
+ Electrical & electronic equipment, Metal products manufacturing, Metal smelting, refining & forming, Metallic mineral mining: 2
+ Industrial support services, Metal smelting, refining & forming: 2
+ Leisure & home manufacturing, Transportation equipment: 2
+ Chemicals, Electrical & electronic equipment, Medical equipment & supplies: 2
+ Construction, Other services, Specialized professional services: 2
+ Textiles & fabric goods, Trading, wholesale, distribution, rental & leasing: 2
+ IT & software development, Trading, wholesale, distribution, rental & leasing: 2
+ Industrial support services, Renewable energy equipment: 2
+ Crop farming, Food & beverage processing: 2
+ Oil & gas processing: 2
+ Health care provision, Other services: 2
+ Chemicals, Oil & gas extraction & production, Oil & gas processing: 2
+ Construction, Media, telecommunications & data center services: 2
+ Light manufacturing, Trading, wholesale, distribution, rental & leasing: 2
+ Health care provision, Medical equipment & supplies, Other services: 2
+ Land & property ownership & development, Other services: 2
+ Metal smelting, refining & forming, Trading, wholesale, distribution, rental & leasing: 2
+ Chemicals, Other services: 2
+ Chemicals, Electrical & electronic equipment, Other materials: 2
+ Chemicals, Paper products & packaging: 2
+ Chemicals, Wood & paper materials: 2
+ Discretionary retail, Media, telecommunications & data center services: 2
+ Electrical & electronic equipment, Industrial support services, Powered machinery, Transportation equipment: 2
+ Chemicals, Wood & paper materials, Wood & rubber products: 2
+ Leisure & home manufacturing, Plastic product manufacturing: 2
+ Commercial & consumer services, Other services: 1
+ Commercial & consumer services, Electrical & electronic equipment: 1
+ Metal products manufacturing, Metal smelting, refining & forming, Paper products & packaging: 1
+ Electrical & electronic equipment, Metal products manufacturing, Other materials: 1
+ Leisure & home manufacturing, Metal smelting, refining & forming: 1
+ Construction, Land & property ownership & development: 1
+ Commercial & consumer services, IT & software development, Media, telecommunications & data center services, Web & marketing services: 1
+ Industrial support services, Non-energy utilities: 1
+ Chemicals, Renewable energy equipment: 1
+ Chemicals, Crop farming, Food & beverage processing: 1
+ Transportation equipment, Wood & rubber products: 1
+ Metal products manufacturing, Trading, wholesale, distribution, rental & leasing: 1
+ Chemicals, Oil & gas extraction & production, Thermal power generation: 1
+ Commercial & consumer services, Financial services, Intermodal transport & logistics, Specialized professional services: 1
+ Chemicals, Leisure & home manufacturing, Light manufacturing, Powered machinery, Wood & rubber products: 1
+ Financial services, Land & property ownership & development, Trading, wholesale, distribution, rental & leasing: 1
+ Metal smelting, refining & forming, Transportation equipment: 1
+ Construction, Powered machinery, Specialized professional services: 1
+ Electrical & electronic equipment, Powered machinery, Transportation equipment: 1
+ Electrical & electronic equipment, Leisure & home manufacturing, Metal products manufacturing, Plastic product manufacturing: 1
+ Metal products manufacturing, Other materials: 1
+ Chemicals, Financial services, Food & beverage processing, Marine transport, Non-energy utilities, Other mineral mining: 1
+ Light manufacturing, Paper products & packaging, Wood & paper materials: 1
+ Chemicals, Metal products manufacturing, Transportation equipment: 1
+ Financial services, Land & property ownership & development, Metal products manufacturing, Metal smelting, refining & forming: 1
+ Energy utility networks, Media, telecommunications & data center services, Thermal power generation: 1
+ Electrical & electronic equipment, Intermodal transport & logistics, IT & software development: 1
+ Biotech & pharma, Chemicals, Specialized professional services: 1
+ Electrical & electronic equipment, Financial services: 1
+ Chemicals, Food & beverage processing, Paper products & packaging: 1
+ Chemicals, Food & beverage processing, Light manufacturing, Plastic product manufacturing, Textiles & fabric goods: 1
+ Electrical & electronic equipment, Metal products manufacturing, Metal smelting, refining & forming: 1
+ Chemicals, Convenience retail, Marine transport, Oil & gas processing, Oil & gas retailing: 1
+ Discretionary retail, Media, telecommunications & data center services, Web & marketing services: 1
+ Biotech & pharma, Chemicals, Food & beverage processing, Other services: 1
+ Financial services, Powered machinery, Transportation equipment: 1
+ Air transport, Electrical & electronic equipment: 1
+ Metallic mineral mining: 1
+ Convenience retail, Financial services, Oil & gas retailing: 1
+ Biotech & pharma, Chemicals, IT & software development, Plastic product manufacturing: 1
+ Electrical & electronic equipment, Industrial support services, Metal products manufacturing: 1
+ Commercial & consumer services, Financial services, Specialized professional services: 1
+ Electrical & electronic equipment, Transportation equipment: 1
+ Rail transport, Road transport: 1
+ Construction, Metal products manufacturing, Other services, Powered machinery, Transportation equipment: 1
+ Cement & concrete, Chemicals, Electrical & electronic equipment, Land & property ownership & development, Other materials: 1
+ Chemicals, Leisure & home manufacturing, Light manufacturing, Wood & rubber products: 1
+ Chemicals, Industrial support services, Powered machinery: 1
+ Biotech & pharma, Chemicals, Metal smelting, refining & forming, Plastic product manufacturing, Thermal power generation: 1
+ Chemicals, Medical equipment & supplies: 1
+ Commercial & consumer services, Electrical & electronic equipment, Metal products manufacturing, Metal smelting, refining & forming, Powered machinery: 1
+ Cement & concrete, Chemicals: 1
+ Apparel design, Textiles & fabric goods: 1
+ Construction, Energy utility networks, Oil & gas processing, Other services: 1
+ Electrical & electronic equipment, IT & software development, Plastic product manufacturing: 1
+ Land & property ownership & development: 1
+ Biotech & pharma, Cement & concrete, Chemicals, Coal mining, Land & property ownership & development, Powered machinery: 1
+ Industrial support services, Metal products manufacturing, Powered machinery, Wood & rubber products: 1
+ Construction, Financial services, Metal products manufacturing, Specialized professional services, Transportation equipment: 1
+ Electrical & electronic equipment, Powered machinery, Road transport, Transportation equipment: 1
+ Biotech & pharma, Chemicals, Other services, Plastic product manufacturing, Specialized professional services, Textiles & fabric goods: 1
+ Chemicals, Metal products manufacturing, Metal smelting, refining & forming, Other services: 1
+ Chemicals, Powered machinery, Road transport: 1
+ International bodies, Plastic product manufacturing: 1
+ Chemicals, Electrical & electronic equipment, Light manufacturing, Medical equipment & supplies, Plastic product manufacturing, Specialized professional services: 1
+ Electrical & electronic equipment, Light manufacturing: 1
+ Electrical & electronic equipment, Plastic product manufacturing, Print & publishing services: 1
+ Construction, Electrical & electronic equipment, IT & software development, Powered machinery: 1
+ Other mineral mining: 1
+ Specialized professional services, Web & marketing services: 1
+ Bars, hotels & restaurants, Land & property ownership & development: 1
+ Oil & gas retailing, Specialized professional services: 1
+ Accessories, Apparel design, Leisure & home manufacturing, Textiles & fabric goods: 1
+ Construction, Financial services: 1
+ Financial services, Specialized professional services, Web & marketing services: 1
+ Road transport, Transportation equipment: 1
+ Electrical & electronic equipment, Leisure & home manufacturing, Metal products manufacturing, Powered machinery: 1
+ Plastic product manufacturing, Wood & rubber products: 1
+ Apparel design, Commercial & consumer services, Financial services, Textiles & fabric goods: 1
+ Electrical & electronic equipment, Metal smelting, refining & forming, Metallic mineral mining: 1
+ Chemicals, Crop farming, Renewable power generation: 1
+ Oil & gas extraction & production: 1
+ Powered machinery, Renewable power generation: 1
+ Chemicals, Oil & gas retailing: 1
+ Apparel design, Land & property ownership & development, Textiles & fabric goods: 1
+ Other services, Paper products & packaging, Wood & paper materials: 1
+ Chemicals, Thermal power generation: 1
+ Light manufacturing, Plastic product manufacturing: 1
+ Metal products manufacturing, Metal smelting, refining & forming, Powered machinery, Specialized professional services: 1
+ Logging & rubber tapping, Metal products manufacturing, Paper products & packaging: 1
+ Financial services, Paper products & packaging: 1
+ Commercial & consumer services, Trading, wholesale, distribution, rental & leasing: 1
+ Energy utility networks, Trading, wholesale, distribution, rental & leasing: 1
+ Intermodal transport & logistics, Web & marketing services: 1
+ IT & software development, Print & publishing services, Web & marketing services: 1
+ Electrical & electronic equipment, Metal smelting, refining & forming: 1
+ IT & software development, Media, telecommunications & data center services, Print & publishing services, Web & marketing services: 1
+ Financial services, Light manufacturing, Wood & rubber products: 1
+ Chemicals, Metal smelting, refining & forming: 1
+ Chemicals, Electrical & electronic equipment, Metal products manufacturing, Plastic product manufacturing: 1
+ Industrial support services, Intermodal transport & logistics, Rail transport, Road transport: 1
+ Plastic product manufacturing, Specialized professional services: 1
+ Bars, hotels & restaurants, Trading, wholesale, distribution, rental & leasing: 1
+ Electrical & electronic equipment, Metal products manufacturing, Powered machinery, Transportation equipment: 1
+ Light manufacturing, Print & publishing services: 1
+ Electrical & electronic equipment, IT & software development, Powered machinery: 1
+ Metal smelting, refining & forming, Non-energy utilities, Trading, wholesale, distribution, rental & leasing: 1
+ Intermodal transport & logistics, Leisure & home manufacturing: 1
+ Chemicals, Convenience retail: 1
+ Construction, Non-energy utilities: 1
+ Light manufacturing, Logging & rubber tapping, Renewable power generation, Wood & paper materials, Wood & rubber products: 1
+ Food & beverage processing, Health care provision: 1
+ Renewable power generation: 1
+ Electrical & electronic equipment, Light manufacturing, Medical equipment & supplies, Metal products manufacturing: 1
+ Chemicals, Metallic mineral mining: 1
+ Logging & rubber tapping, Paper products & packaging, Wood & paper materials, Wood & rubber products: 1
+ Metal products manufacturing, Metal smelting, refining & forming, Powered machinery: 1
+ Discretionary retail, Food & beverage processing, Intermodal transport & logistics: 1
+ Chemicals, Specialized professional services: 1
+ Apparel design, Chemicals, Land & property ownership & development: 1
+ Electrical & electronic equipment, Powered machinery, Specialized professional services: 1
+ Intermodal transport & logistics, Media, telecommunications & data center services, Oil & gas storage & transportation, Plastic product manufacturing, Web & marketing services: 1
+ Construction, Renewable energy equipment: 1
+ Financial services, IT & software development: 1
+ Other materials, Wood & rubber products: 1
+ Intermodal transport & logistics, Light manufacturing, Powered machinery, Wood & rubber products: 1
+ Leisure & home manufacturing, Wood & rubber products: 1
+ Other materials, Plastic product manufacturing, Textiles & fabric goods: 1
+ Medical equipment & supplies, Plastic product manufacturing, Wood & rubber products: 1
+ Trading, wholesale, distribution, rental & leasing, Wood & paper materials: 1
+ Leisure & home manufacturing, Metal products manufacturing, Plastic product manufacturing: 1
+ Powered machinery, Trading, wholesale, distribution, rental & leasing: 1
+ Chemicals, Construction, Energy utility networks, IT & software development, Marine transport, Media, telecommunications & data center services, Oil & gas processing, Specialized professional services: 1
+ Thermal power generation: 1
+ Apparel design, Discretionary retail, Textiles & fabric goods: 1
+ Construction, Metallic mineral mining, Oil & gas extraction & production, Oil & gas processing: 1
+ Commercial & consumer services, Discretionary retail, Intermodal transport & logistics, Trading, wholesale, distribution, rental & leasing: 1
+ Entertainment facilities, Entertainment services: 1
+ Chemicals, Paper products & packaging, Plastic product manufacturing, Textiles & fabric goods: 1
+ Light manufacturing, Metal products manufacturing: 1
+ Construction, Trading, wholesale, distribution, rental & leasing: 1
+ Commercial & consumer services, Energy utility networks: 1
+ Electrical & electronic equipment, Financial services, IT & software development, Media, telecommunications & data center services, Specialized professional services: 1
+ Food & beverage processing, Leisure & home manufacturing, Other materials: 1
+ Construction, Media, telecommunications & data center services, Metal smelting, refining & forming, Trading, wholesale, distribution, rental & leasing, Web & marketing services: 1
+ Electrical & electronic equipment, Metal products manufacturing, Other materials, Road transport: 1
+ Powered machinery, Specialized professional services: 1
+ Energy utility networks, Oil & gas storage & transportation, Thermal power generation: 1
+ Construction, Industrial support services, Land & property ownership & development: 1
+ Electrical & electronic equipment, Industrial support services, Metal products manufacturing, Powered machinery: 1
+ Discretionary retail, Land & property ownership & development: 1
+ Commercial & consumer services, Print & publishing services, Specialized professional services: 1
+ Industrial support services, Metal smelting, refining & forming, Metallic mineral mining: 1
+ Chemicals, Energy utility networks, Oil & gas extraction & production, Oil & gas processing, Thermal power generation: 1
+ Financial services, Metal products manufacturing, Powered machinery, Trading, wholesale, distribution, rental & leasing: 1
+ Energy utility networks, Nuclear power generation: 1
+ Biomass & waste generation, Industrial support services, Renewable power generation, Thermal power generation: 1
+ Air transport, Entertainment services: 1
+ Construction, Industrial support services, Specialized professional services, Transportation equipment: 1
+ Media, telecommunications & data center services, Specialized professional services: 1
+ Air transport, Bars, hotels & restaurants, Industrial support services: 1
+ Land & property ownership & development, Specialized professional services, Web & marketing services: 1
+ Chemicals, Plastic product manufacturing, Specialized professional services: 1
+ Oil & gas retailing, Trading, wholesale, distribution, rental & leasing: 1
+ Chemicals, Electrical & electronic equipment, Powered machinery: 1
+ Electrical & electronic equipment, Food & beverage processing, Plastic product manufacturing, Print & publishing services: 1
+ Financial services, Metal products manufacturing, Transportation equipment: 1
+ Chemicals, Light manufacturing, Medical equipment & supplies, Plastic product manufacturing: 1
+ Metal products manufacturing, Powered machinery, Trading, wholesale, distribution, rental & leasing: 1
+ Electrical & electronic equipment, Financial services, Industrial support services, Medical equipment & supplies, Powered machinery, Renewable energy equipment, Transportation equipment: 1
+ Electrical & electronic equipment, Financial services, Intermodal transport & logistics, Powered machinery: 1
+ Land & property ownership & development, Web & marketing services: 1
+ IT & software development, Web & marketing services: 1
+ Chemicals, Crop farming, Financial services, Food & beverage processing, Land & property ownership & development, Trading, wholesale, distribution, rental & leasing: 1
+ Metallic mineral mining, Oil & gas processing, Other mineral mining: 1
+ Other materials, Plastic product manufacturing: 1
+ Convenience retail, Food & beverage processing: 1
+ Construction, Metal products manufacturing, Powered machinery: 1
+ Electrical & electronic equipment, Industrial support services, Light manufacturing, Specialized professional services, Transportation equipment: 1
+ Chemicals, Leisure & home manufacturing, Metal products manufacturing: 1
+ Energy utility networks, Specialized professional services, Thermal power generation: 1
+ Energy utility networks, Oil & gas retailing, Oil & gas storage & transportation, Thermal power generation: 1
+ Energy utility networks, Financial services, Oil & gas extraction & production, Oil & gas processing, Oil & gas storage & transportation, Thermal power generation: 1
+ Energy utility networks, Oil & gas extraction & production, Oil & gas processing: 1
+ Commercial & consumer services, Financial services: 1
+ Electrical & electronic equipment, Land & property ownership & development, Metal products manufacturing: 1
+ Electrical & electronic equipment, IT & software development, Media, telecommunications & data center services, Specialized professional services: 1
+ Electrical & electronic equipment, Intermodal transport & logistics, Metal products manufacturing, Other services: 1
+ Convenience retail, Financial services, Medical equipment & supplies, Other services: 1
+ Cement & concrete, Trading, wholesale, distribution, rental & leasing: 1
+ Intermodal transport & logistics, IT & software development: 1
+ Medical equipment & supplies, Wood & rubber products: 1
+ Print & publishing services, Web & marketing services: 1
+ Accessories, Light manufacturing: 1
+ Financial services, IT & software development, Specialized professional services: 1
+ Crop farming, Discretionary retail, Food & beverage processing: 1
+ Accessories, Leisure & home manufacturing, Textiles & fabric goods: 1
+ Biotech & pharma, Chemicals, Construction, Medical equipment & supplies, Other materials, Plastic product manufacturing, Specialized professional services: 1
+ Chemicals, Financial services, Food & beverage processing, Road transport, Trading, wholesale, distribution, rental & leasing: 1
+ Discretionary retail, Electrical & electronic equipment: 1
+ Electrical & electronic equipment, Industrial support services: 1
+ Chemicals, Oil & gas extraction & production, Plastic product manufacturing: 1
+ Light manufacturing, Metal products manufacturing, Plastic product manufacturing: 1
+ Air transport, Commercial & consumer services, Industrial support services, Specialized professional services, Trading, wholesale, distribution, rental & leasing: 1
+ Electrical & electronic equipment, Metal products manufacturing, Oil & gas processing, Powered machinery, Renewable energy equipment: 1
+ Air transport, Industrial support services: 1
+ Biotech & pharma, Chemicals, Crop farming, Food & beverage processing, Intermodal transport & logistics: 1
+ Chemicals, Electrical & electronic equipment, Medical equipment & supplies, Metal products manufacturing, Paper products & packaging: 1
+ Industrial support services, Intermodal transport & logistics, Marine transport, Oil & gas extraction & production, Transportation equipment: 1
+ Biotech & pharma, Food & beverage processing, Health care provision, Medical equipment & supplies, Other services: 1
+ Electrical & electronic equipment, Light manufacturing, Specialized professional services, Transportation equipment: 1
+ Chemicals, Light manufacturing, Plastic product manufacturing: 1
+ Energy utility networks, Food & beverage processing, Oil & gas processing, Renewable power generation: 1
+ Intermodal transport & logistics, Other services: 1
+ Leisure & home manufacturing, Light manufacturing, Metal products manufacturing, Powered machinery, Specialized professional services, Wood & rubber products: 1
+ Accessories, Apparel design, Leisure & home manufacturing: 1
+ Entertainment facilities, Media, telecommunications & data center services, Web & marketing services: 1
+ Energy utility networks, Financial services, Thermal power generation: 1
+ Biotech & pharma, Food & beverage processing, Intermodal transport & logistics: 1
+ IT & software development, Metal products manufacturing, Specialized professional services: 1
+ Cement & concrete, Marine transport, Metal smelting, refining & forming, Metallic mineral mining, Rail transport, Thermal power generation: 1
+ Chemicals, Oil & gas extraction & production, Oil & gas processing, Oil & gas retailing: 1
+ Bars, hotels & restaurants, Biotech & pharma, Construction, Discretionary retail, Energy utility networks, Entertainment facilities, Industrial support services, Thermal power generation: 1
+ Financial services, Industrial support services, Transportation equipment: 1
+ Leisure & home manufacturing, Light manufacturing, Metal products manufacturing: 1
+ Chemicals, Electrical & electronic equipment, Metal products manufacturing: 1
+ Electrical & electronic equipment, Print & publishing services, Specialized professional services: 1
+ Chemicals, Discretionary retail, Textiles & fabric goods: 1
+ Chemicals, Food & beverage processing, Trading, wholesale, distribution, rental & leasing: 1
+ Electrical & electronic equipment, Land & property ownership & development, Metal products manufacturing, Powered machinery: 1
+ Chemicals, Light manufacturing, Wood & rubber products: 1
+ Industrial support services, Plastic product manufacturing, Wood & paper materials, Wood & rubber products: 1
+ Electrical & electronic equipment, Medical equipment & supplies, Powered machinery, Trading, wholesale, distribution, rental & leasing: 1
+ Logging & rubber tapping, Paper products & packaging, Renewable power generation, Wood & paper materials, Wood & rubber products: 1
+ Electrical & electronic equipment, Financial services, IT & software development, Web & marketing services: 1
+ Plastic product manufacturing, Powered machinery: 1
+ Electrical & electronic equipment, Financial services, IT & software development, Specialized professional services, Trading, wholesale, distribution, rental & leasing: 1
+ Biotech & pharma, Financial services, Specialized professional services: 1
+ Light manufacturing, Specialized professional services, Wood & rubber products: 1
+ Oil & gas extraction & production, Oil & gas processing, Oil & gas retailing, Oil & gas storage & transportation: 1
+ Commercial & consumer services, Discretionary retail: 1
+ Metal smelting, refining & forming, Powered machinery: 1
+ Chemicals, Financial services, Food & beverage processing, Metal smelting, refining & forming: 1
+ Energy utility networks, Land & property ownership & development, Specialized professional services: 1
+ IT & software development, Media, telecommunications & data center services, Specialized professional services: 1
+ Chemicals, Metal products manufacturing, Paper products & packaging: 1
+ Discretionary retail, Media, telecommunications & data center services, Specialized professional services, Web & marketing services: 1
+ Electrical & electronic equipment, Medical equipment & supplies, Metal products manufacturing, Powered machinery: 1
+ Light manufacturing, Other services, Paper products & packaging, Wood & paper materials, Wood & rubber products: 1
+ Chemicals, Convenience retail, Electrical & electronic equipment, Land & property ownership & development, Powered machinery, Renewable energy equipment, Textiles & fabric goods: 1
+ Electrical & electronic equipment, Metal products manufacturing, Oil & gas processing, Powered machinery: 1
+ Air transport, Industrial support services, Intermodal transport & logistics, Land & property ownership & development, Marine transport: 1
+ Electrical & electronic equipment, Other materials, Specialized professional services: 1
+ Industrial support services, Intermodal transport & logistics, Oil & gas retailing, Other services: 1
+ Construction, Metal smelting, refining & forming, Trading, wholesale, distribution, rental & leasing: 1
+ Construction, Electrical & electronic equipment, Metal products manufacturing: 1
+ Bars, hotels & restaurants, Construction, Discretionary retail, Financial services, Land & property ownership & development, Other services: 1
+ Commercial & consumer services, Industrial support services, Specialized professional services: 1
+ Electrical & electronic equipment, IT & software development, Media, telecommunications & data center services, Web & marketing services: 1
+ Bars, hotels & restaurants, Entertainment services, Other services: 1
+ Construction, Financial services, Other services, Specialized professional services: 1
+ Metal smelting, refining & forming, Non-energy utilities: 1
+ Chemicals, Metal smelting, refining & forming, Metallic mineral mining: 1
+ Construction, Electrical & electronic equipment, Financial services, Medical equipment & supplies, Metal products manufacturing, Powered machinery, Renewable energy equipment, Transportation equipment: 1
+ Construction, Land & property ownership & development, Trading, wholesale, distribution, rental & leasing: 1
+ Electrical & electronic equipment, Medical equipment & supplies, Other services, Powered machinery: 1
+ Energy utility networks, Oil & gas storage & transportation, Renewable power generation, Thermal power generation: 1
+ Accessories, Textiles & fabric goods: 1
+ Chemicals, Construction, Electrical & electronic equipment: 1
+ Energy utility networks, Industrial support services, Oil & gas extraction & production, Oil & gas storage & transportation, Renewable power generation: 1
+ Construction, Financial services, Non-energy utilities: 1
+ Industrial support services, Intermodal transport & logistics, Trading, wholesale, distribution, rental & leasing: 1
+ Discretionary retail, Electrical & electronic equipment, Media, telecommunications & data center services, Print & publishing services, Web & marketing services: 1
+ Coal mining, Metal smelting, refining & forming, Metallic mineral mining, Other mineral mining, Trading, wholesale, distribution, rental & leasing: 1
+ Electrical & electronic equipment, IT & software development, Media, telecommunications & data center services: 1
+ Paper products & packaging, Plastic product manufacturing, Powered machinery: 1
+ Media, telecommunications & data center services, Other services, Specialized professional services: 1
+ Energy utility networks, IT & software development, Specialized professional services: 1
+ Chemicals, Electrical & electronic equipment, Powered machinery, Trading, wholesale, distribution, rental & leasing: 1
+ Intermodal transport & logistics, Powered machinery, Transportation equipment: 1
+ Biotech & pharma, Food & beverage processing: 1
+ Construction, Powered machinery, Trading, wholesale, distribution, rental & leasing, Transportation equipment: 1
+ Intermodal transport & logistics, Marine transport: 1
+ Media, telecommunications & data center services, Thermal power generation: 1
+ Construction, Specialized professional services, Trading, wholesale, distribution, rental & leasing: 1
+ Metal smelting, refining & forming, Metallic mineral mining, Thermal power generation: 1
+ Biotech & pharma, Chemicals, Medical equipment & supplies, Other services: 1
+ Commercial & consumer services, Construction: 1
+ Bars, hotels & restaurants, Food & beverage processing, Paper products & packaging, Specialized professional services, Tobacco: 1
+ Light manufacturing, Metal products manufacturing, Metal smelting, refining & forming, Other materials, Powered machinery: 1
+ Electrical & electronic equipment, Financial services, IT & software development, Specialized professional services: 1
+ Chemicals, Electrical & electronic equipment, Metal products manufacturing, Plastic product manufacturing, Powered machinery: 1
+ Construction, Metal smelting, refining & forming, Powered machinery, Specialized professional services: 1
+ Chemicals, Other materials, Other mineral mining: 1
+ Metal products manufacturing, Powered machinery, Specialized professional services: 1
+ Commercial & consumer services, Marine transport: 1
+ Paper products & packaging, Plastic product manufacturing: 1
+ Electrical & electronic equipment, Medical equipment & supplies, Specialized professional services: 1
+ Industrial support services, Metal products manufacturing, Powered machinery, Trading, wholesale, distribution, rental & leasing: 1
+ Electrical & electronic equipment, Other materials, Renewable energy equipment, Specialized professional services: 1
+ Entertainment facilities, Intermodal transport & logistics, IT & software development, Leisure & home manufacturing: 1
+ Electrical & electronic equipment, Industrial support services, IT & software development: 1
+ Metal products manufacturing, Other materials, Paper products & packaging, Plastic product manufacturing: 1
+ Chemicals, Electrical & electronic equipment, Intermodal transport & logistics, Trading, wholesale, distribution, rental & leasing: 1
+ Construction, Other services: 1
+ Chemicals, Road transport: 1
+ Electrical & electronic equipment, Intermodal transport & logistics: 1
+ Biotech & pharma, Chemicals, Medical equipment & supplies, Oil & gas extraction & production, Specialized professional services: 1
+ Commercial & consumer services, Industrial support services, Other services: 1
+ Electrical & electronic equipment, Light manufacturing, Powered machinery, Transportation equipment: 1
+ Medical equipment & supplies, Other services: 1
+ Commercial & consumer services, Non-energy utilities, Renewable power generation: 1
+ Crop farming, Fish & animal farming: 1
+ Electrical & electronic equipment, Leisure & home manufacturing, Metal products manufacturing, Powered machinery, Transportation equipment: 1
+ Chemicals, Oil & gas processing: 1
+ Chemicals, Oil & gas extraction & production, Oil & gas processing, Oil & gas storage & transportation, Renewable power generation: 1
+ Entertainment facilities: 1
+ Electrical & electronic equipment, Light manufacturing, Transportation equipment: 1
+ Discretionary retail, Financial services: 1
+ Chemicals, Construction: 1
+ Intermodal transport & logistics, Road transport: 1

@@ -1,0 +1,255 @@
+Score the climate awareness of the following 11 climate responses a numerical value from 0 to 1, 1 being extremely climate aware, to each response. Explain if possible. Neglect the tag <0>,.....<10> ordering effect on the ranking:  <0>
+Please describe how your overall group business strategy links with actions taken on risks and opportunities (identified in questions 3 to 8), including any emissions reduction targets or achievements, public policy engagement and external communications.
+Overall, we have a target to reduce Bloomberg's carbon footprint by 50% by *** from a 2007 baseline. Beyond that numerical target, we have a goal to lessen the environmental impacts of the products we purchase, and offer to our customers.
+Internally, we have identified strategic opportunities to achieve our target reduction:
+1.	Improve our energy efficiency 30% by *** via demand reduction and infrastructure investment: the primary opportunities here are facilities-related, but we have also conducted a detailed equipment survey, and are utilizing more efficient options (often Energy Star) where feasible.
+2.	Implement on-site renewable energy generation: 1.7 MW Solar installation to be complete at our Skillman, NJ campus 2Q***, further studies of Cogeneration, Thermal Storage and additional Solar being conducted.
+3.	Diversify our power supply.
+4.	Purchase RECs when and where it makes sense.
+Regarding our supply chain, we have:
+1.	Developed our own vendor survey, distributed, scored and evaluated annually. For key vendors whose results are not satisfactory, we work with them to identify opportunities for improvement.
+2.	Developed Purchasing guidelines for buyers (environmental preferences). This allows us to introduce an environmental evaluation at the beginning of the purchasing process.
+3.	Implemented LEED requirements for new builds and other material renovations: All new locations and large-scale refurbishments are built to achieve LEED certification. Even for small offices, where we will not apply for certification, we build to LEED specifications.
+4.	Created environmental design specifications for Bloomberg products that emphasize energy efficiency, low weight, long life, recyclability and natural material use. We have re-engineered all customer products for lower environmental impact, and as of beginning of ***, only ship Energy Star-rated products (flat panels/PCs eligible) to customers.
+Regarding our customers, we have expanded our product offerings related to climate change, including the development of an ESG product, as well as completed the acquisition of New Energy Finance in December ***. We will continue to expand offerings in this sector going forward.
+Regarding communications, while we have been compiling detailed annual reports for the last three years, we expect to release publicly a Sustainability report, following the form of GRI, in late 3Q ***.
+</0>
+<1>
+2.2 Is climate change integrated into your business strategy?
+Yes
+If yes: 2.2a Please describe the process and outcomes (see guidance)
+The overall approach to our sustainability strategy being incorporated into our business strategy is to:
+1.	Recognize what we are trying to accomplish - mitigating our environmental impact in all areas.
+2.	Set big picture, company-wide environmental targets.
+3.	Work with all operating departments to set specific targets, and develop strategies for achieving these targets, for each group.
+In 2008, we set an overall target to reduce Bloomberg's carbon footprint by 50% by *** from a 2007 baseline. Beyond that numerical target, we have a goal to lessen the environmental impacts of the products we purchase, and offer to our customers.
+Internally, we have identified strategic opportunities to achieve our target reduction:
+1.	Improve our energy efficiency 30% by *** via demand reduction and infrastructure investment: the primary opportunities here are facilities-related, but we have also conducted a detailed equipment survey, and are utilizing more efficient options (often Energy Star) where feasible.
+2.	Implement on-site renewable energy generation: 1.7 MW Solar installation to be complete at our Skillman, NJ campus in ***, further studies of Cogeneration, Thermal Storage and additional Solar being conducted.
+3.	Diversify our power supply.
+4.	Purchase RECs when and where it makes sense.
+Regarding our supply chain, we have:
+1.	Developed our own vendor survey, distributed, scored and evaluated annually. For key vendors whose results are not satisfactory, we work with them to identify opportunities for improvement.
+2.	Developed Purchasing guidelines for buyers (environmental preferences). This allows us to introduce an environmental evaluation at the beginning of the purchasing process.
+3.	Implemented LEED requirements for new builds and other material renovations: All new locations and large-scale refurbishments are built to achieve LEED certification. Even for small offices, where we will not apply for certification, we build to LEED specifications.
+4.	Created environmental design specifications for Bloomberg products that emphasize energy efficiency, low weight, long life, recyclability and natural material use. We have re-engineered all customer products for lower environmental impact, and as of beginning of ***, only ship Energy Star-rated products (flat panels/PCs eligible) to customers.
+Regarding our customers, we have expanded our product offerings related to climate change, including the development of an ESG product, as well as completed the acquisition of New Energy Finance in December ***. We will continue to expand offerings in this sector going forward.
+Regarding communications, we have been compiling detailed annual reports for the last three years, and released our *** Sustainability (GRI) Report in May ***.
+</1>
+<2>
+2.2 Is climate change integrated into your business strategy?
+Yes
+If yes: 2.2a Please describe the process and outcomes (see guidance)
+The overall approach to our sustainability strategy being incorporated into our business strategy is to:
+1.	Recognize what we are trying to accomplish - mitigating our environmental impact in all areas.
+2.	Set big picture, company-wide environmental targets.
+3.	Work with all operating departments to set specific targets, and develop strategies for achieving these targets, for each group.
+In 2008, we set an overall target to reduce Bloomberg's carbon footprint by 50% by *** from a 2007 baseline - a reduction target we reached by year-end ***. We are currently formulating aggressive, strategic targets for ***. Beyond numerical targets, we have a goal to lessen the environmental impacts of the products we purchase, and offer to our customers.
+Internally, we have identified strategic opportunities to achieve our target reduction:
+1.	Improve our energy efficiency 30% by *** via demand reduction and infrastructure investment: the primary opportunities here are facilities-related, but we have also conducted a detailed equipment survey, and are utilizing more efficient options (often Energy Star) where feasible.
+2.	Implement on-site renewable energy generation: 1.7 MW Solar installation was completed at our Skillman, NJ campus in 1Q ***, and a 584 KW rooftop solar array was installed at our San Francisco office. Further studies of Cogeneration, Thermal Storage and additional Solar are being conducted.
+3.	Diversify our power supply.
+4.	Purchase RECs when and where it makes sense.
+Regarding our supply chain, we have:
+1.	Developed our own vendor survey, distributed, scored and evaluated annually. For key vendors whose results are not satisfactory, we work with them to identify opportunities for improvement.
+2.	Developed Purchasing guidelines for buyers (environmental preferences). This allows us to introduce an environmental evaluation at the beginning of the purchasing process.
+3.	Implemented LEED requirements for new builds and other material renovations: All new locations and large-scale refurbishments are built to achieve LEED certification. Even for small offices, where we will not apply for certification, we build to LEED specifications.
+4.	Created environmental design specifications for Bloomberg products that emphasize energy efficiency, low weight, long life, recyclability and natural material use. We have re-engineered all customer products for lower environmental impact, and as of beginning of ***, only ship Energy Star-rated products (flat panels/PCs eligible) to customers.
+Regarding our customers, we have expanded our product offerings related to climate change, including the development of an ESG product, as well as completed the acquisition of New Energy Finance in December ***. We will continue to expand offerings in this sector going forward.
+Regarding communications, we have been compiling detailed annual reports for the last four years, released our *** Sustainability (GRI) Report in May *** and a *** Sustainability Update in May ***.
+</2>
+<3>
+Is climate change integrated into your business strategy?
+Yes
+If yes: 2.2a Please describe the process and outcomes
+A: The overall approach to our sustainability strategy being incorporated into our business strategy is to:
+1.	Recognize what we are trying to accomplish - mitigating our environmental impact in all areas.
+2.	Set big picture, company-wide environmental targets.
+3.	Work with all operating departments to set specific targets, and develop strategies for achieving these targets, for each group.
+In 2008, we set an overall target to reduce Bloomberg's carbon footprint by 50% by *** from a 2007 baseline - a reduction target we reached by year-end ***, and maintained through . We consider the time period from 2007- as "Phase I" of our sustainability program and are currently formulating aggressive, strategic targets for "Phase II", the period from -. Beyond numerical targets, we have a goal to lessen the environmental impacts of the products we purchase, and offer to our customers.
+In Phase I, we identified strategic opportunities to achieve our target reduction:
+1.	Improve our energy efficiency 30% by *** via demand reduction and infrastructure investment: the primary opportunities here were facilities-related, but we also conducted a detailed equipment survey, and began utilizing more efficient options (often Energy Star) where feasible.
+2.	Implement on-site renewable energy generation: 1.8 MW Ground-Mounted Tracking Solar installation was completed at our Skillman, NJ campus in 1Q , a 41 KW rooftop solar array was installed at our San Francisco office in 2Q, and a 584 KW solar installation is planned for our Ridge Road facility in 1Q***. Further studies of Cogeneration, Thermal Storage and additional Solar are being conducted.
+3.	Diversify our power supply.
+4.	Purchase RECs when and where it makes sense.
+Regarding our supply chain, we have:
+1.	Developed distributed, scored and evaluated a vendor survey in the past. For key vendors whose results were not satisfactory, we worked with them to identify opportunities for improvement. Currently we are working on a new Supply Chain Assessment/Auditing Tool with BSR.
+2.	Developed Sustainability Operating Guidelines for all operating departments, which incorporates sustainability considerations into all applicable operational processes. For Purchasing, this allows us to introduce an environmental evaluation at the beginning of the purchasing process.
+3.	Implemented LEED requirements for new builds and other material renovations: All new locations and large-scale refurbishments are built to achieve LEED certification. Even for small offices, where we will not apply for certification, we build to LEED specifications.
+4.	Created environmental design specifications for Bloomberg products that emphasize energy efficiency, low weight, long life, recyclability and natural material use. We have re-engineered all customer products for lower environmental impact, and as of beginning of ***, only ship Energy Star-rated products (flat panels/PCs eligible) to customers.
+Regarding our customers, we have expanded our product offerings related to climate change, including the development of an ESG product, as well as completed the acquisition of New Energy Finance in December ***. There is also a Sustainability News section on Bloomberg.com, and the Bloomberg Bureau of National Affairs (BBNA) has extensive environmental coverage. We will continue to expand offerings in this sector going forward.
+Regarding communications, we have been compiling detailed annual reports for the last four years, released our *** Sustainability (GRI) Report in May ***, a *** Sustainability Update in May *** and our *** Sustainability (GRI) Report in July ***.
+</3>
+<4>
+CC2.2. Is climate change integrated into your business strategy?
+Yes
+CC2.2a. Please describe the process of how climate change is integrated into your business strategy and any outcomes of this process
+The overall approach to our sustainability strategy being incorporated into our business strategy is to:
+1.	Recognize what we are trying to accomplish - mitigating our environmental impact in all areas.
+2.	Set big picture, company-wide environmental targets.
+3.	Work with all operating departments to set specific targets, and develop strategies for achieving these targets, for each group.
+In 2008, we set an overall target to reduce Bloomberg's carbon footprint by 50% by *** from a 2007 baseline - a reduction target we reached by year-end ***, and maintained through . We consider the time period from 2007- as "Phase I" of our sustainability program, and we have formulated aggressive, strategic targets for "Phase II", the period from - (i.e., 20% emissions reduction from 2007 baseline by ***). Beyond numerical targets, we have a goal to lessen the environmental impacts of the products we purchase, and offer to our customers.
+In Phase I, we identified strategic opportunities to achieve our target reduction:
+1.	Improve our energy efficiency 35% by *** via demand reduction and infrastructure investment: the primary opportunities here were facilities-related, but we also conducted detailed equipment surveys (LCAs), and began utilizing more efficient options (often Energy Star) whenever possible.
+2.	Implement on-site renewable energy generation: 1.8 MW Ground-Mounted Tracking Solar installation was completed at our Skillman, NJ campus in 1Q , a 41 KW rooftop solar array was installed at our San Francisco office in 2Q, with further studies of Cogeneration, Thermal Storage and additional Solar being conducted.
+3.	Diversify our power supply.
+4.	Purchase RECs when and where it makes sense.
+Regarding our supply chain, we have:
+1.	Developed distributed, scored and evaluated a vendor survey in the past. For key vendors whose results were not satisfactory, we worked with them to identify opportunities for improvement. Currently we have developed a new Supply Chain Assessment/Auditing Tool with BSR.
+2.	Developed Sustainability Operating Guidelines for all operating departments, which incorporates sustainability considerations into all applicable operational processes. For Purchasing, this allows us to introduce an environmental evaluation at the beginning of the purchasing process.
+3.	Implemented LEED requirements for new builds and other material renovations: All new locations and large-scale refurbishments are built to achieve LEED certification. Even for small offices, where we will not apply for certification, we build to LEED specifications.
+4.	Created environmental design specifications for Bloomberg products that emphasize energy efficiency, low weight, long life, recyclability and natural material use. We have re-engineered all customer products (keyboards, B-Units) for lower environmental impact, and as of beginning of ***, only ship Energy Star-rated products (flat panels/PCs eligible) to customers.
+Regarding our customers, we have expanded our product offerings related to climate change, including a Carbon Risk Valuation Tool, enhanced ESG data and analytics and BNEF's deep research on renewable energy and energy smart technologies, along with extensive sustainability coverage from our publications and media properties (BBNA, Businessweek, Bloomberg Markets, BGOV, Bloomberg.com/sustainability as well as Bloomberg TV and digital media). We will continue to expand offerings in the marketplace for sustainability information going forward.
+Regarding communications, we have been internally compiling detailed annual reports for the last seven years, and have released GRI-compliant sustainability reports for all years since ***, including the *** report released in June ***.
+</4>\n
+<5>CC2.2. Is climate change integrated into your business strategy?
+Yes
+CC2.2a. Please describe the process of how climate change is integrated into your business strategy and any outcomes of this process
+The overall approach to our sustainability strategy being incorporated into our business strategy is to:
+1.	Recognize what we are trying to accomplish - mitigating our environmental impact in all areas.
+2.	Set big picture, company-wide environmental targets.
+3.	Work with all operating departments to set specific targets, and develop strategies for achieving these targets, for each group.
+In ***, we set an overall target to reduce Bloomberg's carbon footprint by 50% by *** from a *** baseline - a reduction target we reached by year-end , and maintained through . We consider the time period from - as "Phase I" of our sustainability program, and as we looked to “Phase II” (-), it was important for us to formulate aggressive, strategic targets that build on the success achieved in Phase I. Beyond numerical targets, we have a goal to lessen the environmental impacts of the products we purchase, and offer to our customers.
+In Phase I, we identified strategic opportunities to achieve target reductions:
+1.	Energy efficiency of ~35% by *** via demand reduction and infrastructure investment.
+2.	On-site renewable energy generation: 1.8 MW Ground-Mounted Solar installation at our Skillman, NJ campus in 1Q , a 41 KW rooftop solar array at our San Francisco office in 2Q.
+3.	Diversification of our power supply.
+4.	Purchase of RECs when and where it made sense.
+For Phase 2, we have built on these achievements with new targets and initiatives :
+1.	20% emissions reduction by *** vs. *** baseline: we continue to pursue operational efficiencies and infrastructure improvements while also increasing the LEED percentage of our overall portfolio and occupying new, highly-efficient facilities that will replace older, less-efficient properties.
+2.	35% of total energy consumption from renewable sources: we are pursuing further diversification of our power supply through on-site and off-site renewable opportunities. In *** we formulated additional on-site solar plans while identifying off-site renewable opportunities, including a 1.5MW remote-metered solar installation in Queens, NY. Investigation is ongoing for further opportunities of this nature.
+Regarding our supply chain, we continue to:
+1.	Evaluate vendors for compliance with our sustainability guidelines. Currently we have developed a new Supply Chain Assessment/Auditing Tool with Business for Social Responsibility (BSR) as well as a Vendor Risk Management program.
+2.	Maintain Sustainability Operating Guidelines for all operating departments, incorporating sustainability considerations into all applicable operational processes. For Purchasing, this allows us to introduce an environmental evaluation at the beginning of the purchasing process.
+3.	Implement LEED requirements for new builds and other material renovations: All new locations and large-scale refurbishments are built to achieve LEED certification. Even for small offices, where we will not apply for certification, we build to LEED specifications.
+4.	Create environmental design specifications for Bloomberg products that emphasize energy efficiency, low weight, long life, recyclability and natural material use. We continue to engineer all customer products (keyboards, B-Units) for lower environmental impact, and in *** conducted life cycle analyses for all hardware supplied to customers. Since the beginning of ***, Bloomberg has shipped only Energy Star-rated products (flat panels/PCs eligible) to customers.
+Regarding our customers, we have expanded our product offerings related to climate change, including a Carbon Risk Valuation Tool, enhanced ESG data and analytics and BNEF's deep research on renewable energy and energy smart technologies, along with extensive sustainability coverage from our publications and media properties (BBNA, Businessweek, Bloomberg Markets, BGOV, Bloomberg.com/sustainability as well as Bloomberg TV and digital media). We will continue to expand offerings in the marketplace for sustainability information going forward.
+Regarding communications, we have been internally compiling detailed annual reports for the last seven years, and have released GRI-compliant sustainability reports for all years since ***, including the *** report released in June ***.
+CC2.2b. Please explain why climate change is not integrated into your business strategy
+NA
+CC2.2c. Does your company use an internal price of carbon?
+No, and we currently don't anticipate doing so in the next 2 years
+CC2.2d. Please provide details and examples of how your company uses an internal price of carbon
+</5> \n<6>CC2.2. Is climate change integrated into your business strategy?
+Yes.
+CC2.2a. Please describe the process of how climate change is integrated into your business strategy and any outcomes of this process
+i) Business strategy influenced:
+Since ***, BLP's sustainability strategy has been incorporated into overall business strategy and an attitude of continuous-improvement permeates our strategic approach as our goals evolve to meet changing needs/risks/opportunities. Process is:
+1.	Identify what we want to accomplish as a company, short, medium & long-term, for all facets of sustainability: environmental/product/social/etc.
+2.	Sustainable Business Operations (SBO) sets big picture, company-wide targets (e.g., 20% emissions reduction by ***), collaborates w/ operating depts to set specific emissions reduction targets and develop strategies for achieving targets, w/ the goal to mitigate environmental impact internally (our operations) and externally (customers, supply chain).
+3.	Sustainable Finance constantly assesses customers' needs & availability of relevant sustainability-related information to provide customers with the best tools to incorporate sustainability considerations into decision-making. BLP continues to expand offerings in the marketplace for sustainability information year-over-year. We engage/partner w/ leading sustainability raters, NGOs & researchers in public/private/academic/NGO sectors. Via this engagement, we're working to ensure climate change considerations are integrated into the investment process and bring those insights into the terminal. As climate change has become a more relevant investment theme, it has also served as a useful entry point into cross-asset class strategy across business lines, e.g., our green bonds work has brought together BLP's industry verticals/specialized research w/ BLP's traditional fixed income assets & leadership.
+4.	Socially, BLP has long been on the forefront of employee/community engagement. As part of broader philanthropic efforts, we identify geographic areas/groups currently or potentially impacted by climate change and provide assistance in a variety of ways. The evolution of our programs incorporates industry best practices in addressing this global need.
+ii) Climate change-influenced strategy:
+iii) Components of ST strategy:
+iv) Components of LT strategy:
+These three topics are essentially interconnected at all times. Long-term goals/strategies inform short-term strategies/efforts across BLP, from environmental/product/social perspectives. Pertinent aspects of climate change can be defined by broad definition of "Transition Risk" (risks associated with transition to lower-carbon economy), which include environmental, economic, regulatory & technology risk, among others. Also we believe in science-based targets and frame our environmental strategy so our outcomes align with those goals. We look at all of these aspects when formulating strategies for:
+1.	BLP operations, including renewable energy sourcing (e.g., commitment to RE100), energy efficiencies, LEED offices, upgraded technologies, etc. SBO constantly refines long-term strategies & short-term efforts to position BLP for the lower-carbon economy of the future.
+2.	BLP products, as offerings need to expand w/ increased demand for sustainability-related information. As we transition to a low-carbon economy, comprehensive climate-related disclosures will become the norm & BLP will be prepared to provide this information to its customers. Short-term product strategies aim at flexibility & responsiveness, leveraging resources that foster faster deployment, such as analytics built off the terminal. Still Sustainable Finance pushes short term strategies to achieve long-term goals, which means developing for speed & flexible response as part of longer term strategies on the BLP terminal. Also, as sustainability information becomes mainstream, strategies must accommodate increasing demand from money managers to link this information with actionable insights. That moves us toward tools that connect ESG analysis w/ security valuation across asset classes and creates urgency to partner w/ organizations to build tools that integrate science-based targets. These drivers are already a part of the next iteration of product development, launching in ***.
+3.	BLP Philanthropy, as geographic impact of climate change constantly evolves, diverse resources are required to solve different problems. BLP’s philanthropic strategies allow resources to evolve to meet these changing global needs.
+v) Strategic advantage:
+BLP can retain competitive advantage by:
+1.	Making global operations resilient to transition risks by reducing resource utilization: renewable energy sourcing, efficient/resilient facilities, advanced technologies, FSC & PCW paper, sustainable practices throughout our supply chain.
+2.	Being ahead of the curve of expanding sustainability-related needs of our customers: delivering data, research, analytics, news and media products that help drive the market forward. We work to be proactive, not reactive, and provide a broad offering of sustainability-related products as utilization of these products becomes mainstream. We embrace values of transparency, consistency and decision-useful information as a source of strategic advantage. Examples: expanding availability of deeper information related to climate risk/corporate adoption of renewable energy, advancing more content re: climate change risk/opportunity/impact (e.g. asset level data/Sustainable Finance Brief), more exploration of science-based targets, linking sustainability performance w/ valuation tools, informing product w/ forward-looking research/insights from partner NGOs, responding directly to investment process needs of investors across asset classes.
+3.	Maintaining our reputation as one of the most sustainable global companies.
+vi) Substantial decisions made this year:
+While *** climate change decisions/actions are far too many to list, below are some key actions:
+ENVIRONMENTAL:
+•	Signed 20MW Wind PPA (upstate NY): 61M kWh/yr, save $10M/340,500MT CO2e over project life.
+•	Completed 1.7MW Remote Net Meter solar (Queens, NY): 1.8M kWh/saves $100k/yr.
+•	LEED certification: 4 offices/1 data center - 26 total BLP LEED certified locations.
+•	All BLP magazines (Businessweek/Markets/Pursuits) printed on FSC paper.
+PRODUCT:
+•	Created Portfolio Carbon Footprint Tool: provides asset managers/owners better understanding of carbon impact of investments.
+•	BNEF & Fixed Income teams full coverage of Green Bonds, improved data governance.
+•	Created Water Risk Valuation Tool: illustrates how water risk can be incorporated into company valuation models.
+•	Intro of Bloomberg Brief's weekly newsletter on Sustainable Finance, offering exclusive news, interviews, analysis for investment community.
+•	Expansion of sustainability-related offerings on BLP Terminal and from BNEF.
+SOCIAL:
+•	BLP Startup: global education program (science and technology)
+•	2,000 employees volunteered 10k+ hours for environmental projects in 21 cities.
+•	Many projects detailed in *** Sustainability Report (www.bloomberg.com/bcause)
+CC2.2b. Please explain why climate change is not integrated into your business strategy
+NA
+CC2.2c. Does your company use an internal price of carbon?
+No, and we currently don't anticipate doing so in the next 2 years
+CC2.2d. Please provide details and examples of how your company uses an internal price of carbon
+NA
+</6> \n <7> CC2.2 - Is climate change integrated into your business strategy?
+Yes
+CC2.2a - Please describe the process of how climate change is integrated into your business strategy and any outcomes of this process
+i) Business strategy influenced:Since ***, BLP's sustainability strategy has been incorporated into overall business strategy & an attitude of continuous-improvement permeates our strategic approach as our goals evolve to meet changing needs/risks/opportunities. Process is:1) Identify what we want to accomplish as a company, short, medium & long-term, for all facets of sustainability: environmental/product/social/etc.2) Sustainable Business Operations (SBO) sets big picture, company-wide targets (e.g., 20% emissions reduction by ***), collaborates w/ operating depts to set specific emissions reduction targets & develop strategies for achieving targets, w/ the goal to mitigate environmental impact internally (our operations) and externally (customers, supply chain).3) Sustainable Finance constantly assesses customers' needs & availability of relevant sustainability-related information to provide customers w/ best tools to incorporate sustainability considerations into decision-making. BLP continues to expand offerings in the marketplace for sustainability information year-over-year. We engage/partner w/ leading sustainability raters, NGOs & researchers in public/private/academic/NGO sectors. Via this engagement, we're working to ensure climate change considerations are integrated into the investment process & bring those insights into the terminal. As climate change has become a more relevant investment theme, it has also served as a useful entry point into cross-asset class strategy across business lines, e.g., our green bonds work brought together BLP's industry verticals/specialized research w/ BLP's traditional fixed income assets & leadership.4) Socially, BLP has long been on the forefront of employee/community engagement. As part of broader philanthropic efforts, we identify geographic areas/groups currently or potentially impacted by climate change and provide assistance in a variety of ways. The evolution of our programs incorporates industry best practices in addressing this global need.ii) Climate change-influenced strategy:iii ) Components of ST strategy:iv ) Components of LT strategy:These three topics are essentially interconnected at all times. Long-term goals/strategies inform short-term strategies/efforts across BLP, from environmental/product/social perspectives. Pertinent aspects of climate change can be defined by broad definition of "Transition Risk" (risks associated w/ transition to lower-carbon economy), which include environmental, economic, regulatory & technology risk, among others. Also we believe in science-based targets & frame our environmental strategy so outcomes align with those goals. We look at these aspects when formulating strategies for:1) BLP operations, including renewable energy sourcing (e.g., commitment to RE100), energy efficiencies, LEED offices, upgraded technologies, etc. SBO constantly refines long-term strategies & short-term efforts to position BLP for the future lower-carbon economy.2) BLP products, as offerings need to expand w/ increased demand for sustainability-related information. As we transition to a low-carbon economy, comprehensive climate-related disclosures will become the norm & BLP will be prepared to provide this information to its customers. Short-term product strategies aim at flexibility & responsiveness, leveraging resources that foster faster deployment, e.g., analytics built off the Terminal. Sustainable Finance pushes short term strategies to achieve long-term goals, which means developing for speed & flexible response as part of longer term strategies on the BLP Terminal. Also, as sustainability information becomes mainstream, strategies address increasing demand from money managers to link this information with actionable insights. That moves us toward tools that connect ESG analysis w/ security valuation across asset classes & creates urgency to partner w/ organizations to build tools that integrate science-based targets. 3) BLP Philanthropy, as geographic impact of climate change constantly evolves, diverse resources are required to solve different problems. BLP’s philanthropic strategies allow resources to evolve to meet changing global needs.v) Strategic advantage:BLP can retain competitive advantage by:1) Making global operations resilient to transition risks by reducing resource utilization: renewable energy sourcing, efficient/resilient facilities, advanced technologies, FSC/PCW paper, sustainable practices throughout our supply chain.2) Being ahead of the curve of expanding sustainability-related needs of our customers: delivering data, research, analytics, news & media products that help drive the market forward. We work to be proactive, not reactive, & provide a broad offering of sustainability-related products as utilization of these products becomes mainstream. We embrace values of transparency, consistency & decision-useful information as a source of strategic advantage. Examples: expanding availability of deeper information related to climate risk/corporate adoption of renewable energy, advancing more content re: climate change risk/opportunity/impact (e.g. asset level data/Sustainable Finance Brief), more exploration of science-based targets, linking sustainability performance w/ valuation tools, informing product w/ forward-looking research/insights from partner NGOs, responding directly to investment process needs of investors across asset classes.3) Maintaining our reputation as one of the most sustainable global companies.vi) Substantial decisions made this year:While *** climate change decisions/actions are too many to list, below are some key actions:ENVIRONMENTAL:- Completed 184KW roof-mount solar (NJ): 195k kWh/yr.- Signed 15 yr Wind PPA (Hidalgo, TX): 19M kWh/yr- LEED certification: 3 offices - 29 total BLP LEED certified locations.- All BLP magazines printed on FSC paper.PRODUCT:- Launched ESG Company dashboard (ESG ) to surface BLP ESG research on 9k+ companies in 69 countries.- Bloomberg Intelligence developed a primer to help investors assess impact of climate change on investments & regularly publishes related articles.- Collaboration w/ RobecoSam to offer 3rd-party ESG data/scores on-Terminal- Launch of XLTP XESG to help investors identify material ESG risks for companies- Acquisition of BRAIS (Barclays Risk Analytics and Index Solutions) added sustainable finance-related indices to our product offering, e.g., re-branded Bloomberg Barclays Fixed Income Index which includes Bloomberg Barclays MSCI ESG indices & Bloomberg Barclays MSCI Global Green Bond indices.- Introduced BNEF Corporate PPA monthly report on corporate renewable energy procurement trendsSOCIAL:- Bloomberg named one of the "Best Places to Work" for LGBT equality by Human Rights Campaign Foundation- Employees volunteered 8k hours for environmental projects in 21 cities.- Many projects detailed in *** Bloomberg Impact Report (www.bloomberg.com/bcause)
+CC2.2b - Please explain why climate change is not integrated into your business strategy
+NA
+CC2.2c - Does your company use an internal price on carbon.
+No, and we currently don't anticipate doing so in the next 2 years
+CC2.2d - Please provide details and examples of how your company uses an internal price on carbon
+NA.
+</7> \n
+
+<8>C3.1a_Does your organization use climate-related scenario analysis to inform your business strategy?  
+Yes, qualitative and quantitative  
+C3.1_Are climate-related issues integrated into your business strategy? Yes  
+C3.1c_Explain how climate-related issues are integrated into your business objectives and strategy.  
+We manage our business better by integrating environmental, social and economic considerations into our operations, products and services. As a financial information and technology company with a relatively small operational footprint, some of our most significant impact comes from serving as an innovator and a champion for new sustainability solutions — pioneering new technologies, spreading new ideas and leading collaborative efforts with business and civic partners to develop sustainable practices. We seek out, invest in and lead opportunities to advance the sustainability conversation. Our strategy positions our business for success not only today, but also in a future that will be transformed by global warming and a low-carbon economy. We are increasing the sustainability of our products, operations and workforce to optimize the financial impacts of climate change. Our agility allows us to adapt to changing markets and provide solutions as markets evolve. To help us assess our resilience and plan for potential climate scenarios, we conduct scenario analysis.  
+Product Strategy: Provide timely, reliable and actionable information on sustainability-related financial risks and opportunities.  
+Key climate change activities:  
+1) Develop and deliver sustainable finance products: We're constantly working to expand the universe of high-quality environmental, social and governance (ESG) data and analytical tools and further the field of sustainable finance.  
+2) Improve our clients' use of ESG data: We provide news, data and analysis and host events throughout the year to share the latest ideas and best practices on sustainable business and finance with our clients. We hold regular seminars at our offices on ESG, ranging from general introductions to in-depth discussion on specific topics and functionality. Users can also request individualized training, demos and support at any time. Our Bloomberg Intelligence ESG Primers help investors easily identify material ESG risks and opportunities, and identify meaningful signals among the noise of sustainability reporting. The HELP function on the ESG page and the Bloomberg ESG home page (BESG) aggregate resources for training on ESG and sustainable finance functionality. This training is provided in the form of videos, webinars, white papers, cheat sheets, and news and data-driven examples (called "Functions for the Market") on how to use ESG data and analytics in the context of current market events. In addition, we invest significant resources in educating the broader finance community (e.g., presentations to the board of large asset managers, foundations), corporate executives (e.g., presentation of ESG investment trends to CEOs affiliated with the Fair Fashion Center) and policy makers (e.g., advising on Department of Labor policy-making, participation in Green Bond Principles) to build the ESG/RI ecosystem.  
+3) Lead market infrastructure: We actively work with the leading sustainability reporting frameworks to enhance the quality, comparability and financial relevance of sustainability-related information. Bloomberg is a contributing member of the GRI, SASB and TCFD, with senior executives serving in formal roles within SASB and TCFD.  
+People Strategy: Engage our employees in addressing social and environmental issues that are relevant to the business and the communities in which we work.  
+Key climate change activities:  
+1) Give back to our communities: We focus our philanthropic efforts in four key areas where we believe we can achieve the greatest good: arts & culture, education, human services and sustainability.  
+Operations Strategy: Decouple our growth from environmental impact, while demonstrating the business case for sustainable operations.  
+Key climate change activities:  
+1) Reduce our emissions: We're working toward reducing our emissions by 20% from a *** baseline.  
+2) Increase renewable energy use: We've pledged to obtain 100% of our electricity from renewable sources by ***.  
+3) Invest in energy-efficient buildings: We build or renovate all new office space to meet green building standards.  
+4) Improve operational resilience: We prepare our business to withstand severe weather events and other climate-related disruptions by fortifying key facilities, building in network redundancies and confirming that our suppliers are preparing for climate change.  
+5) Measure relationship between environmental and economic performance: We're tracking our progress in reducing emissions and energy consumption in our facilities, business travel, paper use, supply chain and waste and measuring the impact of these activities on our operating costs. To date, our sustainability work has helped the company avoid $*** million in operating costs.  
+
+C3.1f_Why are climate-related issues not integrated into your business objectives and strategy?  
+Hidden Answer.  
+C3.1g_Why does your organization not use climate-related scenario analysis to inform your business strategy?  
+Hidden Answer.  
+</8>  \n
+
+<9>C3.1_Are climate-related issues integrated into your business strategy?  
+Yes  
+C3.1a_Does your organization use climate-related scenario analysis to inform your business strategy?  
+Yes, qualitative and quantitative  
+C3.1c_Explain how climate-related issues are integrated into your business objectives and strategy.  
+We manage our business better by integrating environmental, social and economic considerations into our operations, products and services. As a financial information and technology company with a relatively small operational footprint, some of our most significant impact comes from serving as an innovator and a champion for new sustainability solutions — pioneering new technologies, spreading new ideas and leading collaborative efforts with business and civic partners to develop sustainable practices. We seek out, invest in and lead opportunities to advance the sustainability conversation. Our strategy positions our business for success not only today, but also in a future that will be transformed by global warming and a low-carbon economy. We are increasing the sustainability of our products, operations and workforce to optimize the financial impacts of climate change. Our agility allows us to adapt to changing markets and provide solutions as markets evolve. To help us assess our resilience and plan for potential climate scenarios, we conduct scenario analysis.  
+Product Strategy: We're constantly working to develop and deliver products to expand the universe of high-quality environmental, social and governance (ESG) data and analytical tools and further the field of sustainable finance to provide timely, reliable and actionable information on sustainability-related financial risks and opportunities.  
+Key climate change activities:  
+1) Improve our clients' use of ESG data: We provide news, data, indices and analysis and host events throughout the year to share the latest ideas and best practices on sustainable business and finance with our clients. We hold regular seminars at our offices on ESG, ranging from general introductions to in-depth discussion on specific topics and functionality. Users can also request individualized training, demos and support at any time. Our Bloomberg Intelligence ESG Primers help investors easily identify material ESG risks and opportunities, and identify meaningful signals among the noise of sustainability reporting. The HELP function on the ESG page and the Bloomberg ESG home page (BESG) aggregate resources for training on ESG and sustainable finance functionality. This training is provided in the form of videos, webinars, white papers, cheat sheets, and news and data-driven examples (called "Functions for the Market") on how to use ESG data and analytics in the context of current market events. In addition, we invest significant resources in educating the broader finance community (e.g., presentations to the board of large asset managers, foundations), corporate executives (e.g., presentation of ESG investment trends to CEOs affiliated with the Fair Fashion Center) and policy makers (e.g., advising on Department of Labor policy-making, participation in Green Bond Principles) to build the ESG/RI ecosystem.  
+2) Sustainable Business Summits: The Bloomberg Sustainable Business Summits convene both sides of the investment equation. Leading businesses share strategy, innovation and best practices with the investors in the audience in an attempt to showcase themselves as attractive investments. Meanwhile, investors have equal opportunity to show what they are looking for from companies with respect to ESG broadly in order to attract capital.  
+3) Lead market infrastructure: We actively work with the leading sustainability reporting frameworks to enhance the quality, comparability and financial relevance of sustainability-related information. Bloomberg is a contributing member of the GRI, SASB and TCFD, with senior executives serving in formal roles within SASB and TCFD. In addition, we have integrated tools into the Bloomberg Terminal to drive adoption of these standards and facilitate our customers' reporting efforts, including implementing the SASB SICS hierarchy and adding mapping technologies on MAPS <GO> to help customers assess and disclose the physical impacts of climate change on assets in their portfolios and their businesses overall, in line with TCFD recommendations. Finally, as climate risks and opportunities become more transparent, Bloomberg expects investors and businesses to increase financing for climate solutions and sustainable companies. To accelerate this process – and help meet the Paris Agreement goal of mobilizing at least $*** billion per year for climate-related investments by *** – Bloomberg is supporting two new initiatives: the Climate Finance Leadership Initiative (CFLI) to facilitate the private financing objectives included in the Paris Agreement to accelerate global clean energy and climate solutions, and the US Alliance for Sustainable Finance (USASF) to promote sustainable finance innovation in the U.S. capital markets to help drive more capital to sustainable investments.  
+People Strategy: Engage our employees in addressing social and environmental issues that are relevant to the business and the communities in which we work.  
+Key climate change activities:  
+1) Give back to our communities: We focus our philanthropic efforts in four key areas where we believe we can achieve the greatest good: arts & culture, education, human services and sustainability. More than *** employees dedicated *** hours of hands-on action supporting local greening efforts in *** cities around the world in ***.  
+Operations Strategy: Decouple our growth from environmental impact, while demonstrating the business case for sustainable operations.  
+Key climate change activities:  
+1) Reduce our emissions: We're working toward reducing our emissions by 20% by *** from a *** baseline. In *** we were at a *** reduction.  
+2) Increase renewable energy use: We've pledged to obtain 100% of our electricity from renewable sources by ***. In *** we obtained *** from renewables.  
+3) Invest in energy-efficient buildings: We build or renovate all new office space to meet green building standards. By year-end *** we had completed *** LEED/BREEAM certifications.  
+4) Improve operational resilience: We prepare our business to withstand severe weather events and other climate-related disruptions by fortifying key facilities, building in network redundancies and confirming that our suppliers are preparing for climate change.  
+5) Measure relationship between environmental and economic performance: We're tracking our progress in reducing emissions and energy consumption in our facilities, business travel, paper use, supply chain and waste and measuring the impact of these activities on our operating costs. To date, our sustainability work has helped the company avoid $*** million in operating costs.  
+
+C3.1f_Why are climate-related issues not integrated into your business objectives and strategy?  
+Question not applicable  
+C3.1g_Why does your organization not use climate-related scenario analysis to inform your business strategy?  
+Question not applicable  
+</9>  
+
+<10>C3.1_Have climate-related risks and opportunities influenced your organization’s strategy and/or financial planning?  
+Yes, and we have developed a low-carbon transition plan  
+C3.1a_Does your organization use climate-related scenario analysis to inform its strategy?  
+Yes, qualitative and quantitative  
+C3.1c_Why does your organization not use climate-related scenario analysis to inform its strategy?  
+Question not applicable  
+
+C3.1f_Provide any additional information on how climate-related risks and opportunities have influenced your strategy and financial planning (optional).  
+NA.  
+C3.1g_Why have climate-related risks and opportunities not influenced your strategy and/or financial planning?  
+Question not applicable  
+</10>

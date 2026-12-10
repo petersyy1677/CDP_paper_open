@@ -1,0 +1,7 @@
+| #     | Dimension (linked CDP question)                   |     Points    | What we’re really testing                                                                                                     |
+| ----- | ------------------------------------------------- | :-----------: | ----------------------------------------------------------------------------------------------------------------------------- |
+| **1** | **Strategic Integration** (CC2.2)                 |   0 / **2**   | Has the company explicitly integrated climate issues into core business strategy?                                             |
+| **2** | **Process Articulation** (CC2.2a)                 | 0 / 1 / **3** | Depth & specificity of the description of **how** climate issues feed into planning (length & presence of concrete examples). |
+| **3** | **Reason for Non-integration** (CC2.2b)           |   0 / **1**   | If climate isn’t integrated, is there a clear, forward-looking rationale?                                                     |
+| **4** | **Internal Carbon Price — Existence** (CC2.2c)    | 0 / 1 / **2** | Whether an internal price is in place (2 pts), planned (1 pt), or absent (0 pts).                                             |
+| **5** | **Internal Carbon Price — Usage Detail** (CC2.2d) | 0 / 1 / **2** | Quality & specificity of examples showing how the price is applied (budgeting, cap-ex screens, etc.).                         |

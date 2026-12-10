@@ -1,0 +1,2 @@
+# Preserve exact artifact bytes across platforms for the SHA-256 manifests.
+reviewer_artifacts/** -text
