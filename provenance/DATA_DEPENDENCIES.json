@@ -1,0 +1,140 @@
+[
+  {
+    "original_path": "data/Investor/Investor CDP 2010_Public Data.xlsx",
+    "required_path": "data/Investor/Investor CDP 2010_Public Data.xlsx",
+    "oid_sha256": "4cd2039fb276183c3371081a6f465bb045ef34701575dd29fe3cf7da610caad7",
+    "expected_bytes": 30008708
+  },
+  {
+    "original_path": "data/Investor/Investor CDP 2011_Public Data.xlsx",
+    "required_path": "data/Investor/Investor CDP 2011_Public Data.xlsx",
+    "oid_sha256": "928d547d1dffc578c5bd3e378a9ab7a9ea089a4d594548e5ea4f07844c2b639c",
+    "expected_bytes": 30258766
+  },
+  {
+    "original_path": "data/Investor/Investor CDP 2012_Public Data.xlsx",
+    "required_path": "data/Investor/Investor CDP 2012_Public Data.xlsx",
+    "oid_sha256": "516f008e7a1dc1d1f37056ed9d4fef1e5ed08de4c1a298c374be3f4f1faaba9b",
+    "expected_bytes": 35887921
+  },
+  {
+    "original_path": "data/Investor/Investor CDP 2013_Public Data.xlsx",
+    "required_path": "data/Investor/Investor CDP 2013_Public Data.xlsx",
+    "oid_sha256": "457c02d01ce0e31a2c6849f514890c611d1ae2f595068cebff724e3bf9404c52",
+    "expected_bytes": 43290445
+  },
+  {
+    "original_path": "data/Investor/Investor CDP 2014_Public data.xlsx",
+    "required_path": "data/Investor/Investor CDP 2014_Public data.xlsx",
+    "oid_sha256": "ee36050369a6d334e1ba368a21d48ec145abb1ab3f5eb9a69d9bc5b123bbc50b",
+    "expected_bytes": 45764534
+  },
+  {
+    "original_path": "data/Investor/Investor CDP 2015_Public Data.xlsx",
+    "required_path": "data/Investor/Investor CDP 2015_Public Data.xlsx",
+    "oid_sha256": "2906fa1320091e99ae8c5635d7c1e9b8c0603fea44dc40648048a1ef67f6720a",
+    "expected_bytes": 51452908
+  },
+  {
+    "original_path": "data/Investor/Investor CDP 2016_Public Data.xlsx",
+    "required_path": "data/Investor/Investor CDP 2016_Public Data.xlsx",
+    "oid_sha256": "2981bcec5981973d081c3359bb872be2252df83fe83c67ff4f88fa38a4cc7b25",
+    "expected_bytes": 55494787
+  },
+  {
+    "original_path": "data/Investor/Investor CDP 2017_Public Data (with sector Qs).xlsx",
+    "required_path": "data/Investor/Investor CDP 2017_Public Data (with sector Qs).xlsx",
+    "oid_sha256": "d76d8734c9ae1de1a1a6f1d1e97a28ae790c5e66516e0c9a8033c9495c42a8a4",
+    "expected_bytes": 49004633
+  },
+  {
+    "original_path": "data/Investor/Investor CDP 2018_Public Data.xlsx",
+    "required_path": "data/Investor/Investor CDP 2018_Public Data.xlsx",
+    "oid_sha256": "85ece6339865312c8f4d6ec94612cd47a2222ca18c64b37764df1d7cec9f26c1",
+    "expected_bytes": 131186576
+  },
+  {
+    "original_path": "data/Investor/Investor CDP 2019_Public Data.xlsx",
+    "required_path": "data/Investor/Investor CDP 2019_Public Data.xlsx",
+    "oid_sha256": "6731eeb0e2c60998083ff07cae433b04cc39e4a0384055795e9d739263f4a92f",
+    "expected_bytes": 105599381
+  },
+  {
+    "original_path": "data/Investor/Investor CDP 2020_Public Data.xlsx",
+    "required_path": "data/Investor/Investor CDP 2020_Public Data.xlsx",
+    "oid_sha256": "e51a03c0bec643a1ad4f9bb96da5c5736850fd7a8a7f9f7e4c447d8a4333b1b8",
+    "expected_bytes": 162167806
+  },
+  {
+    "original_path": "data/Supplier/Supply Chain CDP CC 2010_Public Data.xlsx",
+    "required_path": "data/Supplier/Supply Chain CDP CC 2010_Public Data.xlsx",
+    "oid_sha256": "b5efe4e49af1a852115accd0bfecc3046eecb53f25e81f5dd1fb77772c89ccd2",
+    "expected_bytes": 2031056
+  },
+  {
+    "original_path": "data/Supplier/Supply Chain CDP CC 2011_Public Data.xlsx",
+    "required_path": "data/Supplier/Supply Chain CDP CC 2011_Public Data.xlsx",
+    "oid_sha256": "1fb3f2df7e731a6fc3d2e0db831ff4ea9c65d80b771fd954aa290be7b2402cc6",
+    "expected_bytes": 4096834
+  },
+  {
+    "original_path": "data/Supplier/Supply Chain CDP CC 2012_Public Data.xlsx",
+    "required_path": "data/Supplier/Supply Chain CDP CC 2012_Public Data.xlsx",
+    "oid_sha256": "df5f7d8b571261a765b872bd5caca54a44ac5ea5ce6c535516c667b92a981cab",
+    "expected_bytes": 4647961
+  },
+  {
+    "original_path": "data/Supplier/Supply Chain CDP CC 2013_Public Data.xlsx",
+    "required_path": "data/Supplier/Supply Chain CDP CC 2013_Public Data.xlsx",
+    "oid_sha256": "97ed37c8413f4452e398518af2f28c2ca18580cd17ee6713d4940f4af6846553",
+    "expected_bytes": 17663753
+  },
+  {
+    "original_path": "data/Supplier/Supply Chain CDP CC 2014_Public Data.xlsx",
+    "required_path": "data/Supplier/Supply Chain CDP CC 2014_Public Data.xlsx",
+    "oid_sha256": "d2bf165c6ec324610f332bc06ddb4a9ff36344c4185d9c4ec23dbc39d487dc69",
+    "expected_bytes": 20688724
+  },
+  {
+    "original_path": "data/Supplier/Supply Chain CDP CC 2015_Public Data.xlsx",
+    "required_path": "data/Supplier/Supply Chain CDP CC 2015_Public Data.xlsx",
+    "oid_sha256": "3b30e84eb25d00a59507897f25678855f8ac8585672866ab4dc635bb61f77e3a",
+    "expected_bytes": 23987215
+  },
+  {
+    "original_path": "data/Supplier/Supply Chain CDP CC 2016_Public Data(1).xlsx",
+    "required_path": "data/Supplier/Supply Chain CDP CC 2016_Public Data(1).xlsx",
+    "oid_sha256": "821e614097803e734e4fd6d03863b997aa7283fd9bfd7bef5a1202955ea80bad",
+    "expected_bytes": 28542137
+  },
+  {
+    "original_path": "data/Supplier/Supply Chain CDP CC 2016_Public Data.xlsx",
+    "required_path": "data/Supplier/Supply Chain CDP CC 2016_Public Data.xlsx",
+    "oid_sha256": "821e614097803e734e4fd6d03863b997aa7283fd9bfd7bef5a1202955ea80bad",
+    "expected_bytes": 28542137
+  },
+  {
+    "original_path": "data/Supplier/Supply Chain CDP CC 2017_Public Data.xlsx",
+    "required_path": "data/Supplier/Supply Chain CDP CC 2017_Public Data.xlsx",
+    "oid_sha256": "29a25928979c2eefb5c900e16a570e18b9c3b98e69a6637e54f8fa089453cdf5",
+    "expected_bytes": 29084913
+  },
+  {
+    "original_path": "data/Supplier/Supply Chain CDP CC 2018_Public Data.xlsx",
+    "required_path": "data/Supplier/Supply Chain CDP CC 2018_Public Data.xlsx",
+    "oid_sha256": "ba5249658adc2c510a81254f37ffb2f1b3a87c1647fedd1164acbd8b53add81c",
+    "expected_bytes": 97994967
+  },
+  {
+    "original_path": "data/Supplier/Supply Chain CDP CC 2019_Public Data.xlsx",
+    "required_path": "data/Supplier/Supply Chain CDP CC 2019_Public Data.xlsx",
+    "oid_sha256": "b77b721c175a78b5492b61f2677644931ffa9f762838c15d21063c89693284ba",
+    "expected_bytes": 97845805
+  },
+  {
+    "original_path": "data/Supplier/Supply Chain CDP CC 2020_Public Data.xlsx",
+    "required_path": "data/Supplier/Supply Chain CDP CC 2020_Public Data.xlsx",
+    "oid_sha256": "04e475196a3bdb280e00ab8ae9143bf8b36c0bceea0ff4e52cff15a4f583f0d8",
+    "expected_bytes": 177654150
+  }
+]

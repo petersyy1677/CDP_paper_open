@@ -1,0 +1,104 @@
+Company_Name,response_language,alist_company,alist_grade,has_grade,is_a_list
+"TANAX, INC.",English + Japanese,"TANAX, INC.",C,True,False
+"Toppan Printing Co., Ltd.",English + Japanese,"Toppan Printing Co., Ltd.",A-,True,False
+Toyoda Gosei,English + Japanese,Toyoda Gosei,A-,True,False
+Toyota Industries Corporation,English + Japanese,Toyota Industries Corporation,B,True,False
+"AIYACO., LTD.",English only,,,False,False
+CHELEST CORPORATION,English only,,,False,False
+"Casio Computer Co., Ltd.",English only,"Casio Computer Co., Ltd.",C,True,False
+DISCO Corporation,English only,DISCO Corporation,C,True,False
+Denka Company Limited,English only,Denka Company Limited,A-,True,False
+Dentsu Inc.,English only,Dentsu Inc.,B,True,False
+Fujitsu Ltd.,English only,Fujitsu Ltd.,A,True,True
+Hitachi High-Technologies Corporation,English only,Hitachi High-Technologies Corporation,C,True,False
+IHI Corporation,English only,IHI Corporation,B,True,False
+"JX Holdings, Inc",English only,,,False,False
+KOA,English only,,,False,False
+"Kokuyo Co., Ltd.",English only,"Kokuyo Co., Ltd.",C,True,False
+"Kuraray Co., Ltd.",English only,"Kuraray Co., Ltd.",C,True,False
+MITSUBA CORPORATION,English only,,,False,False
+"MURATA MACHINERY,LTD.",English only,,,False,False
+"Mitsui Mining & Smelting Co., Ltd.",English only,"Mitsui Mining & Smelting Co., Ltd.",D,True,False
+NDK,English only,,,False,False
+NIPPON LIGHT METAL CO. LTD.,English only,,,False,False
+NISSHO IWAI PAPER & PULP CORP.,English only,,,False,False
+"NTT DOCOMO, INC.",English only,"NTT DOCOMO, INC.",A-,True,False
+Nabtesco Corporation,English only,Nabtesco Corporation,A,True,True
+Nippon Closures,English only,,,False,False
+Nippon Yusen Kaisha Line,English only,Nippon Yusen Kaisha Line,A-,True,False
+OMRON Corporation,English only,OMRON Corporation,B,True,False
+"Relia, Inc.",English only,,,False,False
+"Rengo Co., Ltd.",English only,"Rengo Co., Ltd.",B,True,False
+Sharp Corporation,English only,Sharp Corporation,B-,True,False
+Sumitomo Heavy Industries. Ltd.,English only,Sumitomo Heavy Industries. Ltd.,C,True,False
+TDK Corporation,English only,TDK Corporation,D,True,False
+TOYO GOSEI,English only,,,False,False
+TRUSCO NAKAYAMA CORPORATION,English only,,,False,False
+"Taisei Rotec Co., Ltd.",English only,,,False,False
+"Taisei U-LEC Co., Ltd.",English only,,,False,False
+"Toyo Aerosol Industry Co.,Ltd.",English only,,,False,False
+"Toyo Ink SC Holdings Co., Ltd.",English only,"Toyo Ink SC Holdings Co., Ltd.",C,True,False
+Aichi Steel Corporation,Japanese only,,,False,False
+"Artec Co., Ltd",Japanese only,,,False,False
+Askul,Japanese only,Askul,D,True,False
+Azbil Corporation,Japanese only,Azbil Corporation,C,True,False
+Bic Camera Inc,Japanese only,Bic Camera Inc,D,True,False
+Calsonic Kansei Corporation,Japanese only,Calsonic Kansei Corporation,B,True,False
+Cataler Corporation,Japanese only,,,False,False
+Central Saint-Gobain Co. Ltd.,Japanese only,,,False,False
+"Dai Nippon Printing Co., Ltd.",Japanese only,"Dai Nippon Printing Co., Ltd.",B,True,False
+EXCELL CORPORATION,Japanese only,,,False,False
+FUJI OIL HOLDINGS INC.,Japanese only,FUJI OIL HOLDINGS INC.,B,True,False
+"FUJIMORI KOGYO CO.,LTD",Japanese only,"FUJIMORI KOGYO CO.,LTD",D,True,False
+"FUSO CHEMICAL CO., LTD.",Japanese only,,,False,False
+FUTABA INDUSTRIAL CO.LTD,Japanese only,FUTABA INDUSTRIAL CO.LTD,D-,True,False
+GS Yuasa Corporation,Japanese only,GS Yuasa Corporation,C,True,False
+KIRIU CORPORATION,Japanese only,,,False,False
+KK SANYO MEDICAL,Japanese only,,,False,False
+Kajima Corporation,Japanese only,Kajima Corporation,A-,True,False
+"Koei Chemical Industry, Co., Ltd.",Japanese only,,,False,False
+Kubota Corporation,Japanese only,Kubota Corporation,A-,True,False
+"Kyoho Machine Works, Ltd.",Japanese only,,,False,False
+MARUI INDUSTRIAL CO. LTD.,Japanese only,,,False,False
+"MARUZEN PHARMACEUTICALS CO., LTD.",Japanese only,,,False,False
+"Maruzen Petrochemical Co., Ltd.",Japanese only,,,False,False
+"Mitsubishi Gas Chemical Company, Inc.",Japanese only,"Mitsubishi Gas Chemical Company, Inc.",A-,True,False
+"Mitsui High-tec, Inc.",Japanese only,,,False,False
+"Moriroku Technology Co., Ltd.",Japanese only,,,False,False
+NICHIRIN CO. LTD.,Japanese only,,,False,False
+"NIHON KAJITSU KOGYO CO., LTD",Japanese only,,,False,False
+NITTAN VALVE CO.LTD.,Japanese only,,,False,False
+NTN Corporation,Japanese only,NTN Corporation,A-,True,False
+Nisshinbo Holdings Inc.,Japanese only,Nisshinbo Holdings Inc.,C,True,False
+OHTSUKA CO. LTD.,Japanese only,,,False,False
+OILES CORPORATION,Japanese only,,,False,False
+Oomorikasei Co. Ltd.,Japanese only,,,False,False
+"Oshita Shigyoco., Ltd.",Japanese only,,,False,False
+PARKER CORPORATION,Japanese only,,,False,False
+Pyramid Corporation,Japanese only,,,False,False
+RENGO NONWOVEN PRODUCTS CO.LTD.,Japanese only,,,False,False
+Rinnai Corporation,Japanese only,Rinnai Corporation,D,True,False
+"Rohm Co., Ltd.",Japanese only,"Rohm Co., Ltd.",B,True,False
+"SDP GLOBAL CO.,LTD.",Japanese only,,,False,False
+SENJU METAL INDUSTRY,Japanese only,,,False,False
+SHIKOKU DANBORU Co. Ltd.,Japanese only,,,False,False
+"Seiko Shokai Co., Ltd.",Japanese only,,,False,False
+Seitan Inc.,Japanese only,,,False,False
+"Settsu Oil Mill, Inc.",Japanese only,,,False,False
+"Shinko Plantech Co., Ltd.",Japanese only,,,False,False
+"Shintec Hozumi Co., Ltd.",Japanese only,,,False,False
+TAISEI HOUSING CORPORATION,Japanese only,,,False,False
+"THK Co., Ltd.",Japanese only,"THK Co., Ltd.",C,True,False
+TOKAIKOGYO CO. LTD.,Japanese only,,,False,False
+TOKIWA,Japanese only,,,False,False
+"Tohoku Asahi Danboru Co., Ltd.",Japanese only,,,False,False
+Tokyo Electron Ltd.,Japanese only,Tokyo Electron Ltd.,B,True,False
+"Tokyo Glass CO., LTD.",Japanese only,,,False,False
+"Tomoku Co., Ltd",Japanese only,"Tomoku Co., Ltd",D,True,False
+"Toyo Seikan Group Holdings, Ltd.",Japanese only,"Toyo Seikan Group Holdings, Ltd.",D,True,False
+"Toyota Transportation Co., Ltd.",Japanese only,,,False,False
+VANTEC Corporation,Japanese only,,,False,False
+Yamashita Printing Carton Box Corporation,Japanese only,,,False,False
+"Yokohama Rubber Company, Limited",Japanese only,"Yokohama Rubber Company, Limited",B,True,False
+"Yutaka Seimitsu Kogyo, Ltd.",Japanese only,,,False,False
+Zeon Corporation,Japanese only,Zeon Corporation,C,True,False

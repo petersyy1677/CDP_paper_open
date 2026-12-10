@@ -1,0 +1,37 @@
+rubric,score,response_language,n,mean,sd,median
+Master,Total score,English only,35,5.171428571428572,1.5993696237197048,6.0
+Master,Total score,Japanese only,64,3.96875,1.425045251300452,4.0
+Master,Total score,English + Japanese,4,6.25,0.5,6.0
+Master,Strategic integration,English only,35,0.14285714285714285,0.42996970774675736,0.0
+Master,Strategic integration,Japanese only,64,0.0625,0.2439750182371333,0.0
+Master,Strategic integration,English + Japanese,4,0.0,0.0,0.0
+Master,Scenario analysis,English only,35,0.0,0.0,0.0
+Master,Scenario analysis,Japanese only,64,0.0,0.0,0.0
+Master,Scenario analysis,English + Japanese,4,0.0,0.0,0.0
+Master,Governance and policy,English only,35,0.0,0.0,0.0
+Master,Governance and policy,Japanese only,64,0.0,0.0,0.0
+Master,Governance and policy,English + Japanese,4,0.0,0.0,0.0
+Master,"Targets, metrics, and price",English only,35,1.8571428571428572,0.8451542547285166,2.0
+Master,"Targets, metrics, and price",Japanese only,64,1.90625,0.6099375455928332,2.0
+Master,"Targets, metrics, and price",English + Japanese,4,2.25,0.5,2.0
+Master,Disclosure quality,English only,35,3.1714285714285713,1.1500822038577296,4.0
+Master,Disclosure quality,Japanese only,64,2.0,1.1818736805705576,1.5
+Master,Disclosure quality,English + Japanese,4,4.0,0.0,4.0
+Climate,Total score,English only,35,7.3428571428571425,2.5081380150464225,8.0
+Climate,Total score,Japanese only,64,5.75,2.3970881806958513,6.0
+Climate,Total score,English + Japanese,4,8.75,1.5,8.0
+Climate,Strategic integration,English only,35,3.5428571428571427,1.2912114043627028,4.0
+Climate,Strategic integration,Japanese only,64,3.3125,1.5210167860651846,4.0
+Climate,Strategic integration,English + Japanese,4,4.0,0.0,4.0
+Climate,Process detail,English only,35,2.4571428571428573,1.0387452029437514,3.0
+Climate,Process detail,Japanese only,64,1.359375,1.2644992421244599,1.0
+Climate,Process detail,English + Japanese,4,3.0,0.0,3.0
+Climate,Rationale for non-integration,English only,35,0.14285714285714285,0.42996970774675736,0.0
+Climate,Rationale for non-integration,Japanese only,64,0.0625,0.2439750182371333,0.0
+Climate,Rationale for non-integration,English + Japanese,4,0.0,0.0,0.0
+Climate,Internal carbon price,English only,35,1.0,0.5423261445466404,1.0
+Climate,Internal carbon price,Japanese only,64,0.984375,0.3776362363229024,1.0
+Climate,Internal carbon price,English + Japanese,4,1.25,0.5,1.0
+Climate,Carbon-price-use detail,English only,35,0.2,0.5313689313240572,0.0
+Climate,Carbon-price-use detail,Japanese only,64,0.03125,0.17536809360305042,0.0
+Climate,Carbon-price-use detail,English + Japanese,4,0.5,1.0,0.0

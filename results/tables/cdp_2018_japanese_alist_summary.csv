@@ -1,0 +1,4 @@
+response_language,companies,matched,scoreable,a_list,unscored_matched,unmatched,share_of_group_pct,share_of_scored_pct
+English only,17,14,10,1,4,3,5.88235294117647,10.0
+Japanese only,79,73,35,3,38,6,3.79746835443038,8.571428571428571
+English + Japanese,18,17,13,0,4,1,0.0,0.0

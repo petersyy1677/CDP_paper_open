@@ -1,0 +1,13 @@
+{
+  "scope": "Independent offline recalculation from saved CSV/XLSX inputs; no new model inference",
+  "total_summary_firm_years": 20709,
+  "total_scored_firm_years": 20446,
+  "percentile_conventions": {
+    "percentile_average_ties": "pandas rank(method='average', pct=True)",
+    "percentile_max_ties": "pandas rank(method='max', pct=True), equivalent to bisect_right / n in historical notebooks"
+  },
+  "matching": "Exact Company_Name join; no speculative entity resolution",
+  "official_grades": "Reproduces historical continuous-total comparison and adds 5-bin sensitivity columns",
+  "missing_selected_company_years": 2,
+  "data_quality_issues": []
+}

@@ -1,0 +1,71 @@
+[
+  {
+    "source": "CDP-project/grading_csv_whole.py",
+    "destination": "pipeline_legacy/grading_csv_whole.py",
+    "edits": [
+      "Removed hardcoded API credential literal (value never logged)",
+      "Removed placeholder environment overwrite; reads OPENAI_API_KEY from environment"
+    ]
+  },
+  {
+    "source": "CDP-project/archived_20250705/grading_each_company.py",
+    "destination": "pipeline_legacy/grading_each_company.py",
+    "edits": [
+      "Removed hardcoded API credential literal (value never logged)",
+      "Removed placeholder environment overwrite; reads OPENAI_API_KEY from environment"
+    ]
+  },
+  {
+    "source": "CDP-project/archived_20250705/Batch_test_for_compnaies_runs_bloom_syy.ipynb",
+    "destination": "pipeline_legacy/notebooks/Batch_test_for_compnaies_runs_bloom_syy.ipynb",
+    "edits": [
+      "Removed hardcoded API credential literals (values never logged)",
+      "Removed placeholder environment overwrite; reads credentials from environment"
+    ]
+  },
+  {
+    "source": "CDP-project/archived_20250705/cdp2020_business_strategy_syy_supply_chain.ipynb",
+    "destination": "pipeline_legacy/notebooks/cdp2020_business_strategy_syy_supply_chain.ipynb",
+    "edits": [
+      "Removed hardcoded API credential literals (values never logged)"
+    ]
+  },
+  {
+    "source": "CDP-project/embedding/LogisticRegression.ipynb",
+    "destination": "pipeline_legacy/notebooks/Dimension_distributions.ipynb",
+    "edits": [
+      "Extracted only paper-relevant dimension-distribution plot cells and historical outputs (zero-based cells 32, 37, 42, 47, 52, 57, 62, 67, 72, 77, 83, 93)",
+      "Replaced off-paper embedding/regression setup with local master-score CSV loaders"
+    ]
+  },
+  {
+    "source": "CDP-project/archived_20250705/Figure3.py",
+    "destination": "pipeline_legacy/plot_rubric_free_baseline.py",
+    "edits": [
+      "Updated relative import and figure output paths to data/rubric_free_baseline/fig3_data.py and results/figures/generated/ with non-interactive Agg backend"
+    ]
+  },
+  {
+    "source": "CDP-project/figures/gen_cdp_pvalues.py",
+    "destination": "scripts/generate_pvalues.py",
+    "edits": [
+      "Updated input/output paths to data/metadata_summary/, data/scored/, results/tables/, and results/figures/generated/",
+      "Fixed pandas 3.x string-dtype NA handling via fillna('').astype(str)",
+      "Added optional --min-n CLI flag to support small-sample sensitivity filtering (default 0 preserves exact Appendix B-C outputs)"
+    ]
+  },
+  {
+    "source": "CDP-project/analyze_cdp_2018_japanese_language.py",
+    "destination": "scripts/analyze_language_2018.py",
+    "edits": [
+      "Updated input/output paths to repository root structure and added CSV export of descriptives, omnibus, pairwise, and A-list summaries under results/tables/"
+    ]
+  },
+  {
+    "source": "CDP-project/analyze_cdp_2017_japanese_language.py",
+    "destination": "scripts/analyze_language_2017.py",
+    "edits": [
+      "Updated input/output paths to data/answers/, data/official_grades/, data/language/, and results/figures/generated/"
+    ]
+  }
+]

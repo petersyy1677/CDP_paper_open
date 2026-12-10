@@ -1,0 +1,46 @@
+{
+  "n_firm_years": 20446,
+  "pooled_r2_total_vs_char_len": 0.530543036220362,
+  "pooled_r2_total_vs_log1p_char_len": 0.6028237718379823,
+  "pooled_r2_disclosure_vs_char_len": 0.3791125613674214,
+  "pooled_r2_disclosure_vs_log1p_char_len": 0.8512992675482529,
+  "pooled_r2_no_disclosure_vs_char_len": 0.4266714201311203,
+  "pooled_r2_no_disclosure_vs_log1p_char_len": 0.31450304583940647,
+  "country_rank_correlation_min5_2014_2020": {
+    "2014": {
+      "n_countries_min5": 8,
+      "spearman_rho_total_vs_nodisc": 0.2380952380952381,
+      "p_value": 0.5701563208157683
+    },
+    "2015": {
+      "n_countries_min5": 8,
+      "spearman_rho_total_vs_nodisc": 0.8333333333333335,
+      "p_value": 0.010175540123456752
+    },
+    "2016": {
+      "n_countries_min5": 8,
+      "spearman_rho_total_vs_nodisc": 0.9285714285714287,
+      "p_value": 0.0008629681828999767
+    },
+    "2017": {
+      "n_countries_min5": 8,
+      "spearman_rho_total_vs_nodisc": 0.9047619047619048,
+      "p_value": 0.002008275505429469
+    },
+    "2018": {
+      "n_countries_min5": 7,
+      "spearman_rho_total_vs_nodisc": 0.9642857142857145,
+      "p_value": 0.00045414916919416935
+    },
+    "2019": {
+      "n_countries_min5": 9,
+      "spearman_rho_total_vs_nodisc": 1.0,
+      "p_value": 0.0
+    },
+    "2020": {
+      "n_countries_min5": 9,
+      "spearman_rho_total_vs_nodisc": 0.9500000000000001,
+      "p_value": 8.762523965086185e-05
+    }
+  }
+}

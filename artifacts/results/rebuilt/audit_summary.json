@@ -1,8 +1,0 @@
-{
-  "scope": "Independent recalculation from saved CSV/XLSX inputs; no new model inference or exact plot-reproduction claim",
-  "percentile": "pandas rank(method=average,pct=True); explicit cleanup convention, not verified production convention",
-  "matching": "Exact Company_Name; no speculative entity resolution",
-  "official_grades": "Recreates legacy continuous-total comparison; manuscript's five-bin thresholds unspecified",
-  "missing_selected_company_years": 2,
-  "data_quality_issues": []
-}
