@@ -44,9 +44,10 @@
     "edits": [
       "extracted only dimension-distribution plots and their historical saved outputs from original zero-based cells 32,37,42,47,52,57,62,67,72,77,83,93",
       "replaced mixed embedding/regression setup with local master-score CSV loaders",
-      "added extraction notes and cleared execution counters"
+      "added extraction notes and cleared execution counters",
+      "updated repository-root CSV fallback and instructions for the artifacts directory rename"
     ],
     "original_sha256": "561c3f1d8ebebdaf885669616fae465f2d67aecaae1371ae7f392966408ff00f",
-    "clean_sha256": "94be19e005600710a62fbfeef6789c496bda5a1ca2922db10bbdb212cb9db6ae"
+    "clean_sha256": "569e629fedcbe3095e728b45b9004465038469c306701a3fb961ae4426f33758"
   }
 ]

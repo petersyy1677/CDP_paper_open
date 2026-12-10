@@ -64,5 +64,20 @@
     "Exact production model snapshot unresolved",
     "Exact final composite figure writers not recovered",
     "Human held-out validity experiments absent"
-  ]
+  ],
+  "folder_rename": {
+    "current_folder": "artifacts",
+    "local_link_audit": {
+      "local_links_checked": 80,
+      "markdown_documents": 11,
+      "notebook_markdown_cells": 60,
+      "broken_links": [],
+      "old_folder_references": 0
+    },
+    "notebook_data_lookup": {
+      "repository_root": "passed",
+      "artifacts_directory": "passed",
+      "source_directory": "passed"
+    }
+  }
 }
