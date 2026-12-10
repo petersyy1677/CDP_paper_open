@@ -4,7 +4,7 @@ This directory contains only the derived datasets required to verify the manuscr
 
 | Subdirectory | Contents | Used By |
 |---|---|---|
-| [answers/](answers/) | `company_answers_2010.csv`–`2020.csv`: extracted open-ended business-strategy responses (`N = 20,446` firm-years total) | Length sensitivity, language cohorts, legacy scoring scripts |
+| [answers/](answers/) | `company_answers_2010.csv`–`2020.csv` contain verbatim extracted business-strategy responses for 20,446 scored firm-years, including some closed fields retained by question prefix | Length sensitivity, language cohorts, official-grade predictor comparison, legacy scoring scripts |
 | [scored/](scored/) | `company_climate_scores_2010.csv`–`2020.csv` (yearly rubric scores), `company_scores_master_rubric_2010.csv`–`2020.csv` (master rubric scores), `company_scores_onebyone_2010.csv`, `question_answer_df.csv`, `selected_companies.csv` | All core tables, dimension distributions, official-grade agreement, sector/country trends, sensitivity checks |
 | [official_grades/](official_grades/) | `cdp_company_year_score_2010_climate_all.xlsx`–`2020`: official CDP Climate Change grade records | Table 6, Figure 7, 2017/2018 language A-list representation |
 | [metadata_summary/](metadata_summary/) | `Copy of Supply Chain CDP CC 2010..2020_Public Data_summary.xlsx`: firm country and industry-group metadata (`N = 20,709` distinct firm-years) | Figure 2, Response-Letter firm counts table, sector/country scores, Appendix B–C p-values |

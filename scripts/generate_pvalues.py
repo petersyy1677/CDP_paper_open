@@ -10,7 +10,8 @@ against the preceding year. In sector panel B, p-values come from total-score
 tests while median within-year percentile change determines the sign.
 
 Pass --min-n 5 (or another threshold) to mask small-sample comparisons
-(e.g., Russia 2012 n=1) as a sensitivity check.
+(e.g., Russia 2012 n=1) and plot filtered country score trends. The CSV
+also reports Holm-adjusted p-values for eligible distinct tests.
 """
 
 from __future__ import annotations
@@ -134,8 +135,12 @@ def calculate_pvalues(samples: dict, min_n: int = 0) -> pd.DataFrame:
                     before, after = by_year[year - 1], by_year[year]
                     change = after[direction_metric].agg(summarize) - before[direction_metric].agg(summarize)
                     statistic = pvalue = np.nan
+                    zero_pooled_variance = False
                     passes_min_n = len(before) >= min_n and len(after) >= min_n
                     if passes_min_n and len(before) and len(after) and len(before) + len(after) > 2:
+                        zero_pooled_variance = (
+                            before[test_metric].nunique() == 1 and after[test_metric].nunique() == 1
+                        )
                         statistic, pvalue = ttest_ind(
                             before[test_metric],
                             after[test_metric],
@@ -158,6 +163,7 @@ def calculate_pvalues(samples: dict, min_n: int = 0) -> pd.DataFrame:
                             "summary_change": change,
                             "t_statistic": statistic,
                             "p_value": pvalue,
+                            "zero_pooled_variance": zero_pooled_variance,
                         }
                     )
     table = pd.DataFrame(rows)
@@ -166,7 +172,28 @@ def calculate_pvalues(samples: dict, min_n: int = 0) -> pd.DataFrame:
     table["signed_p_value_plotted"] = direction * table["p_value"].clip(lower=PLOT_FLOOR)
     table["significant_at_0_10"] = table["p_value"].le(ALPHA).astype("boolean")
     table.loc[table["p_value"].isna(), "significant_at_0_10"] = pd.NA
-    return table
+
+    # Sector panels A and B show the same tests with different direction labels.
+    # Adjust once per distinct hypothesis within each sector/country family.
+    keys = ["scope", "group", "year", "test_metric"]
+    eligible = (
+        table["p_value"].notna()
+        & ~table["zero_pooled_variance"]
+        & table["n_previous"].ge(2)
+        & table["n_current"].ge(2)
+    )
+    distinct = table.loc[eligible, keys + ["p_value"]].drop_duplicates(keys)
+    distinct = distinct.sort_values(["scope", "p_value"])
+    by_scope = distinct.groupby("scope")
+    distinct["holm_family_n"] = by_scope["p_value"].transform("size").astype("Int64")
+    weighted = distinct["p_value"] * (distinct["holm_family_n"] - by_scope.cumcount())
+    distinct["holm_p_value"] = weighted.groupby(distinct["scope"]).cummax().clip(upper=1)
+    return table.merge(
+        distinct.drop(columns="p_value"),
+        on=keys,
+        how="left",
+        validate="many_to_one",
+    )
 
 
 def draw_figure(table: pd.DataFrame, scope: str, output: Path, min_n: int = 0) -> None:
@@ -276,22 +303,54 @@ def draw_figure(table: pd.DataFrame, scope: str, output: Path, min_n: int = 0) -
         plt.close(fig)
 
 
+def draw_country_trends(samples: dict, output: Path, min_n: int) -> None:
+    with matplotlib.rc_context({"font.size": 10, "pdf.fonttype": 42}):
+        fig, axes = plt.subplots(2, 1, sharex=True, figsize=(9, 7))
+        fig.subplots_adjust(left=0.11, right=0.97, top=0.96, bottom=0.22, hspace=0.25)
+        for ax, metric, ylabel in zip(
+            axes, ("Total_Score", "percentile"), ("Mean total score", "Mean within-year percentile")
+        ):
+            for country, color, marker in zip(COUNTRIES, COLORS, MARKERS):
+                by_year = samples["country"][country]
+                means = [
+                    by_year[year][metric].mean() if len(by_year[year]) >= min_n else np.nan
+                    for year in YEARS
+                ]
+                ax.plot(YEARS, means, marker=marker, markersize=4, color=color, label=COUNTRIES[country])
+            ax.set_ylabel(ylabel)
+            ax.spines[["right", "top"]].set_visible(False)
+            ax.grid(axis="y", alpha=0.25)
+        axes[-1].set(xticks=list(YEARS), xlabel="Reporting year")
+        fig.legend(*axes[0].get_legend_handles_labels(), loc="lower center", ncol=5,
+                   bbox_to_anchor=(0.53, 0.06), frameon=False)
+        fig.text(0.53, 0.03, f"Country-years with fewer than {min_n} scored firms are omitted.",
+                 ha="center", fontsize=9)
+        fig.savefig(output.with_suffix(".pdf"), facecolor="white")
+        fig.savefig(output.with_suffix(".png"), dpi=300, facecolor="white")
+        plt.close(fig)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--tables-dir", type=Path, default=ROOT / "results" / "tables")
     parser.add_argument("--figures-dir", type=Path, default=ROOT / "results" / "figures" / "generated")
     parser.add_argument("--min-n", type=int, default=0, help="Optional minimum firms per year filter.")
     args = parser.parse_args()
+    if args.min_n < 0:
+        parser.error("--min-n must be nonnegative")
     args.tables_dir.mkdir(parents=True, exist_ok=True)
     args.figures_dir.mkdir(parents=True, exist_ok=True)
 
-    pvalues = calculate_pvalues(load_samples(ROOT), min_n=args.min_n)
+    samples = load_samples(ROOT)
+    pvalues = calculate_pvalues(samples, min_n=args.min_n)
     suffix = f"_min_n{args.min_n}" if args.min_n > 0 else ""
     csv_path = args.tables_dir / f"cdp_pvalues_data{suffix}.csv"
-    pvalues.to_csv(csv_path, index=False)
+    pvalues.to_csv(csv_path, index=False, lineterminator="\n")
     for scope, table in pvalues.groupby("scope", sort=False):
         draw_figure(table, scope, args.figures_dir / f"cdp_{scope}_pvalues{suffix}", min_n=args.min_n)
-    print(f"Saved {csv_path.relative_to(ROOT)} and sector/country figures to {args.figures_dir.relative_to(ROOT)}")
+    if args.min_n > 0:
+        draw_country_trends(samples, args.figures_dir / f"cdp_country_trends{suffix}", args.min_n)
+    print(f"Saved {csv_path} and sector/country figures to {args.figures_dir}")
 
 
 if __name__ == "__main__":

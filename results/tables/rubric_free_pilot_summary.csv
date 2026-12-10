@@ -1,0 +1,4 @@
+company,years_per_run,archived_runs,distinct_orders,complete_runs,archived_score_slots,nonmissing_score_slots,analyzed_score_slots,mean_within_year_sd,median_within_year_range,max_within_year_range
+ABM INDUSTRIES INC,11,10,10,9,110,99,99,0.1099,0.3000,0.4000
+DANFOSS,11,10,10,10,110,110,110,0.0931,0.2500,0.4000
+DOMINGUES PAES EMPRESA DE SEGURANCA,11,10,10,4,110,104,44,0.0758,0.1000,0.5000

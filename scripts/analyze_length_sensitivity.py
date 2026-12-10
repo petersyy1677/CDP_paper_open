@@ -18,6 +18,7 @@ Directly addresses Reviewer 2 and Reviewer 3 concerns:
 5. Evaluates 2017 and 2018 Japanese-response cohorts with and without
    Disclosure_Quality and after controlling for log1p(character length) via
    HC3-robust OLS.
+6. Compares adjacent-year mean changes with the changes for repeat respondents.
 """
 
 from __future__ import annotations
@@ -135,7 +136,7 @@ def residualize(y: pd.Series, x: pd.Series) -> pd.Series:
     return pd.Series(fit.resid, index=y.index)
 
 
-def load_panel(root: Path) -> pd.DataFrame:
+def load_panel(root: Path, *, include_text: bool = False) -> pd.DataFrame:
     frames = []
     for year in YEARS:
         ans = pd.read_csv(root / "data" / "answers" / f"company_answers_{year}.csv")
@@ -149,7 +150,10 @@ def load_panel(root: Path) -> pd.DataFrame:
                 "char_len": text.str.len().astype(int),
                 "n_question_cols": len(qcols),
             }
-        ).merge(scores, on="Company_Name", how="inner", validate="one_to_one")
+        )
+        if include_text:
+            df_y["response_text"] = text
+        df_y = df_y.merge(scores, on="Company_Name", how="inner", validate="one_to_one")
         df_y["log1p_char_len"] = np.log1p(df_y["char_len"])
         df_y["Score_No_Disclosure"] = df_y["Total_Score"] - df_y["Disclosure_Quality"]
         df_y["pct_total"] = df_y["Total_Score"].rank(method="max", pct=True) * 100.0
@@ -221,19 +225,48 @@ def analyze_annual(panel: pd.DataFrame) -> tuple[dict, pd.DataFrame]:
     return overall, pd.DataFrame(rows)
 
 
+def analyze_repeat_respondents(panel: pd.DataFrame) -> pd.DataFrame:
+    outcomes = ["Total_Score", "Score_No_Disclosure"]
+    yearly = {year: group.set_index("Company_Name")[outcomes] for year, group in panel.groupby("year")}
+    rows = []
+    for year in YEARS[:-1]:
+        before, after = yearly[year], yearly[year + 1]
+        common = before.index.intersection(after.index)
+        full_change = after.mean() - before.mean()
+        matched_change = (after.loc[common] - before.loc[common]).mean()
+        rows.append(
+            {
+                "year_from": year,
+                "year_to": year + 1,
+                "n_from": len(before),
+                "n_to": len(after),
+                "n_matched": len(common),
+                "full_change_total": full_change["Total_Score"],
+                "matched_change_total": matched_change["Total_Score"],
+                "full_change_no_disclosure": full_change["Score_No_Disclosure"],
+                "matched_change_no_disclosure": matched_change["Score_No_Disclosure"],
+            }
+        )
+    return pd.DataFrame(rows)
+
+
+def match_valid_official_grades(root: Path, panel: pd.DataFrame, year: int) -> pd.DataFrame:
+    official = pd.read_excel(
+        root / "data" / "official_grades" / f"cdp_company_year_score_{year}_climate_all.xlsx"
+    )
+    sub = panel.loc[panel["year"].eq(year)]
+    merged = official.merge(sub, left_on="company_name", right_on="Company_Name", how="inner")
+    valid = merged.dropna(subset=["score", "Total_Score", "char_len"]).copy()
+    valid["clean_grade"] = (
+        valid["score"].astype(str).str.replace(r"\d+", "", regex=True).str.strip()
+    )
+    return valid.loc[valid["clean_grade"].isin(VALID_LETTER_GRADES)].copy()
+
+
 def analyze_official_grades(root: Path, panel: pd.DataFrame) -> pd.DataFrame:
     rows = []
     for year in range(2013, 2021):
-        official = pd.read_excel(
-            root / "data" / "official_grades" / f"cdp_company_year_score_{year}_climate_all.xlsx"
-        )
-        sub = panel.loc[panel["year"].eq(year)].copy()
-        merged = official.merge(sub, left_on="company_name", right_on="Company_Name", how="inner")
-        valid = merged.dropna(subset=["score", "Total_Score", "char_len"]).copy()
-        valid["clean_grade"] = (
-            valid["score"].astype(str).str.replace(r"\d+", "", regex=True).str.strip()
-        )
-        valid = valid[valid["clean_grade"].isin(VALID_LETTER_GRADES)].copy()
+        valid = match_valid_official_grades(root, panel, year)
         codes = valid["clean_grade"].str.replace("-", "", regex=False).map(GRADE_MAP).tolist()
 
         res_total = ordinal(codes, valid["Total_Score"].tolist())
@@ -572,6 +605,7 @@ def main() -> None:
 
     panel = load_panel(ROOT)
     overall, annual = analyze_annual(panel)
+    repeat_respondents = analyze_repeat_respondents(panel)
     grades = analyze_official_grades(ROOT, panel)
     country_df, sector_df = analyze_groups(ROOT, panel)
     lang_df = analyze_language_length(ROOT, panel)
@@ -593,6 +627,12 @@ def main() -> None:
         json.dumps(overall, indent=2) + "\n", encoding="utf-8"
     )
     annual.to_csv(args.tables_dir / "length_sensitivity_annual.csv", index=False, float_format="%.10g")
+    repeat_respondents.to_csv(
+        args.tables_dir / "length_sensitivity_repeat_respondents.csv",
+        index=False,
+        float_format="%.10g",
+        lineterminator="\n",
+    )
     grades.to_csv(
         args.tables_dir / "length_sensitivity_official_grades.csv", index=False, float_format="%.10g"
     )

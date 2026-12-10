@@ -99,13 +99,23 @@ class StatisticalAndPaperChecks(unittest.TestCase):
         self.assertFalse(bool(rus_2012["meets_min_n_5"]))
         self.assertAlmostEqual(float(rus_2012["mean_pct_total"]), 100.0, places=6)
 
-        # Russia 2012->2013 p-value should be masked under --min-n 5
+        # Both comparisons touching Russia 2012 should fail the minimum count.
         rus_pv5 = pv_min5[
             (pv_min5["scope"] == "country")
             & (pv_min5["group"] == "RUS")
-            & (pv_min5["year"] == 2013)
+            & (pv_min5["year"].isin([2012, 2013]))
         ]
+        self.assertEqual(len(rus_pv5), 4)
+        self.assertFalse(rus_pv5["meets_min_n"].any())
         self.assertTrue(rus_pv5["p_value"].isna().all())
+
+        adjusted = pv_min5.dropna(subset=["holm_p_value"])
+        self.assertTrue(adjusted["holm_p_value"].between(0, 1).all())
+        self.assertTrue((adjusted["holm_p_value"] >= adjusted["p_value"]).all())
+        sector = adjusted[adjusted["scope"] == "sector"]
+        by_panel = sector.pivot(index=["group", "year"], columns="panel", values="holm_p_value")
+        pd.testing.assert_series_equal(by_panel["A"], by_panel["B"], check_names=False)
+        self.assertTrue(sector["holm_family_n"].eq(len(by_panel)).all())
 
     def test_length_and_language_sensitivity_outputs(self):
         overall = json.loads((TABLES / "length_sensitivity_overall.json").read_text(encoding="utf-8"))
@@ -132,6 +142,7 @@ class StatisticalAndPaperChecks(unittest.TestCase):
             "cdp_country_pvalues.eps",
             "cdp_country_pvalues.png",
             "cdp_country_pvalues_min_n5.png",
+            "cdp_country_trends_min_n5.png",
             "length_sensitivity_analysis.png",
             "master_dimension_distributions.png",
             "official_grade_violin_2020.png",
